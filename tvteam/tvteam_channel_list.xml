@@ -66,6 +66,11 @@
 		</tv_category>
 		<tv_category>
 			<id>14</id>
+			<caption>Авторские каналы</caption>
+			<icon_url>plugin_file://icons/categories/5.png</icon_url>
+		</tv_category>
+		<tv_category>
+			<id>15</id>
 			<caption>For Adults</caption>
 			<icon_url>plugin_file://icons/categories/33.png</icon_url>
 		</tv_category>
@@ -488,6 +493,7 @@
 			<tvg_id>ch1917</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/1917.png</icon_url>
 			<tv_category_id>2</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Россия 24</caption>
@@ -668,7 +674,7 @@
 			<epg_id>ch3394</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3394.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>6</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viasat Kino World HD</caption>
@@ -732,7 +738,7 @@
 			<epg_id>ch3074</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3074.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>6</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viju TV1000 Новелла HD</caption>
@@ -740,7 +746,7 @@
 			<epg_id>ch3075</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3075.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>6</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viju+ Comedy HD</caption>
@@ -990,7 +996,7 @@
 			<epg_id>ch132</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/132.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>6</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Русский Детектив</caption>
@@ -1102,7 +1108,7 @@
 			<epg_id>ch3355</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3355.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>6</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Кинопоказ HD</caption>
@@ -1233,7 +1239,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Epic Drama</caption>
+			<caption>Viasat Epic Drama</caption>
 			<channel_id>ch681</channel_id>
 			<epg_id>ch681</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/681.png</icon_url>
@@ -1241,7 +1247,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>FilmBox ArtHouse</caption>
+			<caption>FilmBox+ Festival HD</caption>
 			<channel_id>ch684</channel_id>
 			<epg_id>ch684</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/684.png</icon_url>
@@ -1294,7 +1300,7 @@
 			<epg_id>ch3354</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3354.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>6</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Патриот</caption>
@@ -1329,7 +1335,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Kinoliving HD</caption>
+			<caption>Киноливинг HD</caption>
 			<channel_id>ch2069</channel_id>
 			<epg_id>ch2069</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2069.png</icon_url>
@@ -1409,7 +1415,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Suspense HD</caption>
+			<caption>911 HD</caption>
 			<channel_id>ch3310</channel_id>
 			<epg_id>ch3310</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3310.png</icon_url>
@@ -1454,10 +1460,10 @@
 			<epg_id>ch3914</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3914.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>6</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Action HD</caption>
+			<caption>BCU Action HDR</caption>
 			<channel_id>ch769</channel_id>
 			<epg_id>ch769</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/769.png</icon_url>
@@ -1465,7 +1471,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Catastrophe HD</caption>
+			<caption>BCU Catastrophe HDR</caption>
 			<channel_id>ch770</channel_id>
 			<epg_id>ch770</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/770.png</icon_url>
@@ -1473,7 +1479,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Cinema HD</caption>
+			<caption>BCU Cinema HDR</caption>
 			<channel_id>ch771</channel_id>
 			<epg_id>ch771</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/771.png</icon_url>
@@ -1481,7 +1487,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Cinema+ HD</caption>
+			<caption>BCU Cinema+ HDR</caption>
 			<channel_id>ch834</channel_id>
 			<epg_id>ch834</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/834.png</icon_url>
@@ -1497,7 +1503,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Cosmo HD</caption>
+			<caption>BCU Family HDR</caption>
 			<channel_id>ch1026</channel_id>
 			<epg_id>ch1026</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1026.png</icon_url>
@@ -1505,7 +1511,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Criminal HD</caption>
+			<caption>BCU Criminal HDR</caption>
 			<channel_id>ch827</channel_id>
 			<epg_id>ch827</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/827.png</icon_url>
@@ -1521,7 +1527,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Filmystic HD</caption>
+			<caption>BCU Filmystic HDR</caption>
 			<channel_id>ch774</channel_id>
 			<epg_id>ch774</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/774.png</icon_url>
@@ -1529,7 +1535,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU History HD</caption>
+			<caption>BCU History HDR</caption>
 			<channel_id>ch775</channel_id>
 			<epg_id>ch775</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/775.png</icon_url>
@@ -1625,7 +1631,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Romantic HD</caption>
+			<caption>BCU Romantic HDR</caption>
 			<channel_id>ch779</channel_id>
 			<epg_id>ch779</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/779.png</icon_url>
@@ -1633,7 +1639,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Romantic OLD</caption>
+			<caption>BCU Romantic OLD HDR</caption>
 			<channel_id>ch1545</channel_id>
 			<epg_id>ch1545</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1545.png</icon_url>
@@ -1649,7 +1655,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Russian HD</caption>
+			<caption>BCU Russian HDR</caption>
 			<channel_id>ch780</channel_id>
 			<epg_id>ch780</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/780.png</icon_url>
@@ -1697,7 +1703,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU СССР HD</caption>
+			<caption>BCU Fantasy HDR</caption>
 			<channel_id>ch789</channel_id>
 			<epg_id>ch789</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/789.png</icon_url>
@@ -1705,7 +1711,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Сваты HD</caption>
+			<caption>BCU Сваты HDR</caption>
 			<channel_id>ch145</channel_id>
 			<epg_id>ch145</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/145.png</icon_url>
@@ -3010,7 +3016,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>MM USSR Фантастика HD</caption>
+			<caption>MM USSR Драма HD</caption>
 			<channel_id>ch1227</channel_id>
 			<epg_id>ch1227</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1227.png</icon_url>
@@ -3055,6 +3061,7 @@
 			<epg_id>ch1236</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1236.png</icon_url>
 			<tv_category_id>5</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>MM Грайндхаус HD</caption>
@@ -5256,7 +5263,7 @@
 			<tvg_id>ch1619</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/1619.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Velilla TV Счастливы Bместе HD</caption>
@@ -5341,7 +5348,7 @@
 			<tvg_id>ch394</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/394.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Yosso TV C-Inquest</caption>
@@ -5456,6 +5463,102 @@
 			<icon_url>http://hls.gd/images/chIcons/1306.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мусагалиев HD</caption>
+			<channel_id>ch4104</channel_id>
+			<epg_id>ch4104</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4104.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Кухня HD</caption>
+			<channel_id>ch4102</channel_id>
+			<epg_id>ch4102</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4102.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Дочки HD</caption>
+			<channel_id>ch4094</channel_id>
+			<epg_id>ch4094</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4094.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Альбукерке HD</caption>
+			<channel_id>ch4052</channel_id>
+			<epg_id>ch4052</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4052.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мурка-ТВ HD</caption>
+			<channel_id>ch4162</channel_id>
+			<epg_id>ch4162</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4162.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM СМЕРШ-ТВ HD</caption>
+			<channel_id>ch4164</channel_id>
+			<epg_id>ch4164</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4164.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Универ HD</caption>
+			<channel_id>ch4153</channel_id>
+			<epg_id>ch4153</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4153.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Big Money HD</caption>
+			<channel_id>ch4172</channel_id>
+			<epg_id>ch4172</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4172.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Интрига HD</caption>
+			<channel_id>ch4176</channel_id>
+			<epg_id>ch4176</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4176.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Опера HD</caption>
+			<channel_id>ch4177</channel_id>
+			<epg_id>ch4177</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4177.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Фонари HD</caption>
+			<channel_id>ch4178</channel_id>
+			<epg_id>ch4178</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4178.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM БинТВ HD</caption>
+			<channel_id>ch4184</channel_id>
+			<epg_id>ch4184</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4184.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BCU Kids 4K</caption>
@@ -6180,7 +6283,7 @@
 			<tvg_id>ch2293</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2293.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Baby TV</caption>
@@ -6261,7 +6364,7 @@
 			<tvg_id>ch1735</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/1735.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Gulli Girl</caption>
@@ -6279,7 +6382,7 @@
 			<tvg_id>ch2332</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2332.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Jetix Anime</caption>
@@ -6288,7 +6391,7 @@
 			<tvg_id>ch3037</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3037.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Jetix Play</caption>
@@ -6297,7 +6400,7 @@
 			<tvg_id>ch2331</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2331.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>JimJam</caption>
@@ -6315,7 +6418,7 @@
 			<tvg_id>ch2829</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2829.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Liberty Disney FHD</caption>
@@ -6495,7 +6598,7 @@
 			<tvg_id>ch2651</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2651.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Disney Classic</caption>
@@ -6504,7 +6607,7 @@
 			<tvg_id>ch2658</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2658.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Disney Мультсериалы</caption>
@@ -6513,7 +6616,7 @@
 			<tvg_id>ch2659</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2659.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Pixar</caption>
@@ -6522,7 +6625,7 @@
 			<tvg_id>ch2680</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2680.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis RUS Мульт</caption>
@@ -6531,7 +6634,7 @@
 			<tvg_id>ch2683</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2683.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Tom And Jerry</caption>
@@ -6540,7 +6643,7 @@
 			<tvg_id>ch2693</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2693.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Лосяш</caption>
@@ -6549,7 +6652,7 @@
 			<tvg_id>ch2673</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2673.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Сквидвард</caption>
@@ -6558,7 +6661,7 @@
 			<tvg_id>ch2689</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2689.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Черепашки Нинзя</caption>
@@ -6567,7 +6670,7 @@
 			<tvg_id>ch2917</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2917.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky High Bunny HD</caption>
@@ -6603,7 +6706,7 @@
 			<tvg_id>ch2330</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2330.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>TiJi</caption>
@@ -6648,7 +6751,7 @@
 			<tvg_id>ch2456</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2456.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Yosso TV Kids</caption>
@@ -6813,7 +6916,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Уникум</caption>
+			<caption>Детский</caption>
 			<channel_id>ch478</channel_id>
 			<epg_id>ch478</epg_id>
 			<tvg_id>ch478</tvg_id>
@@ -6846,7 +6949,7 @@
 			<tvg_id>ch3132</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3132.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Velilla TV Cartoons Disney HD</caption>
@@ -6855,7 +6958,7 @@
 			<tvg_id>ch3153</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3153.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Velilla TV Том и Джерри HD</caption>
@@ -6864,7 +6967,7 @@
 			<tvg_id>ch3154</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3154.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Baby Time</caption>
@@ -6900,7 +7003,7 @@
 			<tvg_id>ch3296</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3296.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Kernel TV Аладдин</caption>
@@ -7287,7 +7390,7 @@
 			<tvg_id>ch3357</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3357.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Смайлик</caption>
@@ -7395,7 +7498,7 @@
 			<tvg_id>ch3913</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3913.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Kids HD</caption>
@@ -7404,7 +7507,7 @@
 			<tvg_id>ch4076</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4076.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Looney Tunes HD</caption>
@@ -7413,7 +7516,7 @@
 			<tvg_id>ch4058</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4058.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Tom and Jerry HD</caption>
@@ -7422,7 +7525,7 @@
 			<tvg_id>ch4059</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4059.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Альф HD</caption>
@@ -7431,7 +7534,7 @@
 			<tvg_id>ch4060</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4060.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Винни Пух и его друзья HD</caption>
@@ -7440,7 +7543,7 @@
 			<tvg_id>ch4061</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4061.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Лунтик HD</caption>
@@ -7449,7 +7552,7 @@
 			<tvg_id>ch4063</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4063.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Простоквашино HD</caption>
@@ -7458,7 +7561,7 @@
 			<tvg_id>ch4064</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4064.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Утиные Истории HD</caption>
@@ -7467,7 +7570,7 @@
 			<tvg_id>ch4065</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4065.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Черепашки-Ниндзя HD</caption>
@@ -7476,7 +7579,7 @@
 			<tvg_id>ch4066</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4066.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Черный Плащ HD</caption>
@@ -7485,7 +7588,7 @@
 			<tvg_id>ch4067</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4067.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Чип и Дейл HD</caption>
@@ -7494,7 +7597,7 @@
 			<tvg_id>ch4068</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4068.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Мультики HD</caption>
@@ -7503,7 +7606,7 @@
 			<tvg_id>ch4090</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4090.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>TEAM Сказки HD</caption>
@@ -7543,7 +7646,31 @@
 			<epg_id>ch1558</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1558.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Никелодеон</caption>
+			<channel_id>ch4159</channel_id>
+			<epg_id>ch4159</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4159.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Губка Боб HD</caption>
+			<channel_id>ch4173</channel_id>
+			<epg_id>ch4173</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4173.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Чудо-Мульт HD</caption>
+			<channel_id>ch4175</channel_id>
+			<epg_id>ch4175</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4175.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>КХЛ Prime HD</caption>
@@ -7727,7 +7854,7 @@
 			<epg_id>ch135</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/135.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Премьер HD</caption>
@@ -7855,7 +7982,7 @@
 			<epg_id>ch1702</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1702.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Мяч HD</caption>
@@ -7968,7 +8095,7 @@
 			<epg_id>ch2502</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2502.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Старт Баскет HD</caption>
@@ -7976,10 +8103,10 @@
 			<epg_id>ch3912</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3912.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Мир Баскетбола</caption>
+			<caption>Мото Драйв HD</caption>
 			<channel_id>ch567</channel_id>
 			<epg_id>ch567</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/567.png</icon_url>
@@ -8000,6 +8127,7 @@
 			<epg_id>ch3826</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3826.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Сила HD</caption>
@@ -8007,6 +8135,7 @@
 			<epg_id>ch3827</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3827.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>БУМ TV</caption>
@@ -8014,6 +8143,7 @@
 			<epg_id>ch3828</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3828.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Trace Sport Stars HD</caption>
@@ -8021,7 +8151,7 @@
 			<epg_id>ch3353</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3353.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Окко Спорт HD (без гарантии)</caption>
@@ -8045,7 +8175,7 @@
 			<epg_id>ch2863</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2863.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Окко Чемпионат HD</caption>
@@ -8061,7 +8191,7 @@
 			<epg_id>ch2810</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2810.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Box Be ON Edge HD</caption>
@@ -8888,6 +9018,7 @@
 			<epg_id>ch1062</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1062.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>SE: V Sport 1 HD</caption>
@@ -9275,6 +9406,7 @@
 			<epg_id>ch147</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/147.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>NL: Ziggo Sport 4 HD</caption>
@@ -9304,6 +9436,7 @@
 			<epg_id>ch2753</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2753.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>HK: Now Sports 2 HD</caption>
@@ -9311,6 +9444,7 @@
 			<epg_id>ch2755</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2755.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>HK: Now Sports 3 HD</caption>
@@ -9325,6 +9459,7 @@
 			<epg_id>ch1905</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1905.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>HK: Now Sports 5 HD</caption>
@@ -9395,6 +9530,7 @@
 			<epg_id>ch2811</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2811.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>NZ: Sky Sport Premier League HD</caption>
@@ -9402,6 +9538,7 @@
 			<epg_id>ch979</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/979.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>NZ: Sky Sport 01</caption>
@@ -9409,6 +9546,7 @@
 			<epg_id>ch2812</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2812.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>NZ: Sky Sport 02</caption>
@@ -9416,6 +9554,7 @@
 			<epg_id>ch2813</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2813.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>NZ: Sky Sport 03</caption>
@@ -9423,6 +9562,7 @@
 			<epg_id>ch2088</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2088.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>NZ: Sky Sport 04</caption>
@@ -9430,6 +9570,7 @@
 			<epg_id>ch154</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/154.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>NZ: Sky Sport 05</caption>
@@ -10133,7 +10274,7 @@
 			<tv_category_id>10</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>RU.TV</caption>
+			<caption>РУ.ТВ</caption>
 			<channel_id>ch027</channel_id>
 			<epg_id>ch027</epg_id>
 			<tvg_id>ch027</tvg_id>
@@ -10232,7 +10373,7 @@
 			<tvg_id>ch3772</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3772.png</icon_url>
 			<tv_category_id>10</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>VeleS Dj Set</caption>
@@ -10267,6 +10408,7 @@
 			<tvg_id>ch2871</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2871.png</icon_url>
 			<tv_category_id>10</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Velilla TV Magenta Musik Festivals HD</caption>
@@ -10275,7 +10417,7 @@
 			<tvg_id>ch2333</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2333.png</icon_url>
 			<tv_category_id>10</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Velilla TV Pop And Rock Concerts HD</caption>
@@ -10284,6 +10426,7 @@
 			<tvg_id>ch2767</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2767.png</icon_url>
 			<tv_category_id>10</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Velilla TV Russiandance 90s</caption>
@@ -10361,7 +10504,7 @@
 			<tv_category_id>10</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Танцуй</caption>
+			<caption>Страна FM</caption>
 			<channel_id>ch588</channel_id>
 			<epg_id>ch588</epg_id>
 			<tvg_id>ch588</tvg_id>
@@ -10385,13 +10528,37 @@
 			<tv_category_id>10</tv_category_id>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM Авторадио HD</caption>
+			<channel_id>ch4152</channel_id>
+			<epg_id>ch4152</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4152.png</icon_url>
+			<tv_category_id>10</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM НейроМикс HD</caption>
+			<channel_id>ch4168</channel_id>
+			<epg_id>ch4168</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4168.png</icon_url>
+			<tv_category_id>10</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Stage TV HD</caption>
+			<channel_id>ch4183</channel_id>
+			<epg_id>ch4183</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4183.png</icon_url>
+			<tv_category_id>10</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>365 дней ТВ</caption>
 			<channel_id>ch443</channel_id>
 			<epg_id>ch443</epg_id>
 			<tvg_id>ch443</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/443.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BOX Mayday HD</caption>
@@ -10400,7 +10567,7 @@
 			<tvg_id>ch2313</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2313.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BOX Memory HD</caption>
@@ -10409,7 +10576,7 @@
 			<tvg_id>ch2294</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2294.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BOX Stories HD</caption>
@@ -10418,7 +10585,7 @@
 			<tvg_id>ch2303</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2303.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BOX Travel HD</caption>
@@ -10427,7 +10594,7 @@
 			<tvg_id>ch2304</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2304.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Bridge TV Шлягер</caption>
@@ -10444,7 +10611,7 @@
 			<tvg_id>ch441</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/441.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Discovery Channel HD</caption>
@@ -10453,7 +10620,7 @@
 			<tvg_id>ch123</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/123.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Discovery Science HD</caption>
@@ -10462,7 +10629,7 @@
 			<tvg_id>ch722</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/722.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>DocuBox HD</caption>
@@ -10471,7 +10638,7 @@
 			<tvg_id>ch656</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/656.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>HGTV HD</caption>
@@ -10480,7 +10647,7 @@
 			<tvg_id>ch723</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/723.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>History HD</caption>
@@ -10489,7 +10656,7 @@
 			<tvg_id>ch432</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/432.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>History2 HD</caption>
@@ -10498,7 +10665,7 @@
 			<tvg_id>ch433</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/433.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Investigation Discovery HD</caption>
@@ -10507,7 +10674,7 @@
 			<tvg_id>ch434</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/434.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>MM Experiment HD</caption>
@@ -10516,7 +10683,7 @@
 			<tvg_id>ch1952</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/1952.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>MM Открытия HD</caption>
@@ -10525,7 +10692,7 @@
 			<tvg_id>ch1955</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/1955.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Museum UHD</caption>
@@ -10542,7 +10709,7 @@
 			<tvg_id>ch125</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/125.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>RTG HD</caption>
@@ -10551,7 +10718,7 @@
 			<tvg_id>ch444</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/444.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>RTG TV</caption>
@@ -10560,7 +10727,7 @@
 			<tvg_id>ch629</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/629.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky High Brain HD</caption>
@@ -10587,7 +10754,7 @@
 			<tvg_id>ch718</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/718.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>TLC HD</caption>
@@ -10596,7 +10763,7 @@
 			<tvg_id>ch435</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/435.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Terra HD</caption>
@@ -10605,7 +10772,7 @@
 			<tvg_id>ch2078</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2078.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Travel Channel HD</caption>
@@ -10614,7 +10781,7 @@
 			<tvg_id>ch445</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/445.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Travel+Adventure HD</caption>
@@ -10623,7 +10790,7 @@
 			<tvg_id>ch446</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/446.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viju History `HD</caption>
@@ -10632,7 +10799,7 @@
 			<tvg_id>ch126</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/126.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Арсенал HD</caption>
@@ -10650,7 +10817,7 @@
 			<tvg_id>ch533</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/533.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Глазами туриста HD</caption>
@@ -10659,7 +10826,7 @@
 			<tvg_id>ch632</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/632.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Доктор HD</caption>
@@ -10668,7 +10835,7 @@
 			<tvg_id>ch440</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/440.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Загородный int HD</caption>
@@ -10686,7 +10853,7 @@
 			<tvg_id>ch539</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/539.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>История</caption>
@@ -10695,7 +10862,7 @@
 			<tvg_id>ch442</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/442.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Космический HD</caption>
@@ -10704,7 +10871,7 @@
 			<tvg_id>ch436</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/436.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>КтоКуда</caption>
@@ -10713,7 +10880,7 @@
 			<tvg_id>ch719</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/719.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Мир Вокруг HD</caption>
@@ -10722,7 +10889,7 @@
 			<tvg_id>ch664</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/664.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Моя Планета HD</caption>
@@ -10731,7 +10898,7 @@
 			<tvg_id>ch142</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/142.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Мужской</caption>
@@ -10740,7 +10907,7 @@
 			<tvg_id>ch522</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/522.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Нано HD</caption>
@@ -10749,7 +10916,7 @@
 			<tvg_id>ch437</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/437.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Наука 2.0 HD</caption>
@@ -10758,7 +10925,7 @@
 			<tvg_id>ch073</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/73.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Оружие</caption>
@@ -10767,7 +10934,7 @@
 			<tvg_id>ch327</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/327.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Поехали! HD</caption>
@@ -10776,7 +10943,7 @@
 			<tvg_id>ch710</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/710.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Приключения HD</caption>
@@ -10785,7 +10952,7 @@
 			<tvg_id>ch143</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/143.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Пёс и Ко</caption>
@@ -10794,7 +10961,7 @@
 			<tvg_id>ch520</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/520.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Galaxy HD</caption>
@@ -10803,7 +10970,7 @@
 			<tvg_id>ch148</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/148.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Телекафе</caption>
@@ -10812,7 +10979,7 @@
 			<tvg_id>ch630</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/630.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Телепутешествия</caption>
@@ -10821,7 +10988,7 @@
 			<tvg_id>ch659</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/659.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Техно 24</caption>
@@ -10830,7 +10997,7 @@
 			<tvg_id>ch438</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/438.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Liberty Наука FHD</caption>
@@ -10839,7 +11006,7 @@
 			<tvg_id>ch1777</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/1777.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BOX Travel Premiere HD</caption>
@@ -10848,7 +11015,7 @@
 			<tvg_id>ch2490</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2490.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Yosso TV Travel</caption>
@@ -10857,7 +11024,7 @@
 			<tvg_id>ch2606</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2606.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Yosso TV Science</caption>
@@ -10866,7 +11033,7 @@
 			<tvg_id>ch2605</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2605.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Liberty Music German FHD</caption>
@@ -10884,7 +11051,7 @@
 			<tvg_id>ch2670</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2670.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Учим Английский</caption>
@@ -10893,7 +11060,7 @@
 			<tvg_id>ch2671</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2671.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Учим Испанский</caption>
@@ -10902,7 +11069,7 @@
 			<tvg_id>ch2672</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2672.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky High Doc HD</caption>
@@ -10929,7 +11096,7 @@
 			<tvg_id>ch2924</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2924.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>The Explorers HD</caption>
@@ -10965,7 +11132,7 @@
 			<tvg_id>ch3356</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3356.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>English Class HD</caption>
@@ -10974,7 +11141,7 @@
 			<tvg_id>ch3053</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3053.png</icon_url>
 			<tv_category_id>11</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>TVPlay Истории Средиземья HD</caption>
@@ -11171,7 +11338,7 @@
 			<tvg_id>ch2454</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2454.png</icon_url>
 			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Liberty BBC FHD</caption>
@@ -11234,7 +11401,7 @@
 			<tvg_id>ch2847</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2847.png</icon_url>
 			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Animals</caption>
@@ -11243,7 +11410,7 @@
 			<tvg_id>ch2648</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2648.png</icon_url>
 			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Рыбалка</caption>
@@ -11252,7 +11419,7 @@
 			<tvg_id>ch2664</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2664.png</icon_url>
 			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Наша Планета</caption>
@@ -11261,7 +11428,7 @@
 			<tvg_id>ch2679</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2679.png</icon_url>
 			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Выживание</caption>
@@ -11270,7 +11437,7 @@
 			<tvg_id>ch2691</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2691.png</icon_url>
 			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Выжить Вместе</caption>
@@ -11279,7 +11446,7 @@
 			<tvg_id>ch2692</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2692.png</icon_url>
 			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Лапки LIVE HD</caption>
@@ -11288,7 +11455,7 @@
 			<tvg_id>ch3302</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3302.png</icon_url>
 			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Рыболов</caption>
@@ -11297,6 +11464,7 @@
 			<tvg_id>ch3813</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3813.png</icon_url>
 			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Zoo TV</caption>
@@ -11305,7 +11473,7 @@
 			<tvg_id>ch2877</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2877.png</icon_url>
 			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Точка отрыва HD</caption>
@@ -11322,7 +11490,7 @@
 			<tvg_id>ch076</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/76.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>360 HD</caption>
@@ -11331,7 +11499,7 @@
 			<tvg_id>ch516</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/516.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BOX Docu. HD</caption>
@@ -11340,7 +11508,7 @@
 			<tvg_id>ch2286</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2286.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BOX Game HD</caption>
@@ -11349,7 +11517,7 @@
 			<tvg_id>ch2289</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2289.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Clubbing TV HD</caption>
@@ -11383,7 +11551,7 @@
 			<tvg_id>ch454</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/454.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Точка РФ HD</caption>
@@ -11392,7 +11560,7 @@
 			<tvg_id>ch122</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/122.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>HТB Cтиль</caption>
@@ -11401,7 +11569,7 @@
 			<tvg_id>ch120</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/120.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>MM OldSchool HD</caption>
@@ -11436,7 +11604,7 @@
 			<tvg_id>ch439</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/439.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Curiosity Stream HD</caption>
@@ -11445,7 +11613,7 @@
 			<tvg_id>ch556</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/556.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky High Tanos S HD</caption>
@@ -11488,7 +11656,7 @@
 			<tvg_id>ch011</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/11.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>АВТО 24</caption>
@@ -11497,7 +11665,7 @@
 			<tvg_id>ch016</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/16.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Авто плюс HD</caption>
@@ -11506,7 +11674,7 @@
 			<tvg_id>ch456</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/456.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Анекдот ТВ</caption>
@@ -11524,7 +11692,7 @@
 			<tvg_id>ch075</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/75.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Вопросы и ответы</caption>
@@ -11533,7 +11701,7 @@
 			<tvg_id>ch426</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/426.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Время</caption>
@@ -11542,7 +11710,7 @@
 			<tvg_id>ch118</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/118.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Доверие</caption>
@@ -11551,7 +11719,7 @@
 			<tvg_id>ch534</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/534.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Домашние животные</caption>
@@ -11560,7 +11728,7 @@
 			<tvg_id>ch626</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/626.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Еда</caption>
@@ -11569,7 +11737,7 @@
 			<tvg_id>ch538</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/538.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Жар Птица</caption>
@@ -11604,7 +11772,7 @@
 			<tvg_id>ch106</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/106.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Ключ ТВ HD</caption>
@@ -11622,7 +11790,7 @@
 			<tvg_id>ch540</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/540.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Кто есть кто</caption>
@@ -11631,7 +11799,7 @@
 			<tvg_id>ch616</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/616.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Кухня ТВ HD</caption>
@@ -11640,7 +11808,7 @@
 			<tvg_id>ch046</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/46.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>ЛДПР ТВ</caption>
@@ -11666,7 +11834,7 @@
 			<tvg_id>ch392</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/392.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>НТВ Право</caption>
@@ -11675,7 +11843,7 @@
 			<tvg_id>ch612</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/612.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>НСТ</caption>
@@ -11693,7 +11861,7 @@
 			<tvg_id>ch113</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/113.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>ОТР</caption>
@@ -11702,7 +11870,7 @@
 			<tvg_id>ch405</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/405.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Перец International</caption>
@@ -11711,7 +11879,7 @@
 			<tvg_id>ch633</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/633.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Психология</caption>
@@ -11720,7 +11888,7 @@
 			<tvg_id>ch625</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/625.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>СТС love</caption>
@@ -11729,7 +11897,7 @@
 			<tvg_id>ch111</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/111.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Сарафан</caption>
@@ -11747,7 +11915,7 @@
 			<tvg_id>ch518</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/518.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Спас</caption>
@@ -11756,7 +11924,7 @@
 			<tvg_id>ch517</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/517.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Суббота HD</caption>
@@ -11765,7 +11933,7 @@
 			<tvg_id>ch414</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/414.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>NZ: Sky Sport 9</caption>
@@ -11782,7 +11950,7 @@
 			<tvg_id>ch507</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/507.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Усадьба</caption>
@@ -11800,7 +11968,7 @@
 			<tvg_id>ch628</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/628.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Че</caption>
@@ -11809,7 +11977,7 @@
 			<tvg_id>ch109</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/109.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Ю</caption>
@@ -11818,7 +11986,7 @@
 			<tvg_id>ch420</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/420.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Ювелирочка</caption>
@@ -11853,7 +12021,7 @@
 			<tvg_id>ch2881</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2881.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Oasis Друзья Друзя</caption>
@@ -11862,7 +12030,7 @@
 			<tvg_id>ch2661</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2661.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Аппетитный HD</caption>
@@ -11880,7 +12048,7 @@
 			<tvg_id>ch3329</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3329.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Ратник HD</caption>
@@ -11889,7 +12057,7 @@
 			<tvg_id>ch3320</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3320.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Плюс Минус 16 HD</caption>
@@ -11898,7 +12066,7 @@
 			<tvg_id>ch3326</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3326.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Epic HD</caption>
@@ -11907,7 +12075,7 @@
 			<tvg_id>ch3328</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3328.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>ТНВ Планета</caption>
@@ -11925,7 +12093,7 @@
 			<tvg_id>ch3325</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3325.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>TVM Channel</caption>
@@ -11934,7 +12102,7 @@
 			<tvg_id>ch3327</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3327.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>SkyCam 100500</caption>
@@ -11943,7 +12111,7 @@
 			<tvg_id>ch3147</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3147.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>SkyCam Relax</caption>
@@ -11978,7 +12146,7 @@
 			<tvg_id>ch3333</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3333.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BOX Gurman HD</caption>
@@ -11987,7 +12155,7 @@
 			<tvg_id>ch3055</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3055.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KBC +100500</caption>
@@ -11996,7 +12164,7 @@
 			<tvg_id>ch2830</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2830.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Миллет HD</caption>
@@ -12005,7 +12173,7 @@
 			<tvg_id>ch3422</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3422.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>TVPlay Как это Было HD</caption>
@@ -12023,7 +12191,7 @@
 			<tvg_id>ch3832</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3832.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Наша Тема</caption>
@@ -12032,7 +12200,7 @@
 			<tvg_id>ch3834</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3834.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Тонус</caption>
@@ -12041,7 +12209,7 @@
 			<tvg_id>ch3814</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3814.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Калейдоскоп TV</caption>
@@ -12050,7 +12218,7 @@
 			<tvg_id>ch3829</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3829.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Большой эфир HD</caption>
@@ -12059,7 +12227,7 @@
 			<tvg_id>ch3830</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3830.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Центральное Tелевидение HD</caption>
@@ -12068,7 +12236,7 @@
 			<tvg_id>ch3831</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3831.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>TVPlay Фитиль HD</caption>
@@ -12185,7 +12353,7 @@
 			<tvg_id>ch2709</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2709.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KLI Битва Экстрасенсов HD</caption>
@@ -12194,7 +12362,7 @@
 			<tvg_id>ch4086</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4086.png</icon_url>
 			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Легенда</caption>
@@ -12205,11 +12373,123 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM вДудь HD</caption>
+			<channel_id>ch4050</channel_id>
+			<epg_id>ch4050</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4050.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Поговорить HD</caption>
+			<channel_id>ch4097</channel_id>
+			<epg_id>ch4097</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4097.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Без Сахара HD</caption>
+			<channel_id>ch4053</channel_id>
+			<epg_id>ch4053</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4053.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Muzloft HD</caption>
+			<channel_id>ch4055</channel_id>
+			<epg_id>ch4055</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4055.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM За Тайнами HD</caption>
+			<channel_id>ch4056</channel_id>
+			<epg_id>ch4056</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4056.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Скажи HD</caption>
+			<channel_id>ch4096</channel_id>
+			<epg_id>ch4096</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4096.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мясников HD</caption>
+			<channel_id>ch4106</channel_id>
+			<epg_id>ch4106</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4106.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Варламов HD</caption>
+			<channel_id>ch4113</channel_id>
+			<epg_id>ch4113</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4113.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM НаучДок HD</caption>
+			<channel_id>ch4132</channel_id>
+			<epg_id>ch4132</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4132.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM TheЛюди HD</caption>
+			<channel_id>ch4151</channel_id>
+			<epg_id>ch4151</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4151.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ГотовьКа HD</caption>
+			<channel_id>ch4158</channel_id>
+			<epg_id>ch4158</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4158.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ТревелШоу HD</caption>
+			<channel_id>ch4150</channel_id>
+			<epg_id>ch4150</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4150.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Квартирник HD</caption>
+			<channel_id>ch4157</channel_id>
+			<epg_id>ch4157</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4157.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Большие Идеи HD</caption>
+			<channel_id>ch4166</channel_id>
+			<epg_id>ch4166</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4166.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Русская ночь</caption>
 			<channel_id>ch049</channel_id>
 			<epg_id>ch049</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/49.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12217,7 +12497,7 @@
 			<channel_id>ch050</channel_id>
 			<epg_id>ch050</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/50.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12225,7 +12505,7 @@
 			<channel_id>ch094</channel_id>
 			<epg_id>ch094</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/94.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12233,7 +12513,7 @@
 			<channel_id>ch093</channel_id>
 			<epg_id>ch093</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/93.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12241,7 +12521,7 @@
 			<channel_id>ch096</channel_id>
 			<epg_id>ch096</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/96.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12249,7 +12529,7 @@
 			<channel_id>ch097</channel_id>
 			<epg_id>ch097</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/97.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12257,7 +12537,7 @@
 			<channel_id>ch381</channel_id>
 			<epg_id>ch381</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/381.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12265,7 +12545,7 @@
 			<channel_id>ch819</channel_id>
 			<epg_id>ch819</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/819.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12273,7 +12553,7 @@
 			<channel_id>ch791</channel_id>
 			<epg_id>ch791</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/791.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12281,7 +12561,7 @@
 			<channel_id>ch826</channel_id>
 			<epg_id>ch826</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/826.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12289,7 +12569,7 @@
 			<channel_id>ch805</channel_id>
 			<epg_id>ch805</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/805.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12297,7 +12577,7 @@
 			<channel_id>ch842</channel_id>
 			<epg_id>ch842</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/842.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12305,7 +12585,7 @@
 			<channel_id>ch380</channel_id>
 			<epg_id>ch380</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/380.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12313,7 +12593,7 @@
 			<channel_id>ch248</channel_id>
 			<epg_id>ch248</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/248.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12321,7 +12601,7 @@
 			<channel_id>ch810</channel_id>
 			<epg_id>ch810</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/810.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12329,7 +12609,7 @@
 			<channel_id>ch793</channel_id>
 			<epg_id>ch793</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/793.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12337,7 +12617,7 @@
 			<channel_id>ch051</channel_id>
 			<epg_id>ch051</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/51.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12345,7 +12625,7 @@
 			<channel_id>ch792</channel_id>
 			<epg_id>ch792</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/792.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12353,7 +12633,7 @@
 			<channel_id>ch246</channel_id>
 			<epg_id>ch246</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/246.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12361,7 +12641,7 @@
 			<channel_id>ch795</channel_id>
 			<epg_id>ch795</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/795.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12369,7 +12649,7 @@
 			<channel_id>ch377</channel_id>
 			<epg_id>ch377</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/377.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12377,7 +12657,7 @@
 			<channel_id>ch376</channel_id>
 			<epg_id>ch376</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/376.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12385,7 +12665,7 @@
 			<channel_id>ch291</channel_id>
 			<epg_id>ch291</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/291.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12393,7 +12673,7 @@
 			<channel_id>ch052</channel_id>
 			<epg_id>ch052</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/52.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12401,7 +12681,7 @@
 			<channel_id>ch801</channel_id>
 			<epg_id>ch801</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/801.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12409,7 +12689,7 @@
 			<channel_id>ch803</channel_id>
 			<epg_id>ch803</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/803.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12417,7 +12697,7 @@
 			<channel_id>ch794</channel_id>
 			<epg_id>ch794</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/794.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12425,7 +12705,7 @@
 			<channel_id>ch799</channel_id>
 			<epg_id>ch799</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/799.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12433,7 +12713,7 @@
 			<channel_id>ch798</channel_id>
 			<epg_id>ch798</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/798.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12441,7 +12721,7 @@
 			<channel_id>ch800</channel_id>
 			<epg_id>ch800</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/800.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12449,7 +12729,7 @@
 			<channel_id>ch824</channel_id>
 			<epg_id>ch824</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/824.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12457,7 +12737,7 @@
 			<channel_id>ch250</channel_id>
 			<epg_id>ch250</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/250.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12465,7 +12745,7 @@
 			<channel_id>ch249</channel_id>
 			<epg_id>ch249</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/249.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12473,7 +12753,7 @@
 			<channel_id>ch290</channel_id>
 			<epg_id>ch290</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/290.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12481,7 +12761,7 @@
 			<channel_id>ch375</channel_id>
 			<epg_id>ch375</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/375.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12489,7 +12769,7 @@
 			<channel_id>ch823</channel_id>
 			<epg_id>ch823</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/823.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12497,7 +12777,7 @@
 			<channel_id>ch289</channel_id>
 			<epg_id>ch289</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/289.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12505,7 +12785,7 @@
 			<channel_id>ch809</channel_id>
 			<epg_id>ch809</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/809.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12513,7 +12793,7 @@
 			<channel_id>ch813</channel_id>
 			<epg_id>ch813</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/813.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12521,7 +12801,7 @@
 			<channel_id>ch807</channel_id>
 			<epg_id>ch807</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/807.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12529,7 +12809,7 @@
 			<channel_id>ch850</channel_id>
 			<epg_id>ch850</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/850.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12537,7 +12817,7 @@
 			<channel_id>ch815</channel_id>
 			<epg_id>ch815</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/815.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12545,7 +12825,7 @@
 			<channel_id>ch817</channel_id>
 			<epg_id>ch817</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/817.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12553,7 +12833,7 @@
 			<channel_id>ch806</channel_id>
 			<epg_id>ch806</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/806.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12561,7 +12841,7 @@
 			<channel_id>ch292</channel_id>
 			<epg_id>ch292</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/292.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12569,7 +12849,7 @@
 			<channel_id>ch816</channel_id>
 			<epg_id>ch816</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/816.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12577,7 +12857,7 @@
 			<channel_id>ch802</channel_id>
 			<epg_id>ch802</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/802.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12585,7 +12865,7 @@
 			<channel_id>ch814</channel_id>
 			<epg_id>ch814</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/814.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12593,7 +12873,7 @@
 			<channel_id>ch247</channel_id>
 			<epg_id>ch247</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/247.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12601,7 +12881,7 @@
 			<channel_id>ch797</channel_id>
 			<epg_id>ch797</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/797.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12609,7 +12889,7 @@
 			<channel_id>ch820</channel_id>
 			<epg_id>ch820</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/820.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12617,7 +12897,7 @@
 			<channel_id>ch804</channel_id>
 			<epg_id>ch804</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/804.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12625,7 +12905,7 @@
 			<channel_id>ch812</channel_id>
 			<epg_id>ch812</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/812.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12633,7 +12913,7 @@
 			<channel_id>ch811</channel_id>
 			<epg_id>ch811</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/811.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12641,7 +12921,7 @@
 			<channel_id>ch821</channel_id>
 			<epg_id>ch821</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/821.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12649,7 +12929,7 @@
 			<channel_id>ch822</channel_id>
 			<epg_id>ch822</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/822.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12657,7 +12937,7 @@
 			<channel_id>ch818</channel_id>
 			<epg_id>ch818</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/818.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12665,7 +12945,7 @@
 			<channel_id>ch825</channel_id>
 			<epg_id>ch825</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/825.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12673,7 +12953,7 @@
 			<channel_id>ch851</channel_id>
 			<epg_id>ch851</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/851.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12681,7 +12961,7 @@
 			<channel_id>ch808</channel_id>
 			<epg_id>ch808</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/808.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12689,7 +12969,7 @@
 			<channel_id>ch836</channel_id>
 			<epg_id>ch836</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/836.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12697,7 +12977,7 @@
 			<channel_id>ch837</channel_id>
 			<epg_id>ch837</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/837.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12705,7 +12985,7 @@
 			<channel_id>ch838</channel_id>
 			<epg_id>ch838</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/838.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12713,7 +12993,7 @@
 			<channel_id>ch839</channel_id>
 			<epg_id>ch839</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/839.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12721,7 +13001,7 @@
 			<channel_id>ch840</channel_id>
 			<epg_id>ch840</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/840.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12729,7 +13009,7 @@
 			<channel_id>ch841</channel_id>
 			<epg_id>ch841</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/841.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12737,7 +13017,7 @@
 			<channel_id>ch1893</channel_id>
 			<epg_id>ch1893</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1893.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12745,7 +13025,7 @@
 			<channel_id>ch1546</channel_id>
 			<epg_id>ch1546</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1546.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<archive>3</archive>
 			<protected>1</protected>
 		</tv_channel>
@@ -12754,7 +13034,7 @@
 			<channel_id>ch1756</channel_id>
 			<epg_id>ch1756</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1756.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<archive>3</archive>
 			<protected>1</protected>
 		</tv_channel>
@@ -12763,7 +13043,7 @@
 			<channel_id>ch1302</channel_id>
 			<epg_id>ch1302</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1302.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<archive>3</archive>
 			<protected>1</protected>
 		</tv_channel>
@@ -12772,7 +13052,7 @@
 			<channel_id>ch3179</channel_id>
 			<epg_id>ch3179</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3179.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12780,7 +13060,7 @@
 			<channel_id>ch3100</channel_id>
 			<epg_id>ch3100</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3100.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12788,15 +13068,15 @@
 			<channel_id>ch3101</channel_id>
 			<epg_id>ch3101</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3101.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Velilla TV Adult Channel HD</caption>
+			<caption>Tushy HD</caption>
 			<channel_id>ch3181</channel_id>
 			<epg_id>ch3181</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3181.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12804,7 +13084,7 @@
 			<channel_id>ch1987</channel_id>
 			<epg_id>ch1987</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1987.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12812,7 +13092,7 @@
 			<channel_id>ch2896</channel_id>
 			<epg_id>ch2896</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2896.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12820,7 +13100,7 @@
 			<channel_id>ch2897</channel_id>
 			<epg_id>ch2897</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2897.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12828,7 +13108,7 @@
 			<channel_id>ch2898</channel_id>
 			<epg_id>ch2898</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2898.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12836,7 +13116,7 @@
 			<channel_id>ch2899</channel_id>
 			<epg_id>ch2899</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2899.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12844,7 +13124,7 @@
 			<channel_id>ch2900</channel_id>
 			<epg_id>ch2900</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2900.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12852,7 +13132,7 @@
 			<channel_id>ch2901</channel_id>
 			<epg_id>ch2901</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2901.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12860,7 +13140,7 @@
 			<channel_id>ch2902</channel_id>
 			<epg_id>ch2902</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2902.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12868,7 +13148,7 @@
 			<channel_id>ch2903</channel_id>
 			<epg_id>ch2903</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2903.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12876,7 +13156,7 @@
 			<channel_id>ch2904</channel_id>
 			<epg_id>ch2904</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2904.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12884,7 +13164,7 @@
 			<channel_id>ch2905</channel_id>
 			<epg_id>ch2905</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2905.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12892,7 +13172,7 @@
 			<channel_id>ch2906</channel_id>
 			<epg_id>ch2906</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2906.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12900,7 +13180,7 @@
 			<channel_id>ch2907</channel_id>
 			<epg_id>ch2907</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2907.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12908,7 +13188,7 @@
 			<channel_id>ch2908</channel_id>
 			<epg_id>ch2908</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2908.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12916,7 +13196,7 @@
 			<channel_id>ch2909</channel_id>
 			<epg_id>ch2909</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2909.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12924,7 +13204,7 @@
 			<channel_id>ch2910</channel_id>
 			<epg_id>ch2910</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2910.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12932,7 +13212,7 @@
 			<channel_id>ch2911</channel_id>
 			<epg_id>ch2911</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2911.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12940,7 +13220,7 @@
 			<channel_id>ch2912</channel_id>
 			<epg_id>ch2912</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2912.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12948,7 +13228,7 @@
 			<channel_id>ch2913</channel_id>
 			<epg_id>ch2913</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2913.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12956,7 +13236,7 @@
 			<channel_id>ch2914</channel_id>
 			<epg_id>ch2914</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2914.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12964,7 +13244,7 @@
 			<channel_id>ch2915</channel_id>
 			<epg_id>ch2915</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2915.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12972,7 +13252,7 @@
 			<channel_id>ch2938</channel_id>
 			<epg_id>ch2938</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2938.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12980,7 +13260,7 @@
 			<channel_id>ch2939</channel_id>
 			<epg_id>ch2939</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2939.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12988,7 +13268,7 @@
 			<channel_id>ch2940</channel_id>
 			<epg_id>ch2940</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2940.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -12996,7 +13276,7 @@
 			<channel_id>ch2941</channel_id>
 			<epg_id>ch2941</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2941.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13004,7 +13284,7 @@
 			<channel_id>ch2942</channel_id>
 			<epg_id>ch2942</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2942.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13012,7 +13292,7 @@
 			<channel_id>ch2943</channel_id>
 			<epg_id>ch2943</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2943.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13020,7 +13300,7 @@
 			<channel_id>ch2944</channel_id>
 			<epg_id>ch2944</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2944.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13028,7 +13308,7 @@
 			<channel_id>ch2945</channel_id>
 			<epg_id>ch2945</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2945.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13036,7 +13316,7 @@
 			<channel_id>ch2946</channel_id>
 			<epg_id>ch2946</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2946.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13044,7 +13324,7 @@
 			<channel_id>ch2947</channel_id>
 			<epg_id>ch2947</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2947.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13052,7 +13332,7 @@
 			<channel_id>ch2948</channel_id>
 			<epg_id>ch2948</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2948.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13060,7 +13340,7 @@
 			<channel_id>ch2949</channel_id>
 			<epg_id>ch2949</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2949.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13068,7 +13348,7 @@
 			<channel_id>ch2950</channel_id>
 			<epg_id>ch2950</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2950.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13076,7 +13356,7 @@
 			<channel_id>ch2951</channel_id>
 			<epg_id>ch2951</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2951.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13084,7 +13364,7 @@
 			<channel_id>ch2952</channel_id>
 			<epg_id>ch2952</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2952.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13092,7 +13372,7 @@
 			<channel_id>ch2953</channel_id>
 			<epg_id>ch2953</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2953.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13100,7 +13380,7 @@
 			<channel_id>ch2954</channel_id>
 			<epg_id>ch2954</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2954.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13108,7 +13388,7 @@
 			<channel_id>ch2955</channel_id>
 			<epg_id>ch2955</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2955.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13116,7 +13396,7 @@
 			<channel_id>ch3787</channel_id>
 			<epg_id>ch3787</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3787.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13124,7 +13404,7 @@
 			<channel_id>ch3788</channel_id>
 			<epg_id>ch3788</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3788.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13132,7 +13412,7 @@
 			<channel_id>ch3789</channel_id>
 			<epg_id>ch3789</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3789.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 	</tv_channels>

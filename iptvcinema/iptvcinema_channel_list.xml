@@ -35,11 +35,6 @@
 			<icon_url>plugin_file://icons/categories/eyemedia.png</icon_url>
 		</tv_category>
 		<tv_category>
-			<id>7</id>
-			<caption>KLI Media</caption>
-			<icon_url>plugin_file://icons/categories/kli.png</icon_url>
-		</tv_category>
-		<tv_category>
 			<id>8</id>
 			<caption>Magic</caption>
 			<icon_url>plugin_file://icons/categories/Magic.png</icon_url>
@@ -98,11 +93,6 @@
 			<id>19</id>
 			<caption>GL</caption>
 			<icon_url>plugin_file://icons/categories/GoldLine.png</icon_url>
-		</tv_category>
-		<tv_category>
-			<id>20</id>
-			<caption>Clarity 4K</caption>
-			<icon_url>plugin_file://icons/categories/clarity4k.png</icon_url>
 		</tv_category>
 		<tv_category>
 			<id>22</id>
@@ -170,30 +160,25 @@
 			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
 		</tv_category>
 		<tv_category>
-			<id>36</id>
-			<caption>OK TV</caption>
-			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
-		</tv_category>
-		<tv_category>
 			<id>37</id>
 			<caption>Bear TV</caption>
 			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Избранное</caption>
+			<caption>Favorites</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>Все каналы</caption>
+			<caption>All Channels</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>История</caption>
+			<caption>History</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -529,10 +514,10 @@
 			<tv_category_id>2</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Cosmo HD</caption>
+			<caption>BCU Family HDR</caption>
 			<channel_id>bcu_cosmo</channel_id>
-			<epg_id>BCU Cosmo HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/1430.png</icon_url>
+			<epg_id>BCU Family HDR</epg_id>
+			<icon_url>https://iptvcinema.ru/channels/bcu-family-hdr.png</icon_url>
 			<tv_category_id>2</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -764,62 +749,6 @@
 			<channel_id>top_mix</channel_id>
 			<epg_id>no_epg_cinema</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/topmix.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>НТВ Следствие вели</caption>
-			<channel_id>sledstvie.m3u8?</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ntvsledveli.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>НТВ Шеф</caption>
-			<channel_id>shef.m3u8?</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ntvshef.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>НТВ Первый отдел</caption>
-			<channel_id>perviyotdel.m3u8?</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ntvperviyotdel.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>НТВ Балабол</caption>
-			<channel_id>balabol.m3u8?</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ntvbalabol.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>НТВ 5 Минут тишины</caption>
-			<channel_id>5minut.m3u8?</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ntv5minut.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>НТВ Невский</caption>
-			<channel_id>nevskiy.m3u8?</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ntvnevskiy.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>НТВ Пёс</caption>
-			<channel_id>pyos.m3u8?</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ntvpyos.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>НТВ Скорая помощь</caption>
-			<channel_id>skorayapomosh.m3u8?</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ntvskorayapomosh.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -1157,209 +1086,6 @@
 			<epg_id>7942</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/eyecyber.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Comedy HD</caption>
-			<channel_id>kli_comedy</channel_id>
-			<epg_id>KLI Comedy HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klicomedy1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Premium HD</caption>
-			<channel_id>kli_premium</channel_id>
-			<epg_id>KLI Premium HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klipremium1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Russian HD</caption>
-			<channel_id>kli_russian</channel_id>
-			<epg_id>KLI Russian HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klirussian1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Fantastic HD</caption>
-			<channel_id>kli_fantastica</channel_id>
-			<epg_id>KLI Fantastic HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klifantastic1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Thriller HD</caption>
-			<channel_id>kli_thriller</channel_id>
-			<epg_id>KLI Thriller HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klithriller1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI USSR HD</caption>
-			<channel_id>kli_ussr</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/kliussr1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Family HD</caption>
-			<channel_id>kli_family</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klifamily1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Kids HD</caption>
-			<channel_id>kli_kids</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klikids1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Мультики HD</caption>
-			<channel_id>kli_mult</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klimult1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Horror HD</caption>
-			<channel_id>kli_horror</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klihorror1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Action HD</caption>
-			<channel_id>kli_action</channel_id>
-			<epg_id>KLI Action HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/kliaction1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Drama HD</caption>
-			<channel_id>kli_drama</channel_id>
-			<epg_id>KLI Drama HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klidrama1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Fantasy HD</caption>
-			<channel_id>kli_fantasy</channel_id>
-			<epg_id>KLI Fantasy HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klifantasy1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Marvel HD</caption>
-			<channel_id>kli_marvel</channel_id>
-			<epg_id>KLI Marvel HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klimarvel1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI UHD 4K</caption>
-			<channel_id>kli_uhd</channel_id>
-			<epg_id>KLI UHD 4K</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/kliuhd1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Киносерия HD</caption>
-			<channel_id>kli_kinoseria</channel_id>
-			<epg_id>KLI Киносерия HD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klikinoseria1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Новинки 4K Ultra HD</caption>
-			<channel_id>kli_novinki_4k</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/kli_novinki4k1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Новинки HD</caption>
-			<channel_id>kli_novinki</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klinovinki1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Битва Экстрасенсов</caption>
-			<channel_id>kli_bitvaextrasens</channel_id>
-			<epg_id>KLI Битва Экстрасенсов</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klibitbaextrasens1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI ДЕТЕКТИВЫ</caption>
-			<channel_id>kli_detektivi</channel_id>
-			<epg_id>KLI ДЕТЕКТИВЫ</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klidetektivi1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Черный Плащ</caption>
-			<channel_id>kli_cherniplash</channel_id>
-			<epg_id>KLI Черный Плащ</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klicherniplash1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Чип и Дейл</caption>
-			<channel_id>kli_chipideil</channel_id>
-			<epg_id>KLI Чип и Дейл</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klichip1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Утиные Истории</caption>
-			<channel_id>kli_utinieistoriy</channel_id>
-			<epg_id>KLI Утиные Истории</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/kliutinieistori1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI ЛУНТИК</caption>
-			<channel_id>kli_luntik</channel_id>
-			<epg_id>KLI ЛУНТИК</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/kliluntik1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Винни Пух и его друзья</caption>
-			<channel_id>kli_vinnipuh</channel_id>
-			<epg_id>KLI Винни Пух и его друзья</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klivinnipuh1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Простоквашино</caption>
-			<channel_id>kli_prostokvashino</channel_id>
-			<epg_id>KLI Простоквашино</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/kliprostakvashino1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Черепашки-Ниндзя</caption>
-			<channel_id>kli_cherepashki</channel_id>
-			<epg_id>KLI Черепашки-Ниндзя</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klicherepashki1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI Tom and Jerry</caption>
-			<channel_id>kli_tomandjerry</channel_id>
-			<epg_id>KLI Tom and Jerry</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klitomandjerry1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>KLI KINOZAKAZ</caption>
-			<channel_id>kli_kinozakaz</channel_id>
-			<epg_id>KLI KINOZAKAZ</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/klikinozakaz1.png</icon_url>
-			<tv_category_id>7</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>Magic Karate</caption>
@@ -3098,13 +2824,6 @@
 			<tv_category_id>16</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>DITV Очень странные дела</caption>
-			<channel_id>ditv_ochenstranniesila</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ditv.png</icon_url>
-			<tv_category_id>16</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>DITV Стивена Кинга</caption>
 			<channel_id>ditv_stevenking</channel_id>
 			<epg_id>no_epg_cinema</epg_id>
@@ -3149,13 +2868,6 @@
 		<tv_channel>
 			<caption>DITV Невский</caption>
 			<channel_id>ditv_nevskiy</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ditv.png</icon_url>
-			<tv_category_id>16</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>DITV Киножурнал Фитиль</caption>
-			<channel_id>ditv_kinozhurnal</channel_id>
 			<epg_id>no_epg_cinema</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/ditv.png</icon_url>
 			<tv_category_id>16</tv_category_id>
@@ -3212,20 +2924,6 @@
 		<tv_channel>
 			<caption>DITV Зло</caption>
 			<channel_id>ditv_zlo</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ditv.png</icon_url>
-			<tv_category_id>16</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>DITV Новогодний Кинозал</caption>
-			<channel_id>ditv_novogodni</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/ditv.png</icon_url>
-			<tv_category_id>16</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>DITV Котострофа</caption>
-			<channel_id>ditv_catastrophe</channel_id>
 			<epg_id>no_epg_cinema</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/ditv.png</icon_url>
 			<tv_category_id>16</tv_category_id>
@@ -3464,217 +3162,133 @@
 		<tv_channel>
 			<caption>GlobalMedia Боевик</caption>
 			<channel_id>gm_boevik</channel_id>
-			<epg_id>GlobalMedia Боевик</epg_id>
+			<epg_id>gm_boevik_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmboevik.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Кунг-Фу</caption>
-			<channel_id>gm_kungfu</channel_id>
-			<epg_id>GlobalMedia Кунг-Фу</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmkungfu.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Комедия</caption>
 			<channel_id>gm_comedy</channel_id>
-			<epg_id>GlobalMedia Комедия</epg_id>
+			<epg_id>gm_komediya_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmcomedy.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Романтика</caption>
 			<channel_id>gm_romantica</channel_id>
-			<epg_id>GlobalMedia Романтика</epg_id>
+			<epg_id>gm_romantika_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmromantica.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Фантастика</caption>
 			<channel_id>gm_fantastica</channel_id>
-			<epg_id>GlobalMedia Фантастика</epg_id>
+			<epg_id>gm_fantastika_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmfantastica.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Ужасы</caption>
 			<channel_id>gm_uzhasi</channel_id>
-			<epg_id>GlobalMedia Ужасы</epg_id>
+			<epg_id>gm_uzhasy_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmuzhasi.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Биография</caption>
 			<channel_id>gm_biography</channel_id>
-			<epg_id>GlobalMedia Биография</epg_id>
+			<epg_id>gm_biografiya_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmbiography.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Мистика</caption>
-			<channel_id>gm_mystic</channel_id>
-			<epg_id>GlobalMedia Мистика</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmmystic.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Фэнтези</caption>
 			<channel_id>gm_fantasy</channel_id>
-			<epg_id>GlobalMedia Фэнтези</epg_id>
+			<epg_id>gm_fentezi_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmfantasy.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Летопись</caption>
-			<channel_id>gm_letopis</channel_id>
-			<epg_id>GlobalMedia Летопись</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmletopis.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Мушкетеры</caption>
 			<channel_id>gm_mushketyor</channel_id>
-			<epg_id>GlobalMedia Мушкетеры</epg_id>
+			<epg_id>gm_mushketery_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmmushketyori.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Викинги</caption>
-			<channel_id>gm_viking</channel_id>
-			<epg_id>GlobalMedia Викинги</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmvikingi.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia НЛО</caption>
 			<channel_id>gm_nlo</channel_id>
-			<epg_id>GlobalMedia НЛО</epg_id>
+			<epg_id>gm_nlo_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmnlo.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Гиганты</caption>
-			<channel_id>gm_giganti</channel_id>
-			<epg_id>GlobalMedia Гиганты</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmgiganti.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Спецагенты</caption>
-			<channel_id>gm_specagent</channel_id>
-			<epg_id>GlobalMedia Спецагенты</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmspecagenti.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Супергерои</caption>
 			<channel_id>gm_supergeroy</channel_id>
-			<epg_id>GlobalMedia Супергерои</epg_id>
+			<epg_id>gm_supergeroi_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmsupergeroy.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Агата Кристи</caption>
 			<channel_id>gm_agatakristi</channel_id>
-			<epg_id>GlobalMedia Агата Кристи</epg_id>
+			<epg_id>gm_agata_kristi_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmagatakristi.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Шерлок Холмс</caption>
 			<channel_id>gm_sherlock</channel_id>
-			<epg_id>GlobalMedia Шерлок Холмс</epg_id>
+			<epg_id>gm_sherlok_holms_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmsherlock.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Мужской детектив</caption>
-			<channel_id>gm_muzhskoydetective</channel_id>
-			<epg_id>GlobalMedia Мужской детектив</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmmuzhskoydetective.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Женский детектив</caption>
-			<channel_id>gm_zhenskiydetective</channel_id>
-			<epg_id>GlobalMedia Женский детектив</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmzhenskiydetective.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Российский детектив</caption>
 			<channel_id>gm_rosdetective</channel_id>
-			<epg_id>GlobalMedia Российский детектив</epg_id>
+			<epg_id>gm_rossijskij_detektiv_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmrossiskiydetective.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Советский детектив</caption>
 			<channel_id>gm_sovietdetective</channel_id>
-			<epg_id>GlobalMedia Советский детектив</epg_id>
+			<epg_id>gm_sovetskij_detektiv_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmsovetdetective.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Советское кино</caption>
 			<channel_id>gm_sovietkino</channel_id>
-			<epg_id>GlobalMedia Советское кино</epg_id>
+			<epg_id>gm_sovetskoe_kino_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmsovetskoekino.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Советский дубляж</caption>
-			<channel_id>gm_sovietdub</channel_id>
-			<epg_id>GlobalMedia Советский дубляж</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmsovetdublyazh.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Аниме</caption>
-			<channel_id>gm_anime</channel_id>
-			<epg_id>GlobalMedia Аниме</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmanime.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Мультфильм</caption>
 			<channel_id>gm_multfilm</channel_id>
-			<epg_id>GlobalMedia Мультфильм</epg_id>
+			<epg_id>gm_multfilm_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmmultfilm.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Советский мультфильм</caption>
 			<channel_id>gm_sovietmult</channel_id>
-			<epg_id>GlobalMedia Советский мультфильм</epg_id>
+			<epg_id>gm_sovetskij_multfilm_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmsovetmult.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Фауна и Флора</caption>
 			<channel_id>gm_faunaflora</channel_id>
-			<epg_id>GlobalMedia Фауна и Флора</epg_id>
+			<epg_id>gm_fauna_i_flora_channel</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gmfaunaflora.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Музыка</caption>
-			<channel_id>gm_music</channel_id>
-			<epg_id>GlobalMedia Музыка</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmmuzika.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>GlobalMedia Катастрофа</caption>
-			<channel_id>gm_catastrophe</channel_id>
-			<epg_id>GlobalMedia Катастрофа</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/gmcatastrophe.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>GlobalMedia Российское кино</caption>
 			<channel_id>gm_rosskino</channel_id>
-			<epg_id>gm_vojna</epg_id>
+			<epg_id>gm_rossijskoe_kino</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gm_rossijskoe_kino.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
@@ -3747,286 +3361,6 @@
 			<epg_id>goldline-detektiv</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/gldetective.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Netflix</caption>
-			<channel_id>clarity_netflix</channel_id>
-			<epg_id>clarity4k-netflix</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-netflix.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K КиноСССР</caption>
-			<channel_id>clarity_kinoussr</channel_id>
-			<epg_id>clarity4k-sdelanowsssr</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-sdelanowsssr.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Приключения</caption>
-			<channel_id>clarity_prilkucheniya</channel_id>
-			<epg_id>clarity4k-prikluchenia</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-prikluchenia.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Ужасы</caption>
-			<channel_id>clarity_uzhasi</channel_id>
-			<epg_id>clarity4k-uzasy</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-uzasy.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Фантастика</caption>
-			<channel_id>clarity_fantastica</channel_id>
-			<epg_id>clarity4k-fantastik</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-fantastik.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Драмы</caption>
-			<channel_id>clarity_drammi</channel_id>
-			<epg_id>clarity4k-dramy</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-dramy.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Русские сериалы</caption>
-			<channel_id>clarity_russerial</channel_id>
-			<epg_id>clarity4k-ruserialy</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-ruserialy.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Классика кино</caption>
-			<channel_id>clarity_classicakino</channel_id>
-			<epg_id>clarity4k-western</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-western.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Единоборства</caption>
-			<channel_id>clarity_edinoborstva</channel_id>
-			<epg_id>clarity4k-edinoborstva</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-edinoborstva.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Asia</caption>
-			<channel_id>clarity_asia</channel_id>
-			<epg_id>clarity4k-asia</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-asia.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Мультляндия</caption>
-			<channel_id>clarity_multilandia</channel_id>
-			<epg_id>clarity4k-multlandia</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-multlandia.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Travel Blog</caption>
-			<channel_id>clarity_travelblog</channel_id>
-			<epg_id>clarity4k-puteshestvie</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-puteshestvie.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Gamefilm</caption>
-			<channel_id>clarity_gameflim</channel_id>
-			<epg_id>clarity4k-gamefilm</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-gamefilm.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Мультимир</caption>
-			<channel_id>clarity_multimir</channel_id>
-			<epg_id>clarity4k-multimir</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-multimir.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Города</caption>
-			<channel_id>clarity_goroda</channel_id>
-			<epg_id>clarity4k-relaxkamin</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-relaxkamin.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Молодежные комедии</caption>
-			<channel_id>clarity_molodcomedy</channel_id>
-			<epg_id>clarity4k-molkom</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-molkom.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Космомир</caption>
-			<channel_id>clarity_cosmomir</channel_id>
-			<epg_id>clarity4k-kosmomir</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-kosmomir.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Ужасы VHS</caption>
-			<channel_id>clarity_uzhasivhs</channel_id>
-			<epg_id>clarity4k-istoriivrema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-istoriivrema.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Авто Блог</caption>
-			<channel_id>clarity_autoblog</channel_id>
-			<epg_id>clarity4k-avtomaster</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-avtomaster.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Семейный</caption>
-			<channel_id>clarity_semeyni</channel_id>
-			<epg_id>clarity4k-semejny</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-semejny.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K КиноФраншизы</caption>
-			<channel_id>clarity_kinofranshiza</channel_id>
-			<epg_id>clarity4k-kinofranshizy</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-kinofranshizy.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Комедия</caption>
-			<channel_id>clarity_comedy</channel_id>
-			<epg_id>clarity4k-komedia</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-komedia.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Боевик</caption>
-			<channel_id>clarity_boevik</channel_id>
-			<epg_id>clarity4k-boevik</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-boevik.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Фэнтези</caption>
-			<channel_id>clarity_fantasy</channel_id>
-			<epg_id>clarity4k-fentezy</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-fentezy.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Anime</caption>
-			<channel_id>clarity_anime</channel_id>
-			<epg_id>clarity4k-anime</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-anime.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Kинодети CССР</caption>
-			<channel_id>clarity_kinodetiussr</channel_id>
-			<epg_id>clarity4k-kinidetisssr</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-kinidetisssr.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Walt Disney</caption>
-			<channel_id>clarity_waltdisney</channel_id>
-			<epg_id>clarity4k-waltdisney</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-waltdisney.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K HBO series</caption>
-			<channel_id>clarity_hboseries</channel_id>
-			<epg_id>clarity4k-hboseries</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-hboseries.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Сумеречный Эфир</caption>
-			<channel_id>clarity_sumerechni</channel_id>
-			<epg_id>clarity4k-sumerefir</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-sumerefir.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K КиноНовинки</caption>
-			<channel_id>clarity_kinonovinki</channel_id>
-			<epg_id>clarity4k-kinonowinki</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-kinonowinki.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K КиноШарм</caption>
-			<channel_id>clarity_kinosharm</channel_id>
-			<epg_id>clarity4k-kinoszarm</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-kinoszarm.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Комедия СССР 1</caption>
-			<channel_id>clarity_comedyussr1</channel_id>
-			<epg_id>clarity4k-komediasssr1</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-komediasssr1.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Комедия СССР 2</caption>
-			<channel_id>clarity_comedyussr2</channel_id>
-			<epg_id>clarity4k-komediasssr2</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-komediasssr2.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Боевик VHS</caption>
-			<channel_id>clarity_boevikvhs</channel_id>
-			<epg_id>clarity4k-boevikvhs</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-boevikvhs.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Триллер</caption>
-			<channel_id>clarity_thriller</channel_id>
-			<epg_id>no_epg_cinema</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-thriller.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Театр</caption>
-			<channel_id>clarity_theatre</channel_id>
-			<epg_id>clarity4k-teatr</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-teatr.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K UFO</caption>
-			<channel_id>clarity_ufo</channel_id>
-			<epg_id>clarity4k-ufo</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-ufo.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Galaxy Films</caption>
-			<channel_id>clarity_galaxyfilms</channel_id>
-			<epg_id>clarity4k-galaxyfilms</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-galaxyfilms.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Ретро-Сказка 1</caption>
-			<channel_id>clarity_retroskazka1</channel_id>
-			<epg_id>clarity4k-retroskazka1</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-retroskazka1.png</icon_url>
-			<tv_category_id>20</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Clarity4K Ретро-Сказка 2</caption>
-			<channel_id>clarity_retroskazka2</channel_id>
-			<epg_id>clarity4k-retroskazka2</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/clarity4k-retroskazka2.png</icon_url>
-			<tv_category_id>20</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>CPS Drama</caption>
@@ -8010,160 +7344,6 @@
 			<epg_id>velilla-rusmylo</epg_id>
 			<icon_url>https://iptvcinema.ru/channels/velilla-rusmylo.png</icon_url>
 			<tv_category_id>35</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Super Action FHD</caption>
-			<channel_id>oktv_superactionfhd</channel_id>
-			<epg_id>OK TV - Super Action FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/super_action.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Приключения FHD</caption>
-			<channel_id>oktv_priklyucheniyafhd</channel_id>
-			<epg_id>OK TV - Приключения FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/prikluchenie.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Фантастика FHD</caption>
-			<channel_id>oktv_fantastikafhd</channel_id>
-			<epg_id>OK TV - Фантастика FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_fantastic.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Триллер FHD</caption>
-			<channel_id>oktv_trillerfhd</channel_id>
-			<epg_id>OK TV - Триллер FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_tpiller_icon.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Новинки FHD</caption>
-			<channel_id>oktv_novinkifhd</channel_id>
-			<epg_id>OK TV - Новинки FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_novinki.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Драма FHD</caption>
-			<channel_id>oktv_dramafhd</channel_id>
-			<epg_id>OK TV - Драма FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_drama.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - RU Кино FHD</caption>
-			<channel_id>oktv_rukinofhd</channel_id>
-			<epg_id>OK TV - RU Кино FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_ru_kino.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Балабол FHD</caption>
-			<channel_id>oktv_balabolfhd</channel_id>
-			<epg_id>OK TV - Балабол FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_balabol.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Узбек Кино FHD</caption>
-			<channel_id>oktv_uzbekkinofhd</channel_id>
-			<epg_id>OK TV - Узбек Кино FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_uzb_kino.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Теория большого взрыва FHD</caption>
-			<channel_id>oktv_thebigbangfhd</channel_id>
-			<epg_id>OK TV - Теория большого взрыва FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_thebigbang.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Солдаты FHD</caption>
-			<channel_id>oktv_soldatyfhd</channel_id>
-			<epg_id>OK TV - Солдаты FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_soldati.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - МультЗал1 FHD</caption>
-			<channel_id>oktv_multzal1fhd</channel_id>
-			<epg_id>OK TV - МультЗал1 FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_multzal1.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Семейное FHD</caption>
-			<channel_id>oktv_semeynoefhd</channel_id>
-			<epg_id>OK TV - Семейное FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_semeynoe.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Смешное FHD</caption>
-			<channel_id>oktv_smeshnoefhd</channel_id>
-			<epg_id>OK TV - Смешное FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_smeshnoe.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - 6 Кадров FHD</caption>
-			<channel_id>oktv_6kadrovfhd</channel_id>
-			<epg_id>OK TV - 6 Кадров FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_6kadrov.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Форсаж FHD</caption>
-			<channel_id>oktv_forsajfhd</channel_id>
-			<epg_id>OK TV - Форсаж FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_forsaj.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Гарри Поттер 60fps FHD</caption>
-			<channel_id>oktv_garripotter60fpsfhd</channel_id>
-			<epg_id>OK TV - Гарри Поттер 60fps FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_garripotter.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Эпоха VHS FHD</caption>
-			<channel_id>oktv_epoxavhsfhd</channel_id>
-			<epg_id>OK TV - Эпоха VHS FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_epohavhs.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Союз Кино FHD</caption>
-			<channel_id>oktv_soyuzkinofhd</channel_id>
-			<epg_id>OK TV - Союз Кино FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_soyuz_kino.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Космический FHD</caption>
-			<channel_id>oktv_kosmosfhd</channel_id>
-			<epg_id>OK TV - Космический FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_kosmicheski.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - Multik UZ FHD</caption>
-			<channel_id>oktv_multikuzfhd</channel_id>
-			<epg_id>OK TV - Multik UZ FHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_multikiuz.png</icon_url>
-			<tv_category_id>36</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>OK TV - 4K Боевики UHD</caption>
-			<channel_id>oktv_4kboevikiuhd</channel_id>
-			<epg_id>OK TV - 4K Боевики UHD</epg_id>
-			<icon_url>https://iptvcinema.ru/channels/oktv_4k_boeviki.png</icon_url>
-			<tv_category_id>36</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>Bear TV МегаКадр RU UHD</caption>

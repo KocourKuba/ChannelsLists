@@ -51,25 +51,25 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Избранное</caption>
+			<caption>Favorites</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32806</id>
-			<caption>Медиатека</caption>
+			<caption>Video On Demand</caption>
 			<icon_url>plugin_file://icons/categories/vod.png</icon_url>
 			<special_group>##mediateka##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>Все каналы</caption>
+			<caption>All Channels</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>История</caption>
+			<caption>History</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -802,16 +802,6 @@
 			<epg_id>vmeste-rf</epg_id>
 			<tvg_id>vmeste-rf</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/7866.png</icon_url>
-			<tv_category_id>1</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TVRus</caption>
-			<channel_id>3561</channel_id>
-			<int_id>918</int_id>
-			<epg_id>tv-rus</epg_id>
-			<tvg_id>tv-rus</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/3561.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -5130,16 +5120,6 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Сериал UHD</caption>
-			<channel_id>5312</channel_id>
-			<int_id>668</int_id>
-			<epg_id>serial-ultrahd</epg_id>
-			<tvg_id>serial-ultrahd</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/5312.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Viasat Kino World</caption>
 			<channel_id>9018</channel_id>
 			<int_id>680</int_id>
@@ -5670,7 +5650,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Dizi</caption>
+			<caption>Dizi HD</caption>
 			<channel_id>6948</channel_id>
 			<int_id>1015</int_id>
 			<epg_id>timeless-dizi</epg_id>
@@ -5796,16 +5776,6 @@
 			<epg_id>vip-comedy-cee</epg_id>
 			<tvg_id>vip-comedy-cee</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/9994.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Viasat Kino Megahit HD</caption>
-			<channel_id>7147</channel_id>
-			<int_id>1137</int_id>
-			<epg_id>vip-megahit-cee</epg_id>
-			<tvg_id>vip-megahit-cee</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/7147.png</icon_url>
 			<tv_category_id>4</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -6086,16 +6056,6 @@
 			<epg_id>ntv-serial</epg_id>
 			<tvg_id>ntv-serial</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/3900.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Comedy Central</caption>
-			<channel_id>9462</channel_id>
-			<int_id>271</int_id>
-			<epg_id>paramount-comedy</epg_id>
-			<tvg_id>paramount-comedy</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/9462.png</icon_url>
 			<tv_category_id>4</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -6505,16 +6465,6 @@
 			<epg_id>ducktv</epg_id>
 			<tvg_id>ducktv</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/8296.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Disney Junior</caption>
-			<channel_id>2313</channel_id>
-			<int_id>798</int_id>
-			<epg_id>disney-jr</epg_id>
-			<tvg_id>disney-jr</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/2313.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -7585,16 +7535,6 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Motor Trend HD</caption>
-			<channel_id>6883</channel_id>
-			<int_id>817</int_id>
-			<epg_id>motor-trend</epg_id>
-			<tvg_id>motor-trend</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/6883.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>TLC HD PREMIUM+</caption>
 			<channel_id>8608</channel_id>
 			<int_id>820</int_id>
@@ -8384,32 +8324,12 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Best4Sport HD</caption>
-			<channel_id>2747</channel_id>
-			<int_id>1049</int_id>
-			<epg_id>sport1-baltic</epg_id>
-			<tvg_id>sport1-baltic</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/2747.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Sport 1 LT</caption>
 			<channel_id>4035</channel_id>
 			<int_id>727</int_id>
 			<epg_id>sport1-lt</epg_id>
 			<tvg_id>sport1-lt</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/4035.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Best4Sport 2 HD</caption>
-			<channel_id>8085</channel_id>
-			<int_id>1050</int_id>
-			<epg_id>best4sport2</epg_id>
-			<tvg_id>best4sport2</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/8085.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -8490,16 +8410,6 @@
 			<epg_id>viasat-sport</epg_id>
 			<tvg_id>viasat-sport</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/2453.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Xsport+ HD UA</caption>
-			<channel_id>6613</channel_id>
-			<int_id>1046</int_id>
-			<epg_id>xsport-plus-ua</epg_id>
-			<tvg_id>xsport-plus-ua</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/6613.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -8894,16 +8804,6 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Мир баскетбола</caption>
-			<channel_id>3271</channel_id>
-			<int_id>481</int_id>
-			<epg_id>mir-basketbola</epg_id>
-			<tvg_id>mir-basketbola</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/3271.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Старт HD</caption>
 			<channel_id>8180</channel_id>
 			<int_id>705</int_id>
@@ -9010,26 +8910,6 @@
 			<epg_id>trace-sport-stars</epg_id>
 			<tvg_id>trace-sport-stars</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/8649.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Мир Баскетбола HD</caption>
-			<channel_id>5206</channel_id>
-			<int_id>1114</int_id>
-			<epg_id>mir-basketbola</epg_id>
-			<tvg_id>mir-basketbola</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/5206.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Sky Sport Bundesliga UHD</caption>
-			<channel_id>6784</channel_id>
-			<int_id>1122</int_id>
-			<epg_id>sky-sport-bl1</epg_id>
-			<tvg_id>sky-sport-bl1</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/6784.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -9540,16 +9420,6 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Club MTV</caption>
-			<channel_id>9197</channel_id>
-			<int_id>338</int_id>
-			<epg_id>mtv-dance</epg_id>
-			<tvg_id>mtv-dance</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/9197.png</icon_url>
-			<tv_category_id>8</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Clubbing TV HD</caption>
 			<channel_id>7053</channel_id>
 			<int_id>442</int_id>
@@ -9616,56 +9486,6 @@
 			<epg_id>mcm-top</epg_id>
 			<tvg_id>mcm-top</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/1148.png</icon_url>
-			<tv_category_id>8</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>MTV 00s</caption>
-			<channel_id>8870</channel_id>
-			<int_id>341</int_id>
-			<epg_id>vh1-european</epg_id>
-			<tvg_id>vh1-european</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/8870.png</icon_url>
-			<tv_category_id>8</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>MTV 80s</caption>
-			<channel_id>1635</channel_id>
-			<int_id>340</int_id>
-			<epg_id>vh1-classic</epg_id>
-			<tvg_id>vh1-classic</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/1635.png</icon_url>
-			<tv_category_id>8</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>MTV 90s</caption>
-			<channel_id>2922</channel_id>
-			<int_id>339</int_id>
-			<epg_id>mtv-rocks</epg_id>
-			<tvg_id>mtv-rocks</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/2922.png</icon_url>
-			<tv_category_id>8</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>MTV Europe</caption>
-			<channel_id>9621</channel_id>
-			<int_id>337</int_id>
-			<epg_id>mtv-europe</epg_id>
-			<tvg_id>mtv-europe</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/9621.png</icon_url>
-			<tv_category_id>8</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>MTV Hits</caption>
-			<channel_id>5568</channel_id>
-			<int_id>451</int_id>
-			<epg_id>mtv-hits</epg_id>
-			<tvg_id>mtv-hits</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/5568.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -9810,16 +9630,6 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>М2</caption>
-			<channel_id>1046</channel_id>
-			<int_id>556</int_id>
-			<epg_id>m2-ua</epg_id>
-			<tvg_id>m2-ua</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/1046.png</icon_url>
-			<tv_category_id>8</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>М2 HD</caption>
 			<channel_id>6388</channel_id>
 			<int_id>746</int_id>
@@ -9926,16 +9736,6 @@
 			<epg_id>360-tunebox</epg_id>
 			<tvg_id>360-tunebox</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/9786.png</icon_url>
-			<tv_category_id>8</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Танцуй HD</caption>
-			<channel_id>5423</channel_id>
-			<int_id>1188</int_id>
-			<epg_id>tancuj</epg_id>
-			<tvg_id>tancuj</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/5423.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -10353,7 +10153,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Pentouse Gold HD 18+</caption>
+			<caption>Penthouse Gold HD 18+</caption>
 			<channel_id>6447</channel_id>
 			<int_id>364</int_id>
 			<epg_id>penthouse-hd</epg_id>
@@ -10375,7 +10175,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Vivid Red HD 18+</caption>
+			<caption>Vivid Red 18+</caption>
 			<channel_id>4639</channel_id>
 			<int_id>366</int_id>
 			<epg_id>vivid-red</epg_id>
@@ -10397,7 +10197,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Barely Legal TV 18+</caption>
+			<caption>Искушение 18+</caption>
 			<channel_id>5182</channel_id>
 			<int_id>369</int_id>
 			<epg_id>barely-legal</epg_id>
@@ -10414,17 +10214,6 @@
 			<epg_id>passionxxx</epg_id>
 			<tvg_id>passionxxx</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/6774.png</icon_url>
-			<tv_category_id>9</tv_category_id>
-			<archive>14</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>О-ля-ля 18+</caption>
-			<channel_id>8942</channel_id>
-			<int_id>399</int_id>
-			<epg_id>o-la-la</epg_id>
-			<tvg_id>o-la-la</tvg_id>
-			<icon_url>http://pl.ottg.app/icon/8942.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>14</archive>
 			<protected>1</protected>
@@ -10452,7 +10241,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Blue Hustler 18+</caption>
+			<caption>Соблазн 18+</caption>
 			<channel_id>2341</channel_id>
 			<int_id>921</int_id>
 			<epg_id>blue-hustler</epg_id>
