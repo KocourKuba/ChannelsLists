@@ -51,25 +51,25 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32806</id>
-			<caption>Video On Demand</caption>
+			<caption>Медиатека</caption>
 			<icon_url>plugin_file://icons/categories/vod.png</icon_url>
 			<special_group>##mediateka##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -441,6 +441,22 @@
 			<channel_id>ogtn</channel_id>
 			<epg_id>ogtn</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/9/ogtn.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>1</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Известия</caption>
+			<channel_id>izvestiya</channel_id>
+			<epg_id>izvestia</epg_id>
+			<icon_url>https://img.caribo.net/picons/ru/izru.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>2</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Соловьёв Live</caption>
+			<channel_id>solovev_live</channel_id>
+			<epg_id>solovev_live</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/9/solovev_live.png</icon_url>
 			<tv_category_id>2</tv_category_id>
 			<archive>1</archive>
 		</tv_channel>
@@ -860,7 +876,7 @@
 			<archive>1</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Catastrophe HD</caption>
+			<caption>BCU Catastrophe HDR</caption>
 			<channel_id>bcu_catastr</channel_id>
 			<epg_id>bcu_catastr</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_catastr.png</icon_url>
@@ -884,7 +900,7 @@
 			<archive>1</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Comedy HD</caption>
+			<caption>BCU Comedy HDR</caption>
 			<channel_id>bcu_comedy</channel_id>
 			<epg_id>bcu_comedy</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_comedy.png</icon_url>
@@ -892,9 +908,9 @@
 			<archive>1</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Cosmo HD</caption>
+			<caption>BCU Family HDR</caption>
 			<channel_id>bcu_cosmo</channel_id>
-			<epg_id>bcu-cosmo</epg_id>
+			<epg_id>bcu-family</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_cosmo.png</icon_url>
 			<tv_category_id>4</tv_category_id>
 			<archive>1</archive>
@@ -902,12 +918,12 @@
 		<tv_channel>
 			<caption>BCU Cosmo HDR</caption>
 			<channel_id>bcu_cosmo_hdr</channel_id>
-			<epg_id>BCU Cosmo HDR</epg_id>
+			<epg_id>bcu_cosmo_hdr</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/3/bcu_cosmo_hdr.png</icon_url>
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Criminal HD</caption>
+			<caption>BCU Criminal HDR</caption>
 			<channel_id>bcu_crime</channel_id>
 			<epg_id>bcu_crime</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_crime.png</icon_url>
@@ -946,7 +962,7 @@
 			<archive>1</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Kinorating HD</caption>
+			<caption>BCU Kinorating HDR</caption>
 			<channel_id>bcu_kinorating</channel_id>
 			<epg_id>bcu_kinorating</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_kinorating.png</icon_url>
@@ -954,14 +970,14 @@
 			<archive>1</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Kinozakaz HD</caption>
+			<caption>BOX Western HD</caption>
 			<channel_id>bcu_media</channel_id>
 			<epg_id>bcu-media</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_media.png</icon_url>
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Marvel HD</caption>
+			<caption>BCU Marvel HDR</caption>
 			<channel_id>bcu_marvel</channel_id>
 			<epg_id>bcu_marvel</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_marvel.png</icon_url>
@@ -990,7 +1006,7 @@
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Premiere HD</caption>
+			<caption>BCU Premiere HDR</caption>
 			<channel_id>bcu_premiere</channel_id>
 			<epg_id>bcu_premiere</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_premiere.png</icon_url>
@@ -1020,7 +1036,7 @@
 			<archive>1</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Romantic HD</caption>
+			<caption>BCU Romantic HDR</caption>
 			<channel_id>bcu_romantic</channel_id>
 			<epg_id>bcu_romantic</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_romantic.png</icon_url>
@@ -1072,7 +1088,7 @@
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Кинозал PREMIERE 1 HD</caption>
+			<caption>BCU Кинозал PREMIERE 1 HDR</caption>
 			<channel_id>bcu_kinop1</channel_id>
 			<epg_id>bcu_kinop1</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_kinop1.png</icon_url>
@@ -1080,7 +1096,7 @@
 			<archive>1</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Кинозал PREMIERE 2 HD</caption>
+			<caption>BCU Кинозал PREMIERE 2 HDR</caption>
 			<channel_id>bcu_kinop2</channel_id>
 			<epg_id>bcu_prem_hdr_2</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_kinop2.png</icon_url>
@@ -1088,7 +1104,7 @@
 			<archive>2</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Кинозал PREMIERE 3 HD</caption>
+			<caption>BCU Кинозал PREMIERE 3 HDR</caption>
 			<channel_id>bcu_kinop3</channel_id>
 			<epg_id>bcu_prem_hdr_3</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_kinop3.png</icon_url>
@@ -1096,7 +1112,7 @@
 			<archive>1</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU СССР HD</caption>
+			<caption>BCU Fantasy HDR</caption>
 			<channel_id>bcu_sssr</channel_id>
 			<epg_id>bcu_sssr</epg_id>
 			<icon_url>https://img.caribo.net/picons/upl/bcu_sssr.png</icon_url>
@@ -3459,6 +3475,112 @@
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
+			<caption>BCU Filmystic HDR</caption>
+			<channel_id>bcu_filmystic_hdr</channel_id>
+			<epg_id>bcu-filmystic</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/bcu_filmystic_hdr.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>BCU Russia 90s HD</caption>
+			<channel_id>bcu_90s</channel_id>
+			<epg_id>bcu_90s</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/bcu_90s.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>TOP USSR HD</caption>
+			<channel_id>top_ussr</channel_id>
+			<epg_id>top_ussr</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/top_ussr.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>TOP 80s</caption>
+			<channel_id>top_80</channel_id>
+			<epg_id>top_80</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/top_80.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Cyrius Боевики</caption>
+			<channel_id>cyr_boeviki</channel_id>
+			<epg_id>cyrius-boeviki</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/cyr_boeviki.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Cyrius Comedy</caption>
+			<channel_id>cyr_komedy</channel_id>
+			<epg_id>cyrius-comedy</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/cyr_komedy.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Cyrius Horror</caption>
+			<channel_id>cyr_horor</channel_id>
+			<epg_id>cyrius-horror</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/cyr_horor.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Cyrius Cinema</caption>
+			<channel_id>cyr_cinema</channel_id>
+			<epg_id>cyrius-cinema-hd</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/cyr_cinema.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Cyrius Ретро</caption>
+			<channel_id>cyr_retro</channel_id>
+			<epg_id>cyrius-retro-hd</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/cyr_retro.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Cyrius Романтика</caption>
+			<channel_id>cyr_romantic</channel_id>
+			<epg_id>cyrius-romance-hd</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/cyr_romantic.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>KinoJam 1 HD</caption>
+			<channel_id>kinojam_1</channel_id>
+			<epg_id>kinojam_1</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/kinojam_1.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>KinoJam 2 HD</caption>
+			<channel_id>kinojam_2</channel_id>
+			<epg_id>kinojam_2</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/kinojam_2.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>9-1-1</caption>
+			<channel_id>911</channel_id>
+			<epg_id>911</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/911.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Советская киноклассика</caption>
+			<channel_id>sovetskaya_klasika</channel_id>
+			<epg_id>sovetskaya_klasika</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/sovetskaya_klasika.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>2</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Госфильмофонд. Машина времени</caption>
+			<channel_id>gosfil</channel_id>
+			<epg_id>Gosfilmofond_Mashina_vremeni</epg_id>
+			<icon_url>https://img.caribo.net/picons/upl/3/Gosfilmofond_Mashina_vremeni_HD.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
 			<caption>SKY HIGH Asian HDR</caption>
 			<channel_id>sh_asian</channel_id>
 			<epg_id>SKYHIGHASIANHDR</epg_id>
@@ -3941,7 +4063,7 @@
 			<archive>1</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>RU.TV</caption>
+			<caption>РУ.ТВ</caption>
 			<channel_id>ru-tv</channel_id>
 			<epg_id>ru-tv</epg_id>
 			<tvg_id>ru-tv</tvg_id>

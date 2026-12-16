@@ -56,19 +56,19 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -603,6 +603,22 @@
 			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>Реальная Страна HD</caption>
+			<channel_id>ch1565</channel_id>
+			<epg_id>ch1565</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1565.png</icon_url>
+			<tv_category_id>1</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Bloomberg</caption>
+			<channel_id>ch358</channel_id>
+			<epg_id>ch358</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch358.png</icon_url>
+			<tv_category_id>1</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>A2 HD</caption>
 			<channel_id>ch555</channel_id>
 			<epg_id>ch555</epg_id>
@@ -671,14 +687,6 @@
 			<channel_id>ch535</channel_id>
 			<epg_id>ch535</epg_id>
 			<icon_url>http://api.01cdn.wf/icon/ch535.png</icon_url>
-			<tv_category_id>2</tv_category_id>
-			<archive>10</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>BCU History HD</caption>
-			<channel_id>ch545</channel_id>
-			<epg_id>ch545</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch545.png</icon_url>
 			<tv_category_id>2</tv_category_id>
 			<archive>10</archive>
 		</tv_channel>
@@ -1336,7 +1344,7 @@
 			<epg_id>ch1539</epg_id>
 			<icon_url>http://api.01cdn.wf/icon/ch1539.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>DUO Serial Hits HD</caption>
@@ -1352,7 +1360,7 @@
 			<epg_id>ch1542</epg_id>
 			<icon_url>http://api.01cdn.wf/icon/ch1542.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>DUO Комеди сериалы HD</caption>
@@ -1360,7 +1368,7 @@
 			<epg_id>ch1541</epg_id>
 			<icon_url>http://api.01cdn.wf/icon/ch1541.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>DUO Праздники HD</caption>
@@ -1513,6 +1521,110 @@
 			<icon_url>http://api.01cdn.wf/icon/ch032.png</icon_url>
 			<tv_category_id>2</tv_category_id>
 			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>viju TV 1000 HD</caption>
+			<channel_id>ch053</channel_id>
+			<epg_id>ch053</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch053.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>10</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>viju TV 1000 Action HD</caption>
+			<channel_id>ch033</channel_id>
+			<epg_id>ch033</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch033.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>10</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Киносерия HD</caption>
+			<channel_id>ch072</channel_id>
+			<epg_id>ch072</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch072.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Победа HD</caption>
+			<channel_id>ch469</channel_id>
+			<epg_id>ch469</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch469.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>10</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO КиноРУ 1 HD</caption>
+			<channel_id>ch1544</channel_id>
+			<epg_id>ch1544</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1544.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO КиноРУ 2 HD</caption>
+			<channel_id>ch1545</channel_id>
+			<epg_id>ch1545</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1545.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO Ру Детектив HD</caption>
+			<channel_id>ch1494</channel_id>
+			<epg_id>ch1494</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1494.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>10</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO Serial Best HD</caption>
+			<channel_id>ch1529</channel_id>
+			<epg_id>ch1529</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1529.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO Сваты сериал HD</caption>
+			<channel_id>ch1543</channel_id>
+			<epg_id>ch1543</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1543.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO Полярный HD</caption>
+			<channel_id>ch1549</channel_id>
+			<epg_id>ch1549</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1549.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO Полицейский HD</caption>
+			<channel_id>ch1548</channel_id>
+			<epg_id>ch1548</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1548.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO Милиционер HD</caption>
+			<channel_id>ch1547</channel_id>
+			<epg_id>ch1547</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1547.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO Комедии СССР HD</caption>
+			<channel_id>ch1546</channel_id>
+			<epg_id>ch1546</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1546.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>5</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Eurosport 1 HD</caption>
@@ -1883,46 +1995,6 @@
 			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Okko Спорт HD</caption>
-			<channel_id>ch1070</channel_id>
-			<epg_id>ch1070</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1070.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>10</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Окко Футбол HD</caption>
-			<channel_id>ch1071</channel_id>
-			<epg_id>ch1071</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1071.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>10</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Окко Прайм Спорт HD</caption>
-			<channel_id>ch1072</channel_id>
-			<epg_id>ch1072</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1072.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>10</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Старт HD</caption>
-			<channel_id>ch1068</channel_id>
-			<epg_id>ch1068</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1068.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Старт Триумф HD</caption>
-			<channel_id>ch1067</channel_id>
-			<epg_id>ch1067</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1067.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Fast Sports 1 HD</caption>
 			<channel_id>ch915</channel_id>
 			<epg_id>ch915</epg_id>
@@ -1939,84 +2011,36 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Okko Спорт 1 HD</caption>
-			<channel_id>ch1073</channel_id>
-			<epg_id>ch1073</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1073.png</icon_url>
+			<caption>viju+ Sport HD</caption>
+			<channel_id>ch162</channel_id>
+			<epg_id>ch162</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch162.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Okko Спорт 2 HD</caption>
-			<channel_id>ch1074</channel_id>
-			<epg_id>ch1074</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1074.png</icon_url>
+			<caption>Спорт ТВ BY</caption>
+			<channel_id>ch375</channel_id>
+			<epg_id>ch375</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch375.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Okko Спорт 3 HD</caption>
-			<channel_id>ch1075</channel_id>
-			<epg_id>ch1075</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1075.png</icon_url>
+			<caption>Polsat Sport HD</caption>
+			<channel_id>ch444</channel_id>
+			<epg_id>ch444</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch444.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
+			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Okko Спорт 4 HD</caption>
-			<channel_id>ch1076</channel_id>
-			<epg_id>ch1076</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1076.png</icon_url>
+			<caption>Trace Sport Stars HD</caption>
+			<channel_id>ch893</channel_id>
+			<epg_id>ch893</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch893.png</icon_url>
 			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Okko Спорт 5 HD</caption>
-			<channel_id>ch1077</channel_id>
-			<epg_id>ch1077</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1077.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Okko Спорт 6 HD</caption>
-			<channel_id>ch1078</channel_id>
-			<epg_id>ch1078</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1078.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Okko Спорт 7 HD</caption>
-			<channel_id>ch1079</channel_id>
-			<epg_id>ch1079</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1079.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Okko Спорт 8 HD</caption>
-			<channel_id>ch1080</channel_id>
-			<epg_id>ch1080</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1080.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Okko Спорт 9 HD</caption>
-			<channel_id>ch1081</channel_id>
-			<epg_id>ch1081</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1081.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Okko Спорт 10 HD</caption>
-			<channel_id>ch1082</channel_id>
-			<epg_id>ch1082</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1082.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-			<archive>5</archive>
+			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Discovery Channel HD</caption>
@@ -2371,6 +2395,30 @@
 			<archive>5</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>DUO Погнали! HD</caption>
+			<channel_id>ch1567</channel_id>
+			<epg_id>ch1567</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1567.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Travel+Adventure HD</caption>
+			<channel_id>ch178</channel_id>
+			<epg_id>ch178</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch178.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>10</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Поехали HD</caption>
+			<channel_id>ch831</channel_id>
+			<epg_id>ch831</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch831.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>10</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Bridge TV</caption>
 			<channel_id>ch133</channel_id>
 			<epg_id>ch133</epg_id>
@@ -2523,14 +2571,6 @@
 			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Kronehit HD</caption>
-			<channel_id>ch383</channel_id>
-			<epg_id>ch383</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch383.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Trace Urban HD</caption>
 			<channel_id>ch328</channel_id>
 			<epg_id>ch328</epg_id>
@@ -2615,6 +2655,14 @@
 			<channel_id>ch339</channel_id>
 			<epg_id>ch339</epg_id>
 			<icon_url>http://api.01cdn.wf/icon/ch339.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO Luxury Music HD</caption>
+			<channel_id>ch1566</channel_id>
+			<epg_id>ch1566</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1566.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>5</archive>
 		</tv_channel>
@@ -2779,14 +2827,6 @@
 			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>БубOKKO ТВ HD</caption>
-			<channel_id>ch1069</channel_id>
-			<epg_id>ch1069</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch1069.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-			<archive>10</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>DUO Kids Smile HD</caption>
 			<channel_id>ch428</channel_id>
 			<epg_id>ch428</epg_id>
@@ -2817,6 +2857,30 @@
 			<icon_url>http://api.01cdn.wf/icon/ch460.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 			<archive>10</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO МультДом HD</caption>
+			<channel_id>ch1527</channel_id>
+			<epg_id>ch1527</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1527.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DUO MultSeries HD</caption>
+			<channel_id>ch1528</channel_id>
+			<epg_id>ch1528</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch1528.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>JimJam</caption>
+			<channel_id>ch141</channel_id>
+			<epg_id>ch141</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch141.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Animal Planet HD</caption>
@@ -3155,14 +3219,6 @@
 			<archive>5</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Travel Channel HD</caption>
-			<channel_id>ch154</channel_id>
-			<epg_id>ch154</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch154.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>National Geographic HD</caption>
 			<channel_id>ch459</channel_id>
 			<epg_id>ch459</epg_id>
@@ -3201,14 +3257,6 @@
 			<icon_url>http://api.01cdn.wf/icon/ch919.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>1</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Страшное HD</caption>
-			<channel_id>ch471</channel_id>
-			<epg_id>ch471</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch471.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-			<archive>10</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>1 Музыкальный  HD</caption>
@@ -3323,14 +3371,6 @@
 			<archive>5</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>DanceHits 80</caption>
-			<channel_id>ch360</channel_id>
-			<epg_id>ch360</epg_id>
-			<icon_url>http://api.01cdn.wf/icon/ch360.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-			<archive>5</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Setanta Sports 2 HD</caption>
 			<channel_id>ch577</channel_id>
 			<epg_id>ch577</epg_id>
@@ -3367,6 +3407,30 @@
 			<channel_id>ch303</channel_id>
 			<epg_id>ch303</epg_id>
 			<icon_url>http://api.01cdn.wf/icon/ch303.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Рен ТВ</caption>
+			<channel_id>ch458</channel_id>
+			<epg_id>ch458</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch458.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Смотрим Честный детектив</caption>
+			<channel_id>ch914</channel_id>
+			<epg_id>ch914</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch914.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>GO3 Films HD</caption>
+			<channel_id>ch583</channel_id>
+			<epg_id>ch583</epg_id>
+			<icon_url>http://api.01cdn.wf/icon/ch583.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>5</archive>
 		</tv_channel>

@@ -66,19 +66,19 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -589,6 +589,14 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>РЕН ТВ +7</caption>
+			<channel_id>ch423</channel_id>
+			<epg_id>ch423</epg_id>
+			<icon_url>http://skaz.tv/tvicons/423.png</icon_url>
+			<tv_category_id>1</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Россия 24 HD</caption>
 			<channel_id>ch007</channel_id>
 			<epg_id>ch007</epg_id>
@@ -670,7 +678,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>CNBC HD</caption>
+			<caption>CNBC</caption>
 			<channel_id>ch2117</channel_id>
 			<epg_id>ch2117</epg_id>
 			<tvg_id>ch2117</tvg_id>
@@ -732,7 +740,7 @@
 			<tv_category_id>2</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Спорт 24</caption>
+			<caption>France 24 EN</caption>
 			<channel_id>ch1944</channel_id>
 			<epg_id>ch1944</epg_id>
 			<tvg_id>ch1944</tvg_id>
@@ -753,6 +761,14 @@
 			<epg_id>ch1917</epg_id>
 			<tvg_id>ch1917</tvg_id>
 			<icon_url>http://skaz.tv/tvicons/1917.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 24</caption>
+			<channel_id>ch2589</channel_id>
+			<epg_id>ch2589</epg_id>
+			<icon_url>http://skaz.tv/tvicons/2589.png</icon_url>
 			<tv_category_id>2</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3601,15 +3617,6 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BOX Oscar HD</caption>
-			<channel_id>ch2296</channel_id>
-			<epg_id>ch2296</epg_id>
-			<tvg_id>ch2296</tvg_id>
-			<icon_url>http://skaz.tv/tvicons/2296.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>BOX Sitcom HD</caption>
 			<channel_id>ch401</channel_id>
 			<epg_id>ch401</epg_id>
@@ -4159,7 +4166,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Кошмарное HD</caption>
+			<caption>КВС Ужасы HD</caption>
 			<channel_id>ch2826</channel_id>
 			<epg_id>ch2826</epg_id>
 			<tvg_id>ch2826</tvg_id>
@@ -4168,7 +4175,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Видак HD</caption>
+			<caption>KBC Видак VHS HD</caption>
 			<channel_id>ch2827</channel_id>
 			<epg_id>ch2827</epg_id>
 			<tvg_id>ch2827</tvg_id>
@@ -4177,7 +4184,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-ДрамаTic HD</caption>
+			<caption>КВС Драма HD</caption>
 			<channel_id>ch2828</channel_id>
 			<epg_id>ch2828</epg_id>
 			<tvg_id>ch2828</tvg_id>
@@ -4186,7 +4193,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Elite comedys HD</caption>
+			<caption>КВС Comedy World HD</caption>
 			<channel_id>ch2831</channel_id>
 			<epg_id>ch2831</epg_id>
 			<tvg_id>ch2831</tvg_id>
@@ -4195,7 +4202,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Family Animation HD</caption>
+			<caption>КВС МультиЛенд HD</caption>
 			<channel_id>ch2832</channel_id>
 			<epg_id>ch2832</epg_id>
 			<tvg_id>ch2832</tvg_id>
@@ -4204,7 +4211,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Russian Комедия HD</caption>
+			<caption>КВС Комедия РУ HD</caption>
 			<channel_id>ch2833</channel_id>
 			<epg_id>ch2833</epg_id>
 			<tvg_id>ch2833</tvg_id>
@@ -4213,7 +4220,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-В.О.В. HD</caption>
+			<caption>KBC В.О.В HD</caption>
 			<channel_id>ch2834</channel_id>
 			<epg_id>ch2834</epg_id>
 			<tvg_id>ch2834</tvg_id>
@@ -4222,7 +4229,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Страна СССР HD</caption>
+			<caption>КВС СССР HD</caption>
 			<channel_id>ch2835</channel_id>
 			<epg_id>ch2835</epg_id>
 			<tvg_id>ch2835</tvg_id>
@@ -4231,7 +4238,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Шпионское HD</caption>
+			<caption>КВС Под Прикрытием HD</caption>
 			<channel_id>ch2836</channel_id>
 			<epg_id>ch2836</epg_id>
 			<tvg_id>ch2836</tvg_id>
@@ -4240,7 +4247,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Comics HD</caption>
+			<caption>КВС СуперВселенная HD</caption>
 			<channel_id>ch2837</channel_id>
 			<epg_id>ch2837</epg_id>
 			<tvg_id>ch2837</tvg_id>
@@ -4258,7 +4265,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-History HD</caption>
+			<caption>КВС История HD</caption>
 			<channel_id>ch2839</channel_id>
 			<epg_id>ch2839</epg_id>
 			<tvg_id>ch2839</tvg_id>
@@ -4285,7 +4292,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Newfilm HD</caption>
+			<caption>КВС NewFilm HD</caption>
 			<channel_id>ch2842</channel_id>
 			<epg_id>ch2842</epg_id>
 			<tvg_id>ch2842</tvg_id>
@@ -4294,7 +4301,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Гоблин HD</caption>
+			<caption>КВС Гоблин HD</caption>
 			<channel_id>ch2843</channel_id>
 			<epg_id>ch2843</epg_id>
 			<tvg_id>ch2843</tvg_id>
@@ -4303,7 +4310,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Вестерн HD</caption>
+			<caption>КВС Вестерн HD</caption>
 			<channel_id>ch2844</channel_id>
 			<epg_id>ch2844</epg_id>
 			<tvg_id>ch2844</tvg_id>
@@ -4312,7 +4319,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-WAR HD</caption>
+			<caption>KBC WAR HD</caption>
 			<channel_id>ch2845</channel_id>
 			<epg_id>ch2845</epg_id>
 			<tvg_id>ch2845</tvg_id>
@@ -4321,7 +4328,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-MusKino HD</caption>
+			<caption>KBC MusKino HD</caption>
 			<channel_id>ch2846</channel_id>
 			<epg_id>ch2846</epg_id>
 			<tvg_id>ch2846</tvg_id>
@@ -4330,7 +4337,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-СпортМикс HD</caption>
+			<caption>КВС Спорт Микс HD</caption>
 			<channel_id>ch2848</channel_id>
 			<epg_id>ch2848</epg_id>
 			<tvg_id>ch2848</tvg_id>
@@ -4780,7 +4787,1023 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Insight UHD (4k)</caption>
+			<caption>TEAM NewMovie HD</caption>
+			<channel_id>ch3433</channel_id>
+			<epg_id>ch3433</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3433.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RuKino HD</caption>
+			<channel_id>ch3434</channel_id>
+			<epg_id>ch3434</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3434.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM WSeries HD</caption>
+			<channel_id>ch3446</channel_id>
+			<epg_id>ch3446</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3446.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RuSerial HD</caption>
+			<channel_id>ch3445</channel_id>
+			<epg_id>ch3445</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3445.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM TRSeries HD</caption>
+			<channel_id>ch3447</channel_id>
+			<epg_id>ch3447</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3447.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM NextGen HD</caption>
+			<channel_id>ch3383</channel_id>
+			<epg_id>ch3383</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3383.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Bigbang HD</caption>
+			<channel_id>ch3900</channel_id>
+			<epg_id>ch3900</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3900.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Agatha HD</caption>
+			<channel_id>ch3701</channel_id>
+			<epg_id>ch3701</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3701.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Game Of Thrones HD</caption>
+			<channel_id>ch3926</channel_id>
+			<epg_id>ch3926</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3926.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM C.S.I. HD</caption>
+			<channel_id>ch4028</channel_id>
+			<epg_id>ch4028</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4028.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Spaceopera HD</caption>
+			<channel_id>ch3702</channel_id>
+			<epg_id>ch3702</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3702.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM StarTrek HD</caption>
+			<channel_id>ch3703</channel_id>
+			<epg_id>ch3703</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3703.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Marvel HD</caption>
+			<channel_id>ch3874</channel_id>
+			<epg_id>ch3874</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3874.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM StarWars HD</caption>
+			<channel_id>ch3704</channel_id>
+			<epg_id>ch3704</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3704.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Доктор Кто HD</caption>
+			<channel_id>ch4029</channel_id>
+			<epg_id>ch4029</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4029.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Crime24 HD</caption>
+			<channel_id>ch3852</channel_id>
+			<epg_id>ch3852</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3852.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Darkverse HD</caption>
+			<channel_id>ch3835</channel_id>
+			<epg_id>ch3835</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3835.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM DetectTV HD</caption>
+			<channel_id>ch4045</channel_id>
+			<epg_id>ch4045</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4045.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RuDetectTV HD</caption>
+			<channel_id>ch4049</channel_id>
+			<epg_id>ch4049</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4049.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Actions HD</caption>
+			<channel_id>ch4038</channel_id>
+			<epg_id>ch4038</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4038.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Знай Наших HD</caption>
+			<channel_id>ch4032</channel_id>
+			<epg_id>ch4032</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4032.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Братва HD</caption>
+			<channel_id>ch4160</channel_id>
+			<epg_id>ch4160</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4160.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM MedikTV HD</caption>
+			<channel_id>ch3870</channel_id>
+			<epg_id>ch3870</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3870.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ClinicX HD</caption>
+			<channel_id>ch3854</channel_id>
+			<epg_id>ch3854</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3854.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Подвиг HD</caption>
+			<channel_id>ch4031</channel_id>
+			<epg_id>ch4031</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4031.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Woman HD</caption>
+			<channel_id>ch4030</channel_id>
+			<epg_id>ch4030</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4030.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM MafiaFilm HD</caption>
+			<channel_id>ch4154</channel_id>
+			<epg_id>ch4154</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4154.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Mystix HD</caption>
+			<channel_id>ch3853</channel_id>
+			<epg_id>ch3853</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3853.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Bollywood HD</caption>
+			<channel_id>ch2154</channel_id>
+			<epg_id>ch2154</epg_id>
+			<icon_url>http://skaz.tv/tvicons/2154.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM AntiHero HD</caption>
+			<channel_id>ch4092</channel_id>
+			<epg_id>ch4092</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4092.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM в России HD</caption>
+			<channel_id>ch4280</channel_id>
+			<epg_id>ch4280</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4280.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Пельмени HD</caption>
+			<channel_id>ch3909</channel_id>
+			<epg_id>ch3909</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3909.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Comedy Club HD</caption>
+			<channel_id>ch3907</channel_id>
+			<epg_id>ch3907</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3907.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RuComedy HD</caption>
+			<channel_id>ch4037</channel_id>
+			<epg_id>ch4037</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4037.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Comedic HD</caption>
+			<channel_id>ch4039</channel_id>
+			<epg_id>ch4039</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4039.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ДизельШоу HD</caption>
+			<channel_id>ch4297</channel_id>
+			<epg_id>ch4297</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4297.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Симпсоны HD</caption>
+			<channel_id>ch4105</channel_id>
+			<epg_id>ch4105</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4105.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Гриффины HD</caption>
+			<channel_id>ch3999</channel_id>
+			<epg_id>ch3999</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3999.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Mini HD</caption>
+			<channel_id>ch3902</channel_id>
+			<epg_id>ch3902</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3902.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ГикТВ HD</caption>
+			<channel_id>ch4161</channel_id>
+			<epg_id>ch4161</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4161.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM CircusTV HD</caption>
+			<channel_id>ch4093</channel_id>
+			<epg_id>ch4093</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4093.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Бенефис HD</caption>
+			<channel_id>ch4198</channel_id>
+			<epg_id>ch4198</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4198.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RuAdvent HD</caption>
+			<channel_id>ch4042</channel_id>
+			<epg_id>ch4042</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4042.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Эпоха 60 HD</caption>
+			<channel_id>ch3384</channel_id>
+			<epg_id>ch3384</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3384.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Эпоха 70 HD</caption>
+			<channel_id>ch3393</channel_id>
+			<epg_id>ch3393</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3393.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Эпоха 80 HD</caption>
+			<channel_id>ch3903</channel_id>
+			<epg_id>ch3903</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3903.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Back 90s HD</caption>
+			<channel_id>ch3850</channel_id>
+			<epg_id>ch3850</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3850.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RetroTV HD</caption>
+			<channel_id>ch3901</channel_id>
+			<epg_id>ch3901</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3901.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Кино СССР HD</caption>
+			<channel_id>ch4156</channel_id>
+			<epg_id>ch4156</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4156.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM След</caption>
+			<channel_id>ch3392</channel_id>
+			<epg_id>ch3392</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3392.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Фонари HD</caption>
+			<channel_id>ch4178</channel_id>
+			<epg_id>ch4178</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4178.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM СМЕРШ-ТВ HD</caption>
+			<channel_id>ch4164</channel_id>
+			<epg_id>ch4164</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4164.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ЭксМент HD</caption>
+			<channel_id>ch4103</channel_id>
+			<epg_id>ch4103</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4103.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Воронины HD</caption>
+			<channel_id>ch4137</channel_id>
+			<epg_id>ch4137</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4137.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Универ HD</caption>
+			<channel_id>ch4153</channel_id>
+			<epg_id>ch4153</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4153.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Friendshow HD</caption>
+			<channel_id>ch3851</channel_id>
+			<epg_id>ch3851</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3851.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Альбукерке HD</caption>
+			<channel_id>ch4052</channel_id>
+			<epg_id>ch4052</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4052.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Кухня HD</caption>
+			<channel_id>ch4102</channel_id>
+			<epg_id>ch4102</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4102.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM НЛС-ТВ HD</caption>
+			<channel_id>ch4167</channel_id>
+			<epg_id>ch4167</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4167.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мурка-ТВ HD</caption>
+			<channel_id>ch4162</channel_id>
+			<epg_id>ch4162</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4162.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM MafiaSeria HD</caption>
+			<channel_id>ch4155</channel_id>
+			<epg_id>ch4155</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4155.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Опера HD</caption>
+			<channel_id>ch4177</channel_id>
+			<epg_id>ch4177</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4177.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Интрига HD</caption>
+			<channel_id>ch4176</channel_id>
+			<epg_id>ch4176</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4176.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Дочки HD</caption>
+			<channel_id>ch4094</channel_id>
+			<epg_id>ch4094</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4094.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Big Money HD</caption>
+			<channel_id>ch4172</channel_id>
+			<epg_id>ch4172</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4172.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM БинТВ HD</caption>
+			<channel_id>ch4184</channel_id>
+			<epg_id>ch4184</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4184.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Ситком ТВ HD</caption>
+			<channel_id>ch4197</channel_id>
+			<epg_id>ch4197</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4197.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM New Year HD</caption>
+			<channel_id>ch3840</channel_id>
+			<epg_id>ch3840</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3840.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Маньяк HD</caption>
+			<channel_id>ch4255</channel_id>
+			<epg_id>ch4255</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4255.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Метод HD</caption>
+			<channel_id>ch4256</channel_id>
+			<epg_id>ch4256</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4256.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Хитком HD</caption>
+			<channel_id>ch4261</channel_id>
+			<epg_id>ch4261</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4261.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM CrimeEmpire HD</caption>
+			<channel_id>ch4279</channel_id>
+			<epg_id>ch4279</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4279.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ChinaDrama HD</caption>
+			<channel_id>ch4281</channel_id>
+			<epg_id>ch4281</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4281.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky High Future HD</caption>
+			<channel_id>ch1986</channel_id>
+			<epg_id>ch1986</epg_id>
+			<icon_url>http://skaz.tv/tvicons/1986.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky High Nord S HD</caption>
+			<channel_id>ch3707</channel_id>
+			<epg_id>ch3707</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3707.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky High Votum S HD</caption>
+			<channel_id>ch3709</channel_id>
+			<epg_id>ch3709</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3709.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky High Case VHS HD</caption>
+			<channel_id>ch3710</channel_id>
+			<epg_id>ch3710</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3710.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky High Mono HD</caption>
+			<channel_id>ch3711</channel_id>
+			<epg_id>ch3711</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3711.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky High Zippy S HD</caption>
+			<channel_id>ch3718</channel_id>
+			<epg_id>ch3718</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3718.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky High Heart S HD</caption>
+			<channel_id>ch3719</channel_id>
+			<epg_id>ch3719</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3719.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky High Joke HD</caption>
+			<channel_id>ch3720</channel_id>
+			<epg_id>ch3720</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3720.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV Бандитский Петербург</caption>
+			<channel_id>ch3824</channel_id>
+			<epg_id>ch3824</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3824.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay VHS HD</caption>
+			<channel_id>ch3738</channel_id>
+			<epg_id>ch3738</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3738.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Индийское Кино HD</caption>
+			<channel_id>ch3739</channel_id>
+			<epg_id>ch3739</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3739.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Мифы и Легенды HD</caption>
+			<channel_id>ch3740</channel_id>
+			<epg_id>ch3740</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3740.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Anime HD</caption>
+			<channel_id>ch3741</channel_id>
+			<epg_id>ch3741</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3741.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Великая Отечественная HD</caption>
+			<channel_id>ch3742</channel_id>
+			<epg_id>ch3742</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3742.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Детское Кино HD</caption>
+			<channel_id>ch3743</channel_id>
+			<epg_id>ch3743</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3743.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Лихие 90е Кино HD</caption>
+			<channel_id>ch3744</channel_id>
+			<epg_id>ch3744</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3744.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Лихие 90е Сериал HD</caption>
+			<channel_id>ch3745</channel_id>
+			<epg_id>ch3745</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3745.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Новинки RUS HD</caption>
+			<channel_id>ch3746</channel_id>
+			<epg_id>ch3746</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3746.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Новинки Мир HD</caption>
+			<channel_id>ch3749</channel_id>
+			<epg_id>ch3749</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3749.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Советское Кино HD</caption>
+			<channel_id>ch3750</channel_id>
+			<epg_id>ch3750</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3750.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Ужасы HD</caption>
+			<channel_id>ch3751</channel_id>
+			<epg_id>ch3751</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3751.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Фантастика HD</caption>
+			<channel_id>ch3752</channel_id>
+			<epg_id>ch3752</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3752.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Русская Фантастика  HD</caption>
+			<channel_id>ch3753</channel_id>
+			<epg_id>ch3753</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3753.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay DC Comics HD</caption>
+			<channel_id>ch3754</channel_id>
+			<epg_id>ch3754</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3754.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Marvel HD</caption>
+			<channel_id>ch3758</channel_id>
+			<epg_id>ch3758</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3758.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Биографии HD</caption>
+			<channel_id>ch3761</channel_id>
+			<epg_id>ch3761</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3761.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Баффи HD</caption>
+			<channel_id>ch3763</channel_id>
+			<epg_id>ch3763</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3763.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Латинские Cериалы HD</caption>
+			<channel_id>ch3764</channel_id>
+			<epg_id>ch3764</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3764.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Пародии HD</caption>
+			<channel_id>ch3765</channel_id>
+			<epg_id>ch3765</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3765.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Психо HD</caption>
+			<channel_id>ch3766</channel_id>
+			<epg_id>ch3766</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3766.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Зомби HD</caption>
+			<channel_id>ch3784</channel_id>
+			<epg_id>ch3784</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3784.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Игра Престолов HD</caption>
+			<channel_id>ch3768</channel_id>
+			<epg_id>ch3768</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3768.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Космический HD</caption>
+			<channel_id>ch3771</channel_id>
+			<epg_id>ch3771</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3771.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Гарри Поттер HD</caption>
+			<channel_id>ch3773</channel_id>
+			<epg_id>ch3773</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3773.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Друзья HD</caption>
+			<channel_id>ch3776</channel_id>
+			<epg_id>ch3776</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3776.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Зачарованные HD</caption>
+			<channel_id>ch3777</channel_id>
+			<epg_id>ch3777</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3777.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Моя Прекрасная Няня HD</caption>
+			<channel_id>ch3780</channel_id>
+			<epg_id>ch3780</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3780.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Папины Дочки HD</caption>
+			<channel_id>ch3781</channel_id>
+			<epg_id>ch3781</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3781.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Фильмы Л Гайдая HD</caption>
+			<channel_id>ch3782</channel_id>
+			<epg_id>ch3782</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3782.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Фильмы Г Данелии HD</caption>
+			<channel_id>ch3783</channel_id>
+			<epg_id>ch3783</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3783.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Высоцкий HD</caption>
+			<channel_id>ch3786</channel_id>
+			<epg_id>ch3786</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3786.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Михаил Галустян HD</caption>
+			<channel_id>ch3816</channel_id>
+			<epg_id>ch3816</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3816.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Фильмы А Балабанова HD</caption>
+			<channel_id>ch3817</channel_id>
+			<epg_id>ch3817</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3817.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Дмитрий Нагиев HD</caption>
+			<channel_id>ch3818</channel_id>
+			<epg_id>ch3818</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3818.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Action NEU HD</caption>
+			<channel_id>ch3855</channel_id>
+			<epg_id>ch3855</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3855.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Action HD</caption>
+			<channel_id>ch3856</channel_id>
+			<epg_id>ch3856</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3856.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DE TEAM ErwToons TV HD</caption>
+			<channel_id>ch3845</channel_id>
+			<epg_id>ch3845</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3845.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Funbox HD</caption>
+			<channel_id>ch3844</channel_id>
+			<epg_id>ch3844</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3844.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DE TEAM Serie Komodie HD</caption>
+			<channel_id>ch3846</channel_id>
+			<epg_id>ch3846</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3846.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DE TEAM Serie Tatort HD</caption>
+			<channel_id>ch3847</channel_id>
+			<epg_id>ch3847</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3847.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DE TEAM KlinikZeit HD</caption>
+			<channel_id>ch3849</channel_id>
+			<epg_id>ch3849</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3849.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>DE TEAM ZauberZeit HD</caption>
+			<channel_id>ch3848</channel_id>
+			<epg_id>ch3848</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3848.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM KinoZeit HD</caption>
+			<channel_id>ch3836</channel_id>
+			<epg_id>ch3836</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3836.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Neujahr HD</caption>
+			<channel_id>ch3842</channel_id>
+			<epg_id>ch3842</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3842.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Insight UHD</caption>
 			<channel_id>ch512</channel_id>
 			<epg_id>ch512</epg_id>
 			<tvg_id>ch512</tvg_id>
@@ -4788,7 +5811,7 @@
 			<tv_category_id>5</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Кино UHD (4k)</caption>
+			<caption>Кино UHD</caption>
 			<channel_id>ch511</channel_id>
 			<epg_id>ch511</epg_id>
 			<tvg_id>ch511</tvg_id>
@@ -4797,7 +5820,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Cinema UHD (4k)</caption>
+			<caption>Cinema UHD</caption>
 			<channel_id>ch558</channel_id>
 			<epg_id>ch558</epg_id>
 			<tvg_id>ch558</tvg_id>
@@ -4806,7 +5829,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Museum UHD (4k)</caption>
+			<caption>Museum UHD</caption>
 			<channel_id>ch527</channel_id>
 			<epg_id>ch527</epg_id>
 			<tvg_id>ch527</tvg_id>
@@ -4856,7 +5879,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>MM Flip UHD (4k)</caption>
+			<caption>MM Flip UHD</caption>
 			<channel_id>ch1262</channel_id>
 			<epg_id>ch1262</epg_id>
 			<tvg_id>ch1262</tvg_id>
@@ -5107,7 +6130,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BOX Premiere 4K</caption>
+			<caption>BCU Premiere+ 4K HDR</caption>
 			<channel_id>ch2297</channel_id>
 			<epg_id>ch2297</epg_id>
 			<tvg_id>ch2297</tvg_id>
@@ -5248,6 +6271,13 @@
 			<icon_url>http://skaz.tv/tvicons/3135.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX Music 2 4K</caption>
+			<channel_id>ch2259</channel_id>
+			<epg_id>ch2259</epg_id>
+			<icon_url>http://skaz.tv/tvicons/2259.png</icon_url>
+			<tv_category_id>5</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>BCU Premiere HDR</caption>
@@ -6222,7 +7252,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Союзмультзал</caption>
+			<caption>KBC СоюзМультизал HD</caption>
 			<channel_id>ch2829</channel_id>
 			<epg_id>ch2829</epg_id>
 			<tvg_id>ch2829</tvg_id>
@@ -6231,7 +7261,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Сказочное Remake</caption>
+			<caption>KBC Сказки Remake HD</caption>
 			<channel_id>ch3132</channel_id>
 			<epg_id>ch3132</epg_id>
 			<tvg_id>ch3132</tvg_id>
@@ -6659,6 +7689,86 @@
 			<epg_id>ch3052</epg_id>
 			<tvg_id>ch3052</tvg_id>
 			<icon_url>http://skaz.tv/tvicons/3052.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM NewToons HD</caption>
+			<channel_id>ch3700</channel_id>
+			<epg_id>ch3700</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3700.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Toons HD</caption>
+			<channel_id>ch3875</channel_id>
+			<epg_id>ch3875</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3875.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM МашаПлюс HD</caption>
+			<channel_id>ch3960</channel_id>
+			<epg_id>ch3960</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3960.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мультариум HD</caption>
+			<channel_id>ch3927</channel_id>
+			<epg_id>ch3927</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3927.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Сказки HD</caption>
+			<channel_id>ch4163</channel_id>
+			<epg_id>ch4163</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4163.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay 90s Cartoons HD</caption>
+			<channel_id>ch3757</channel_id>
+			<epg_id>ch3757</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3757.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Альф HD</caption>
+			<channel_id>ch3760</channel_id>
+			<epg_id>ch3760</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3760.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Советские Мультфильмы HD</caption>
+			<channel_id>ch3775</channel_id>
+			<epg_id>ch3775</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3775.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Леди Баг и Супер Кот HD</caption>
+			<channel_id>ch3778</channel_id>
+			<epg_id>ch3778</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3778.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Микки Маус HD</caption>
+			<channel_id>ch3815</channel_id>
+			<epg_id>ch3815</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3815.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -7104,7 +8214,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Russian Extreme UHD (4k)</caption>
+			<caption>Russian Extreme UHD</caption>
 			<channel_id>ch378</channel_id>
 			<epg_id>ch378</epg_id>
 			<tvg_id>ch378</tvg_id>
@@ -7940,7 +9050,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>SE: V Sport UHD (4k)</caption>
+			<caption>SE: V Sport UHD</caption>
 			<channel_id>ch1690</channel_id>
 			<epg_id>ch1690</epg_id>
 			<tvg_id>ch1690</tvg_id>
@@ -8127,7 +9237,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>US: WWE Network HD</caption>
+			<caption>US: Outside TV HD</caption>
 			<channel_id>ch1334</channel_id>
 			<epg_id>ch1334</epg_id>
 			<tvg_id>ch1334</tvg_id>
@@ -8396,10 +9506,10 @@
 			<tvg_id>ch1710</tvg_id>
 			<icon_url>http://skaz.tv/tvicons/1710.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>PT: Dazn 1 UHD (4k)</caption>
+			<caption>PT: Dazn 1 UHD</caption>
 			<channel_id>ch2104</channel_id>
 			<epg_id>ch2104</epg_id>
 			<tvg_id>ch2104</tvg_id>
@@ -8462,20 +9572,13 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>MY: Astro Premier League 1 HD</caption>
+			<caption>PT: Odisseia HD</caption>
 			<channel_id>ch1989</channel_id>
 			<epg_id>ch1989</epg_id>
 			<tvg_id>ch1989</tvg_id>
 			<icon_url>http://skaz.tv/tvicons/1989.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>MY: Astro Premier League 2 HD</caption>
-			<channel_id>ch1990</channel_id>
-			<epg_id>ch1990</epg_id>
-			<tvg_id>ch1990</tvg_id>
-			<icon_url>http://skaz.tv/tvicons/1990.png</icon_url>
-			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BG: Diema Sport 2 HD</caption>
@@ -8863,6 +9966,302 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>Старт Баскет HD</caption>
+			<channel_id>ch3912</channel_id>
+			<epg_id>ch3912</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3912.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Игра HD</caption>
+			<channel_id>ch3826</channel_id>
+			<epg_id>ch3826</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3826.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Сила HD</caption>
+			<channel_id>ch3827</channel_id>
+			<epg_id>ch3827</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3827.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>БУМ TV</caption>
+			<channel_id>ch3828</channel_id>
+			<epg_id>ch3828</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3828.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Окко Чемпионат HD</caption>
+			<channel_id>ch3911</channel_id>
+			<epg_id>ch3911</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3911.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 5 Live 4K</caption>
+			<channel_id>ch3820</channel_id>
+			<epg_id>ch3820</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3820.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 6 Live 4K</caption>
+			<channel_id>ch3821</channel_id>
+			<epg_id>ch3821</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3821.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX Sport 12 Live HD</caption>
+			<channel_id>ch3469</channel_id>
+			<epg_id>ch3469</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3469.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX Sport 13 Live HD</caption>
+			<channel_id>ch3470</channel_id>
+			<epg_id>ch3470</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3470.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Betking Live 3</caption>
+			<channel_id>ch4133</channel_id>
+			<epg_id>ch4133</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4133.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV EuroCup 2000</caption>
+			<channel_id>ch3337</channel_id>
+			<epg_id>ch3337</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3337.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV EuroCup 2004</caption>
+			<channel_id>ch3339</channel_id>
+			<epg_id>ch3339</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3339.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV EuroCup 2008 HD</caption>
+			<channel_id>ch3822</channel_id>
+			<epg_id>ch3822</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3822.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV EuroCup 2012 HD</caption>
+			<channel_id>ch3823</channel_id>
+			<epg_id>ch3823</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3823.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV EuroCup 2020 HD</caption>
+			<channel_id>ch3819</channel_id>
+			<epg_id>ch3819</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3819.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV World Cup 1982 HD</caption>
+			<channel_id>ch3595</channel_id>
+			<epg_id>ch3595</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3595.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV World Cup 1986 HD</caption>
+			<channel_id>ch3596</channel_id>
+			<epg_id>ch3596</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3596.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (German)</caption>
+			<channel_id>ch3593</channel_id>
+			<epg_id>ch3593</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3593.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (French)</caption>
+			<channel_id>ch3597</channel_id>
+			<epg_id>ch3597</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3597.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay ЧМ FIFA Плей-офф HD</caption>
+			<channel_id>ch3779</channel_id>
+			<epg_id>ch3779</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3779.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BY: Беларусь 5 HD</caption>
+			<channel_id>ch473</channel_id>
+			<epg_id>ch473</epg_id>
+			<icon_url>http://skaz.tv/tvicons/473.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports 1 HD</caption>
+			<channel_id>ch3622</channel_id>
+			<epg_id>ch3622</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3622.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports 2 HD</caption>
+			<channel_id>ch3623</channel_id>
+			<epg_id>ch3623</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3623.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports 3 HD</caption>
+			<channel_id>ch3624</channel_id>
+			<epg_id>ch3624</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3624.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports MAX 4 HD</caption>
+			<channel_id>ch3625</channel_id>
+			<epg_id>ch3625</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3625.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports MAX 5 HD</caption>
+			<channel_id>ch3626</channel_id>
+			<epg_id>ch3626</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3626.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports MAX 6 HD</caption>
+			<channel_id>ch3627</channel_id>
+			<epg_id>ch3627</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3627.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports MAX 7 HD</caption>
+			<channel_id>ch3628</channel_id>
+			<epg_id>ch3628</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3628.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports MAX 8 HD</caption>
+			<channel_id>ch3629</channel_id>
+			<epg_id>ch3629</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3629.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports MAX 9 HD</caption>
+			<channel_id>ch3630</channel_id>
+			<epg_id>ch3630</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3630.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Bein Sports MAX 10 HD</caption>
+			<channel_id>ch3631</channel_id>
+			<epg_id>ch3631</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3631.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Canal+ Sport HD</caption>
+			<channel_id>ch3715</channel_id>
+			<epg_id>ch3715</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3715.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Canal+ Foot HD</caption>
+			<channel_id>ch3708</channel_id>
+			<epg_id>ch3708</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3708.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Canal+ Sport 360 HD</caption>
+			<channel_id>ch3712</channel_id>
+			<epg_id>ch3712</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3712.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Eurosport 1 HD</caption>
+			<channel_id>ch3653</channel_id>
+			<epg_id>ch3653</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3653.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Infosport+ HD</caption>
+			<channel_id>ch3659</channel_id>
+			<epg_id>ch3659</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3659.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: Sport en France HD</caption>
+			<channel_id>ch3682</channel_id>
+			<epg_id>ch3682</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3682.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FR: W Sport HD</caption>
+			<channel_id>ch3694</channel_id>
+			<epg_id>ch3694</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3694.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>FON TV</caption>
+			<channel_id>ch593</channel_id>
+			<epg_id>ch593</epg_id>
+			<icon_url>http://skaz.tv/tvicons/593.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+		</tv_channel>
+		<tv_channel>
 			<caption>MTV Base HD</caption>
 			<channel_id>ch2766</channel_id>
 			<epg_id>ch2766</epg_id>
@@ -9120,12 +10519,13 @@
 			<tv_category_id>9</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Жар Птица</caption>
+			<caption>ЭХ! HD</caption>
 			<channel_id>ch531</channel_id>
 			<epg_id>ch531</epg_id>
 			<tvg_id>ch531</tvg_id>
 			<icon_url>http://skaz.tv/tvicons/531.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>MM Rock HD</caption>
@@ -9554,6 +10954,57 @@
 			<epg_id>ch2871</epg_id>
 			<tvg_id>ch2871</tvg_id>
 			<icon_url>http://skaz.tv/tvicons/2871.png</icon_url>
+			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM НейроМикс HD</caption>
+			<channel_id>ch4168</channel_id>
+			<epg_id>ch4168</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4168.png</icon_url>
+			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>MTV Shows HD</caption>
+			<channel_id>ch3594</channel_id>
+			<epg_id>ch3594</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3594.png</icon_url>
+			<tv_category_id>9</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Melody</caption>
+			<channel_id>ch2756</channel_id>
+			<epg_id>ch2756</epg_id>
+			<icon_url>http://skaz.tv/tvicons/2756.png</icon_url>
+			<tv_category_id>9</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>192 TV HD</caption>
+			<channel_id>ch3467</channel_id>
+			<epg_id>ch3467</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3467.png</icon_url>
+			<tv_category_id>9</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>MyHits</caption>
+			<channel_id>ch3721</channel_id>
+			<epg_id>ch3721</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3721.png</icon_url>
+			<tv_category_id>9</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Yosso TV Шансон</caption>
+			<channel_id>ch3705</channel_id>
+			<epg_id>ch3705</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3705.png</icon_url>
+			<tv_category_id>9</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Русский Рок HD</caption>
+			<channel_id>ch3772</channel_id>
+			<epg_id>ch3772</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3772.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -10125,6 +11576,14 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TVPlay Истории Средиземья HD</caption>
+			<channel_id>ch3774</channel_id>
+			<epg_id>ch3774</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3774.png</icon_url>
+			<tv_category_id>10</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Viju Nature HD</caption>
 			<channel_id>ch012</channel_id>
 			<epg_id>ch012</epg_id>
@@ -10458,11 +11917,19 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Animals HD</caption>
+			<caption>KBC Animals HD</caption>
 			<channel_id>ch2847</channel_id>
 			<epg_id>ch2847</epg_id>
 			<tvg_id>ch2847</tvg_id>
 			<icon_url>http://skaz.tv/tvicons/2847.png</icon_url>
+			<tv_category_id>11</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Рыболов</caption>
+			<channel_id>ch3813</channel_id>
+			<epg_id>ch3813</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3813.png</icon_url>
 			<tv_category_id>11</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -11052,6 +12519,246 @@
 			<epg_id>ch3423</epg_id>
 			<tvg_id>ch3423</tvg_id>
 			<icon_url>http://skaz.tv/tvicons/3423.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мусагалиев HD</caption>
+			<channel_id>ch4104</channel_id>
+			<epg_id>ch4104</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4104.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Поговорить HD</caption>
+			<channel_id>ch4097</channel_id>
+			<epg_id>ch4097</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4097.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Без Сахара HD</caption>
+			<channel_id>ch4053</channel_id>
+			<epg_id>ch4053</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4053.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Muzloft HD</caption>
+			<channel_id>ch4055</channel_id>
+			<epg_id>ch4055</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4055.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM За Тайнами HD</caption>
+			<channel_id>ch4056</channel_id>
+			<epg_id>ch4056</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4056.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Скажи HD</caption>
+			<channel_id>ch4096</channel_id>
+			<epg_id>ch4096</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4096.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мясников HD</caption>
+			<channel_id>ch4106</channel_id>
+			<epg_id>ch4106</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4106.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Варламов HD</caption>
+			<channel_id>ch4113</channel_id>
+			<epg_id>ch4113</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4113.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM НаучДок HD</caption>
+			<channel_id>ch4132</channel_id>
+			<epg_id>ch4132</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4132.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM TheЛюди HD</caption>
+			<channel_id>ch4151</channel_id>
+			<epg_id>ch4151</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4151.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ГотовьКа HD</caption>
+			<channel_id>ch4158</channel_id>
+			<epg_id>ch4158</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4158.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ТревелШоу HD</caption>
+			<channel_id>ch4150</channel_id>
+			<epg_id>ch4150</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4150.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Квартирник HD</caption>
+			<channel_id>ch4157</channel_id>
+			<epg_id>ch4157</epg_id>
+			<icon_url>http://skaz.tv/tvicons/4157.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Первый Вегетарианский</caption>
+			<channel_id>ch3832</channel_id>
+			<epg_id>ch3832</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3832.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Наша Тема</caption>
+			<channel_id>ch3834</channel_id>
+			<epg_id>ch3834</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3834.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Тонус</caption>
+			<channel_id>ch3814</channel_id>
+			<epg_id>ch3814</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3814.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Калейдоскоп TV</caption>
+			<channel_id>ch3829</channel_id>
+			<epg_id>ch3829</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3829.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Большой эфир HD</caption>
+			<channel_id>ch3830</channel_id>
+			<epg_id>ch3830</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3830.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Центральное Tелевидение HD</caption>
+			<channel_id>ch3831</channel_id>
+			<epg_id>ch3831</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3831.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Фитиль HD</caption>
+			<channel_id>ch3699</channel_id>
+			<epg_id>ch3699</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3699.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Следствие Ведут HD</caption>
+			<channel_id>ch3747</channel_id>
+			<epg_id>ch3747</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3747.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Своя Игра HD</caption>
+			<channel_id>ch3748</channel_id>
+			<epg_id>ch3748</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3748.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Ералаш HD</caption>
+			<channel_id>ch3755</channel_id>
+			<epg_id>ch3755</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3755.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay GameZone HD</caption>
+			<channel_id>ch3756</channel_id>
+			<epg_id>ch3756</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3756.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay 6 Кадров HD</caption>
+			<channel_id>ch3759</channel_id>
+			<epg_id>ch3759</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3759.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Скетч Шоу HD</caption>
+			<channel_id>ch3762</channel_id>
+			<epg_id>ch3762</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3762.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Юмор HD</caption>
+			<channel_id>ch3767</channel_id>
+			<epg_id>ch3767</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3767.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Городок HD</caption>
+			<channel_id>ch3769</channel_id>
+			<epg_id>ch3769</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3769.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Вкусное TV</caption>
+			<channel_id>ch3770</channel_id>
+			<epg_id>ch3770</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3770.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay Следствие вели с Л Каневским</caption>
+			<channel_id>ch3785</channel_id>
+			<epg_id>ch3785</epg_id>
+			<icon_url>http://skaz.tv/tvicons/3785.png</icon_url>
 			<tv_category_id>12</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>

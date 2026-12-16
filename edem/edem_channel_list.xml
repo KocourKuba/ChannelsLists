@@ -111,25 +111,25 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32806</id>
-			<caption>Video On Demand</caption>
+			<caption>Медиатека</caption>
 			<icon_url>plugin_file://icons/categories/vod.png</icon_url>
 			<special_group>##mediateka##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -296,6 +296,13 @@
 			<epg_id>5692</epg_id>
 			<tvg_id>5692</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/5692.png</icon_url>
+			<tv_category_id>1</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия К HD</caption>
+			<channel_id>32078</channel_id>
+			<epg_id>187</epg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/187.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -671,7 +678,7 @@
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>NickToons HD</caption>
+			<caption>NickToons</caption>
 			<channel_id>849</channel_id>
 			<epg_id>2994</epg_id>
 			<tvg_id>2994</tvg_id>
@@ -779,6 +786,366 @@
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
+			<caption>Venera.TV 101 далматинец</caption>
+			<channel_id>30198</channel_id>
+			<epg_id>11596</epg_id>
+			<tvg_id>11596</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11596.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Peppa Pig</caption>
+			<channel_id>30159</channel_id>
+			<epg_id>11561</epg_id>
+			<tvg_id>11561</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11561.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Аладдин</caption>
+			<channel_id>30194</channel_id>
+			<epg_id>11593</epg_id>
+			<tvg_id>11593</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11593.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Барбоскины</caption>
+			<channel_id>30195</channel_id>
+			<epg_id>11594</epg_id>
+			<tvg_id>11594</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11594.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Бивис и Батт-Хед</caption>
+			<channel_id>30193</channel_id>
+			<epg_id>11592</epg_id>
+			<tvg_id>11592</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11592.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Воскресное утро 90х</caption>
+			<channel_id>30152</channel_id>
+			<epg_id>11554</epg_id>
+			<tvg_id>11554</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11554.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Вспыш и чудо-машинки</caption>
+			<channel_id>30155</channel_id>
+			<epg_id>11557</epg_id>
+			<tvg_id>11557</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11557.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Вуди Вудпекер</caption>
+			<channel_id>30154</channel_id>
+			<epg_id>11556</epg_id>
+			<tvg_id>11556</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11556.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Гриффины</caption>
+			<channel_id>30187</channel_id>
+			<epg_id>11586</epg_id>
+			<tvg_id>11586</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11586.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Губка Боб</caption>
+			<channel_id>30186</channel_id>
+			<epg_id>11585</epg_id>
+			<tvg_id>11585</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11585.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Даша-путешественница</caption>
+			<channel_id>30181</channel_id>
+			<epg_id>11581</epg_id>
+			<tvg_id>11581</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11581.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Детский мир 4K</caption>
+			<channel_id>30150</channel_id>
+			<epg_id>11599</epg_id>
+			<tvg_id>11599</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11599.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Енотки. Первые слова</caption>
+			<channel_id>30189</channel_id>
+			<epg_id>11588</epg_id>
+			<tvg_id>11588</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11588.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Еноты</caption>
+			<channel_id>30188</channel_id>
+			<epg_id>11587</epg_id>
+			<tvg_id>11587</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11587.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Корги по имени Моко</caption>
+			<channel_id>30184</channel_id>
+			<epg_id>11584</epg_id>
+			<tvg_id>11584</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11584.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Крепыш и команда</caption>
+			<channel_id>30183</channel_id>
+			<epg_id>11583</epg_id>
+			<tvg_id>11583</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11583.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Леди Баг и Супер-Кот</caption>
+			<channel_id>30182</channel_id>
+			<epg_id>11582</epg_id>
+			<tvg_id>11582</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11582.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Маша и Медведь</caption>
+			<channel_id>30180</channel_id>
+			<epg_id>11580</epg_id>
+			<tvg_id>11580</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11580.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Микки Маус</caption>
+			<channel_id>30179</channel_id>
+			<epg_id>11579</epg_id>
+			<tvg_id>11579</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11579.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Мини-мишки</caption>
+			<channel_id>30178</channel_id>
+			<epg_id>11578</epg_id>
+			<tvg_id>11578</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11578.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Мишки Гамми</caption>
+			<channel_id>30177</channel_id>
+			<epg_id>11577</epg_id>
+			<tvg_id>11577</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11577.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Ну, погоди!</caption>
+			<channel_id>30161</channel_id>
+			<epg_id>11563</epg_id>
+			<tvg_id>11563</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11563.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Охотники за привидениями</caption>
+			<channel_id>30175</channel_id>
+			<epg_id>11575</epg_id>
+			<tvg_id>11575</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11575.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Очень странные делишки</caption>
+			<channel_id>30176</channel_id>
+			<epg_id>11576</epg_id>
+			<tvg_id>11576</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11576.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Панда и Антилопа</caption>
+			<channel_id>30174</channel_id>
+			<epg_id>11574</epg_id>
+			<tvg_id>11574</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11574.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Подводная одиссея</caption>
+			<channel_id>30196</channel_id>
+			<epg_id>11595</epg_id>
+			<tvg_id>11595</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11595.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Простоквашино</caption>
+			<channel_id>30160</channel_id>
+			<epg_id>11562</epg_id>
+			<tvg_id>11562</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11562.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Пчёлка Майя</caption>
+			<channel_id>30173</channel_id>
+			<epg_id>11573</epg_id>
+			<tvg_id>11573</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11573.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Рапунцель</caption>
+			<channel_id>30172</channel_id>
+			<epg_id>11572</epg_id>
+			<tvg_id>11572</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11572.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Рик и Морти</caption>
+			<channel_id>30171</channel_id>
+			<epg_id>11571</epg_id>
+			<tvg_id>11571</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11571.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Розовая пантера</caption>
+			<channel_id>30170</channel_id>
+			<epg_id>11570</epg_id>
+			<tvg_id>11570</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11570.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Свинка Пеппа</caption>
+			<channel_id>30158</channel_id>
+			<epg_id>11560</epg_id>
+			<tvg_id>11560</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11560.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Симпсоны</caption>
+			<channel_id>30169</channel_id>
+			<epg_id>11569</epg_id>
+			<tvg_id>11569</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11569.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Смешарики</caption>
+			<channel_id>30168</channel_id>
+			<epg_id>11568</epg_id>
+			<tvg_id>11568</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11568.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Смурфики</caption>
+			<channel_id>30166</channel_id>
+			<epg_id>11566</epg_id>
+			<tvg_id>11566</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11566.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Суперкрошки</caption>
+			<channel_id>30165</channel_id>
+			<epg_id>11565</epg_id>
+			<tvg_id>11565</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11565.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Тимон и Пумба</caption>
+			<channel_id>30164</channel_id>
+			<epg_id>11564</epg_id>
+			<tvg_id>11564</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11564.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Том и Джерри 4K</caption>
+			<channel_id>30162</channel_id>
+			<epg_id>11601</epg_id>
+			<tvg_id>11601</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11601.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Три кота</caption>
+			<channel_id>30157</channel_id>
+			<epg_id>11559</epg_id>
+			<tvg_id>11559</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11559.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Утиные истории</caption>
+			<channel_id>30156</channel_id>
+			<epg_id>11558</epg_id>
+			<tvg_id>11558</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11558.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Фиксики</caption>
+			<channel_id>30153</channel_id>
+			<epg_id>11555</epg_id>
+			<tvg_id>11555</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11555.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Чип и Дейл</caption>
+			<channel_id>30191</channel_id>
+			<epg_id>11590</epg_id>
+			<tvg_id>11590</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11590.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Чудеса на виражах</caption>
+			<channel_id>30192</channel_id>
+			<epg_id>11591</epg_id>
+			<tvg_id>11591</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11591.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Щенячий патруль</caption>
+			<channel_id>30167</channel_id>
+			<epg_id>11567</epg_id>
+			<tvg_id>11567</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11567.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Venera.TV Экстрасенсы</caption>
+			<channel_id>30190</channel_id>
+			<epg_id>11589</epg_id>
+			<tvg_id>11589</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11589.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
 			<caption>Yosso TV Kids</caption>
 			<channel_id>14173</channel_id>
 			<epg_id>5386</epg_id>
@@ -811,13 +1178,29 @@
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
+			<caption>Весёлые малыши HD</caption>
+			<channel_id>31918</channel_id>
+			<epg_id>11360</epg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11360.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Детский HD</caption>
+			<channel_id>9191</channel_id>
+			<epg_id>66</epg_id>
+			<tvg_id>66</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/66.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Детский мир HD</caption>
 			<channel_id>9192</channel_id>
 			<epg_id>923</epg_id>
 			<tvg_id>923</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/923.png</icon_url>
 			<tv_category_id>4</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Капитан Фантастика HD</caption>
@@ -896,380 +1279,11 @@
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Детский HD</caption>
-			<channel_id>9191</channel_id>
-			<epg_id>Детский HD</epg_id>
-			<tvg_id>66</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/66.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Чижик HD</caption>
 			<channel_id>14034</channel_id>
 			<epg_id>7597</epg_id>
 			<tvg_id>7597</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/7597.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Детский мир 4K</caption>
-			<channel_id>30150</channel_id>
-			<epg_id>11599</epg_id>
-			<tvg_id>11599</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11599.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Воскресное утро 90х</caption>
-			<channel_id>30152</channel_id>
-			<epg_id>11554</epg_id>
-			<tvg_id>11554</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11554.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Фиксики</caption>
-			<channel_id>30153</channel_id>
-			<epg_id>11555</epg_id>
-			<tvg_id>11555</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11555.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Вуди Вудпекер</caption>
-			<channel_id>30154</channel_id>
-			<epg_id>11556</epg_id>
-			<tvg_id>11556</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11556.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Вспыш и чудо-машинки</caption>
-			<channel_id>30155</channel_id>
-			<epg_id>11557</epg_id>
-			<tvg_id>11557</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11557.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Утиные истории</caption>
-			<channel_id>30156</channel_id>
-			<epg_id>11558</epg_id>
-			<tvg_id>11558</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11558.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Три кота</caption>
-			<channel_id>30157</channel_id>
-			<epg_id>11559</epg_id>
-			<tvg_id>11559</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11559.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Свинка Пеппа</caption>
-			<channel_id>30158</channel_id>
-			<epg_id>11560</epg_id>
-			<tvg_id>11560</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11560.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Peppa Pig</caption>
-			<channel_id>30159</channel_id>
-			<epg_id>11561</epg_id>
-			<tvg_id>11561</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11561.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Простоквашино</caption>
-			<channel_id>30160</channel_id>
-			<epg_id>11562</epg_id>
-			<tvg_id>11562</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11562.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Ну, погоди!</caption>
-			<channel_id>30161</channel_id>
-			<epg_id>11563</epg_id>
-			<tvg_id>11563</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11563.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Том и Джерри 4K</caption>
-			<channel_id>30162</channel_id>
-			<epg_id>11601</epg_id>
-			<tvg_id>11601</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11601.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Тимон и Пумба</caption>
-			<channel_id>30164</channel_id>
-			<epg_id>11564</epg_id>
-			<tvg_id>11564</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11564.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Суперкрошки</caption>
-			<channel_id>30165</channel_id>
-			<epg_id>11565</epg_id>
-			<tvg_id>11565</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11565.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Смурфики</caption>
-			<channel_id>30166</channel_id>
-			<epg_id>11566</epg_id>
-			<tvg_id>11566</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11566.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Щенячий патруль</caption>
-			<channel_id>30167</channel_id>
-			<epg_id>11567</epg_id>
-			<tvg_id>11567</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11567.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Смешарики</caption>
-			<channel_id>30168</channel_id>
-			<epg_id>11568</epg_id>
-			<tvg_id>11568</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11568.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Симпсоны</caption>
-			<channel_id>30169</channel_id>
-			<epg_id>11569</epg_id>
-			<tvg_id>11569</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11569.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Розовая пантера</caption>
-			<channel_id>30170</channel_id>
-			<epg_id>11570</epg_id>
-			<tvg_id>11570</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11570.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Рик и Морти</caption>
-			<channel_id>30171</channel_id>
-			<epg_id>11571</epg_id>
-			<tvg_id>11571</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11571.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Рапунцель</caption>
-			<channel_id>30172</channel_id>
-			<epg_id>11572</epg_id>
-			<tvg_id>11572</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11572.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Пчёлка Майя</caption>
-			<channel_id>30173</channel_id>
-			<epg_id>11573</epg_id>
-			<tvg_id>11573</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11573.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Панда и Антилопа</caption>
-			<channel_id>30174</channel_id>
-			<epg_id>11574</epg_id>
-			<tvg_id>11574</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11574.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Охотники за привидениями</caption>
-			<channel_id>30175</channel_id>
-			<epg_id>11575</epg_id>
-			<tvg_id>11575</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11575.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Очень странные делишки</caption>
-			<channel_id>30176</channel_id>
-			<epg_id>11576</epg_id>
-			<tvg_id>11576</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11576.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Мишки Гамми</caption>
-			<channel_id>30177</channel_id>
-			<epg_id>11577</epg_id>
-			<tvg_id>11577</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11577.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Мини-мишки</caption>
-			<channel_id>30178</channel_id>
-			<epg_id>11578</epg_id>
-			<tvg_id>11578</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11578.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Микки Маус</caption>
-			<channel_id>30179</channel_id>
-			<epg_id>11579</epg_id>
-			<tvg_id>11579</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11579.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Маша и Медведь</caption>
-			<channel_id>30180</channel_id>
-			<epg_id>11580</epg_id>
-			<tvg_id>11580</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11580.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Даша-путешественница</caption>
-			<channel_id>30181</channel_id>
-			<epg_id>11581</epg_id>
-			<tvg_id>11581</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11581.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Леди Баг и Супер-Кот</caption>
-			<channel_id>30182</channel_id>
-			<epg_id>11582</epg_id>
-			<tvg_id>11582</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11582.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Крепыш и команда</caption>
-			<channel_id>30183</channel_id>
-			<epg_id>11583</epg_id>
-			<tvg_id>11583</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11583.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Корги по имени Моко</caption>
-			<channel_id>30184</channel_id>
-			<epg_id>11584</epg_id>
-			<tvg_id>11584</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11584.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Губка Боб</caption>
-			<channel_id>30186</channel_id>
-			<epg_id>11585</epg_id>
-			<tvg_id>11585</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11585.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Гриффины</caption>
-			<channel_id>30187</channel_id>
-			<epg_id>11586</epg_id>
-			<tvg_id>11586</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11586.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Еноты</caption>
-			<channel_id>30188</channel_id>
-			<epg_id>11587</epg_id>
-			<tvg_id>11587</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11587.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Енотки. Первые слова</caption>
-			<channel_id>30189</channel_id>
-			<epg_id>11588</epg_id>
-			<tvg_id>11588</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11588.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Экстрасенсы</caption>
-			<channel_id>30190</channel_id>
-			<epg_id>11589</epg_id>
-			<tvg_id>11589</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11589.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Чип и Дейл</caption>
-			<channel_id>30191</channel_id>
-			<epg_id>11590</epg_id>
-			<tvg_id>11590</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11590.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Чудеса на виражах</caption>
-			<channel_id>30192</channel_id>
-			<epg_id>11591</epg_id>
-			<tvg_id>11591</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11591.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Бивис и Батт-Хед</caption>
-			<channel_id>30193</channel_id>
-			<epg_id>11592</epg_id>
-			<tvg_id>11592</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11592.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Аладдин</caption>
-			<channel_id>30194</channel_id>
-			<epg_id>11593</epg_id>
-			<tvg_id>11593</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11593.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Барбоскины</caption>
-			<channel_id>30195</channel_id>
-			<epg_id>11594</epg_id>
-			<tvg_id>11594</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11594.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV Подводная одиссея</caption>
-			<channel_id>30196</channel_id>
-			<epg_id>11595</epg_id>
-			<tvg_id>11595</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11595.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Venera.TV 101 далматинец</caption>
-			<channel_id>30198</channel_id>
-			<epg_id>11596</epg_id>
-			<tvg_id>11596</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11596.png</icon_url>
 			<tv_category_id>4</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -1299,7 +1313,7 @@
 			<tv_category_id>5</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Cartoon Network HD</caption>
+			<caption>Cartoon Network</caption>
 			<channel_id>143</channel_id>
 			<epg_id>601</epg_id>
 			<tvg_id>601</tvg_id>
@@ -1507,7 +1521,7 @@
 			<tvg_id>9327</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/9327.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>.black HD</caption>
@@ -1541,7 +1555,7 @@
 			<tvg_id>1371</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/1371.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Amedia 2 HD</caption>
@@ -1636,9 +1650,9 @@
 			<tv_category_id>6</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Epic Drama HD</caption>
+			<caption>Viasat Epic Drama HD</caption>
 			<channel_id>1048</channel_id>
-			<epg_id>2229</epg_id>
+			<epg_id>Viasat Epic Drama HD</epg_id>
 			<tvg_id>2229</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2229.png</icon_url>
 			<tv_category_id>6</tv_category_id>
@@ -2196,7 +2210,7 @@
 			<tvg_id>2743</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2743.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>VHS-ка HD</caption>
@@ -2453,7 +2467,7 @@
 			<tvg_id>7314</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/7314.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Кино UHD</caption>
@@ -2655,7 +2669,7 @@
 			<tvg_id>2018</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2018.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Наше Мужское HD</caption>
@@ -2950,9 +2964,9 @@
 			<tv_category_id>8</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>KinoLiving</caption>
+			<caption>КиноЛивинг</caption>
 			<channel_id>16018</channel_id>
-			<epg_id>9123</epg_id>
+			<epg_id>КиноЛивинг</epg_id>
 			<tvg_id>9123</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/9123.png</icon_url>
 			<tv_category_id>8</tv_category_id>
@@ -3798,7 +3812,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Premiere Ultra 4K</caption>
+			<caption>BCU Premiere 4K HDR</caption>
 			<channel_id>15023</channel_id>
 			<epg_id>5561</epg_id>
 			<tvg_id>5561</tvg_id>
@@ -3847,7 +3861,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Romantic OLD</caption>
+			<caption>BCU Romantic HD</caption>
 			<channel_id>18052</channel_id>
 			<epg_id>4761</epg_id>
 			<tvg_id>4761</tvg_id>
@@ -3914,9 +3928,9 @@
 			<tv_category_id>11</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Ultra 4K</caption>
+			<caption>BCU Ultra 4K HDR</caption>
 			<channel_id>11045</channel_id>
-			<epg_id>4766</epg_id>
+			<epg_id>BCU Ultra 4K HDR</epg_id>
 			<tvg_id>4766</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/4766.png</icon_url>
 			<tv_category_id>11</tv_category_id>
@@ -3932,9 +3946,9 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU СССР HD</caption>
+			<caption>BCU Fantasy HDR</caption>
 			<channel_id>11026</channel_id>
-			<epg_id>4747</epg_id>
+			<epg_id>BCU Fantasy HDR</epg_id>
 			<tvg_id>4747</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/4747.png</icon_url>
 			<tv_category_id>11</tv_category_id>
@@ -4068,9 +4082,9 @@
 			<tv_category_id>12</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>BOX Premiere 4K</caption>
+			<caption>BCU Premiere+ 4K HDR</caption>
 			<channel_id>20157</channel_id>
-			<epg_id>7491</epg_id>
+			<epg_id>BCU Premiere+ 4K HDR</epg_id>
 			<tvg_id>7491</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/7491.png</icon_url>
 			<tv_category_id>12</tv_category_id>
@@ -5890,7 +5904,7 @@
 			<tvg_id>9226</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/9226.png</icon_url>
 			<tv_category_id>21</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>VF След</caption>
@@ -5915,7 +5929,7 @@
 			<tvg_id>7271</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/7271.png</icon_url>
 			<tv_category_id>21</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>VF Тайны следствия</caption>
@@ -6228,14 +6242,6 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Bridge Русский Хит HD</caption>
-			<channel_id>19226</channel_id>
-			<epg_id>591</epg_id>
-			<tvg_id>591</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/591.png</icon_url>
-			<tv_category_id>23</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>Bridge Фрэш</caption>
 			<channel_id>17045</channel_id>
 			<epg_id>8803</epg_id>
@@ -6250,7 +6256,7 @@
 			<tvg_id>8803</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/8803.png</icon_url>
 			<tv_category_id>23</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Bridge Шлягер</caption>
@@ -6277,7 +6283,7 @@
 			<tv_category_id>23</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Dance TV Mainstream EDM</caption>
+			<caption>Dance TV Best of</caption>
 			<channel_id>2395</channel_id>
 			<epg_id>11647</epg_id>
 			<tvg_id>11647</tvg_id>
@@ -6473,14 +6479,6 @@
 			<epg_id>2409</epg_id>
 			<tvg_id>2409</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2409.png</icon_url>
-			<tv_category_id>23</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>NM Television HD</caption>
-			<channel_id>20161</channel_id>
-			<epg_id>7591</epg_id>
-			<tvg_id>7591</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/7591.png</icon_url>
 			<tv_category_id>23</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -7240,14 +7238,6 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>FashionBox HD</caption>
-			<channel_id>20038</channel_id>
-			<epg_id>9097</epg_id>
-			<tvg_id>9097</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/9097.png</icon_url>
-			<tv_category_id>27</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>FoodTime HD</caption>
 			<channel_id>918</channel_id>
 			<epg_id>7635</epg_id>
@@ -7361,7 +7351,7 @@
 			<tvg_id>367</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/367.png</icon_url>
 			<tv_category_id>27</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Анекдот ТВ</caption>
@@ -7450,14 +7440,6 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Кухня HD</caption>
-			<channel_id>15132</channel_id>
-			<epg_id>614</epg_id>
-			<tvg_id>614</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/614.png</icon_url>
-			<tv_category_id>27</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>Лапки Live HD</caption>
 			<channel_id>2028</channel_id>
 			<epg_id>9093</epg_id>
@@ -7476,7 +7458,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>НТВ Стиль HD</caption>
+			<caption>НТВ Стиль жизни HD</caption>
 			<channel_id>20037</channel_id>
 			<epg_id>1755</epg_id>
 			<tvg_id>1755</tvg_id>
@@ -8074,7 +8056,7 @@
 			<tvg_id>2012</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2012.png</icon_url>
 			<tv_category_id>28</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>World Fashion Channel</caption>
@@ -8344,7 +8326,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>ЖИВИ! HD</caption>
+			<caption>ЖИВИ!</caption>
 			<channel_id>19252</channel_id>
 			<epg_id>113</epg_id>
 			<tvg_id>113</tvg_id>
@@ -8482,7 +8464,7 @@
 			<tvg_id>2028</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2028.png</icon_url>
 			<tv_category_id>28</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Моя Стихия HD</caption>
@@ -8528,7 +8510,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>НТВ Стиль</caption>
+			<caption>НТВ Стиль жизни</caption>
 			<channel_id>745</channel_id>
 			<epg_id>1755</epg_id>
 			<tvg_id>1755</tvg_id>
@@ -8552,7 +8534,7 @@
 			<tvg_id>2142</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2142.png</icon_url>
 			<tv_category_id>28</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Наука HD</caption>
@@ -8573,15 +8555,15 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Неизвестная Россия HD</caption>
+			<caption>НТВ Неизвестная Россия HD</caption>
 			<channel_id>16087</channel_id>
-			<epg_id>9015</epg_id>
+			<epg_id>НТВ Неизвестная Россия HD</epg_id>
 			<tvg_id>9015</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/9015.png</icon_url>
 			<tv_category_id>28</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Океан HD</caption>
+			<caption>Океан</caption>
 			<channel_id>703</channel_id>
 			<epg_id>55</epg_id>
 			<tvg_id>55</tvg_id>
@@ -8642,14 +8624,6 @@
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2350.png</icon_url>
 			<tv_category_id>28</tv_category_id>
 			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Поехали! HD</caption>
-			<channel_id>14020</channel_id>
-			<epg_id>2350</epg_id>
-			<tvg_id>2350</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2350.png</icon_url>
-			<tv_category_id>28</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>Приключения HD</caption>
@@ -8738,7 +8712,7 @@
 			<tvg_id>4103</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/4103.png</icon_url>
 			<tv_category_id>28</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Усадьба</caption>
@@ -8796,7 +8770,7 @@
 			<tvg_id>2746</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2746.png</icon_url>
 			<tv_category_id>28</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Home 4K</caption>
@@ -8805,7 +8779,7 @@
 			<tvg_id>2745</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2745.png</icon_url>
 			<tv_category_id>28</tv_category_id>
-			<archive>3</archive>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Love Nature 4K</caption>
@@ -8850,9 +8824,9 @@
 			<tv_category_id>28</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Научпоп HD</caption>
+			<caption>VHS-ка Научпоп HD</caption>
 			<channel_id>31924</channel_id>
-			<epg_id>11352</epg_id>
+			<epg_id>VHS-ка Научпоп HD</epg_id>
 			<tvg_id>11352</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11352.png</icon_url>
 			<tv_category_id>28</tv_category_id>
@@ -8938,6 +8912,13 @@
 			<channel_id>32245</channel_id>
 			<epg_id>11720</epg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11720.png</icon_url>
+			<tv_category_id>28</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Travel+Adventure HD</caption>
+			<channel_id>32097</channel_id>
+			<epg_id>1035</epg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/1035.png</icon_url>
 			<tv_category_id>28</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -9031,7 +9012,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Anal 4K</caption>
+			<caption>Anal 4K HD</caption>
 			<channel_id>12190</channel_id>
 			<epg_id>7755</epg_id>
 			<tvg_id>7755</tvg_id>
@@ -9192,10 +9173,10 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Barely Legal TV</caption>
+			<caption>Искушение</caption>
 			<channel_id>32231</channel_id>
-			<epg_id>7745</epg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/7745.png</icon_url>
+			<epg_id>2016</epg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2016.png</icon_url>
 			<tv_category_id>31</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -9214,15 +9195,6 @@
 			<epg_id>3147</epg_id>
 			<tvg_id>3147</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/3147.png</icon_url>
-			<tv_category_id>31</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Blue Hustler</caption>
-			<channel_id>1064</channel_id>
-			<epg_id>2249</epg_id>
-			<tvg_id>2249</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2249.png</icon_url>
 			<tv_category_id>31</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -9250,15 +9222,6 @@
 			<epg_id>3151</epg_id>
 			<tvg_id>3151</tvg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/3151.png</icon_url>
-			<tv_category_id>31</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Brazzers TV Europe HD</caption>
-			<channel_id>12113</channel_id>
-			<epg_id>2021</epg_id>
-			<tvg_id>2021</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2021.png</icon_url>
 			<tv_category_id>31</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -9535,7 +9498,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Duo 3 HD LT</caption>
+			<caption>Duo Crime HD LT</caption>
 			<channel_id>20026</channel_id>
 			<epg_id>9152</epg_id>
 			<tvg_id>9152</tvg_id>
@@ -9616,7 +9579,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Exotic 4k</caption>
+			<caption>Exotic4K HD</caption>
 			<channel_id>12107</channel_id>
 			<epg_id>7721</epg_id>
 			<tvg_id>7721</tvg_id>
@@ -9645,11 +9608,11 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>FTV Girls HD</caption>
+			<caption>Barely Legal TV</caption>
 			<channel_id>12165</channel_id>
-			<epg_id>11478</epg_id>
+			<epg_id>2313</epg_id>
 			<tvg_id>11478</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/11478.png</icon_url>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2313.png</icon_url>
 			<tv_category_id>31</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -9697,14 +9660,6 @@
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/3181.png</icon_url>
 			<tv_category_id>31</tv_category_id>
 			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>FilmZone Plus HD EE</caption>
-			<channel_id>20025</channel_id>
-			<epg_id>5635</epg_id>
-			<tvg_id>5635</tvg_id>
-			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/5635.png</icon_url>
-			<tv_category_id>31</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>French Lover</caption>
@@ -9965,6 +9920,15 @@
 			<channel_id>5013</channel_id>
 			<epg_id>2779</epg_id>
 			<tvg_id>2779</tvg_id>
+			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2779.png</icon_url>
+			<tv_category_id>31</tv_category_id>
+			<archive>3</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Penthouse Reality TV HD</caption>
+			<channel_id>5012</channel_id>
+			<epg_id>2779</epg_id>
 			<icon_url>https://raw.githubusercontent.com/KocourKuba/epgone_mirror/master/img2/2779.png</icon_url>
 			<tv_category_id>31</tv_category_id>
 			<archive>3</archive>
@@ -10351,7 +10315,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Redlight HD</caption>
+			<caption>RedLight HD</caption>
 			<channel_id>242</channel_id>
 			<epg_id>2320</epg_id>
 			<tvg_id>2320</tvg_id>
@@ -10571,7 +10535,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Vivid Red HD</caption>
+			<caption>Vivid Red</caption>
 			<channel_id>2162</channel_id>
 			<epg_id>2528</epg_id>
 			<tvg_id>2528</tvg_id>

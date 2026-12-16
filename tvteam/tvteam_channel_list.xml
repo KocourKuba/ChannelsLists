@@ -76,19 +76,19 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -453,7 +453,7 @@
 			<tv_category_id>2</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>France 24</caption>
+			<caption>France 24 EN</caption>
 			<channel_id>ch1944</channel_id>
 			<epg_id>ch1944</epg_id>
 			<tvg_id>ch1944</tvg_id>
@@ -469,7 +469,7 @@
 			<tv_category_id>2</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>CNBC HD</caption>
+			<caption>CNBC</caption>
 			<channel_id>ch2117</channel_id>
 			<epg_id>ch2117</epg_id>
 			<tvg_id>ch2117</tvg_id>
@@ -1463,6 +1463,14 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>100 Процентов Горького HD</caption>
+			<channel_id>ch3790</channel_id>
+			<epg_id>ch3790</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/3790.png</icon_url>
+			<tv_category_id>3</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>BCU Action HDR</caption>
 			<channel_id>ch769</channel_id>
 			<epg_id>ch769</epg_id>
@@ -1796,15 +1804,6 @@
 			<epg_id>ch2292</epg_id>
 			<tvg_id>ch2292</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2292.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>BOX Oscar HD</caption>
-			<channel_id>ch2296</channel_id>
-			<epg_id>ch2296</epg_id>
-			<tvg_id>ch2296</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2296.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -2301,7 +2300,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Comics HD</caption>
+			<caption>КВС СуперВселенная HD</caption>
 			<channel_id>ch2837</channel_id>
 			<epg_id>ch2837</epg_id>
 			<tvg_id>ch2837</tvg_id>
@@ -2310,7 +2309,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Elite comedys HD</caption>
+			<caption>КВС Comedy World HD</caption>
 			<channel_id>ch2831</channel_id>
 			<epg_id>ch2831</epg_id>
 			<tvg_id>ch2831</tvg_id>
@@ -2319,7 +2318,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Family Animation HD</caption>
+			<caption>КВС МультиЛенд HD</caption>
 			<channel_id>ch2832</channel_id>
 			<epg_id>ch2832</epg_id>
 			<tvg_id>ch2832</tvg_id>
@@ -2337,7 +2336,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-History HD</caption>
+			<caption>КВС История HD</caption>
 			<channel_id>ch2839</channel_id>
 			<epg_id>ch2839</epg_id>
 			<tvg_id>ch2839</tvg_id>
@@ -2346,7 +2345,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-MusKino HD</caption>
+			<caption>KBC MusKino HD</caption>
 			<channel_id>ch2846</channel_id>
 			<epg_id>ch2846</epg_id>
 			<tvg_id>ch2846</tvg_id>
@@ -2355,7 +2354,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Newfilm HD</caption>
+			<caption>КВС NewFilm HD</caption>
 			<channel_id>ch2842</channel_id>
 			<epg_id>ch2842</epg_id>
 			<tvg_id>ch2842</tvg_id>
@@ -2364,7 +2363,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Russian Комедия HD</caption>
+			<caption>КВС Комедия РУ HD</caption>
 			<channel_id>ch2833</channel_id>
 			<epg_id>ch2833</epg_id>
 			<tvg_id>ch2833</tvg_id>
@@ -2373,7 +2372,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-WAR HD</caption>
+			<caption>KBC WAR HD</caption>
 			<channel_id>ch2845</channel_id>
 			<epg_id>ch2845</epg_id>
 			<tvg_id>ch2845</tvg_id>
@@ -2391,7 +2390,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-В.О.В. HD</caption>
+			<caption>KBC В.О.В HD</caption>
 			<channel_id>ch2834</channel_id>
 			<epg_id>ch2834</epg_id>
 			<tvg_id>ch2834</tvg_id>
@@ -2400,7 +2399,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Вестерн HD</caption>
+			<caption>КВС Вестерн HD</caption>
 			<channel_id>ch2844</channel_id>
 			<epg_id>ch2844</epg_id>
 			<tvg_id>ch2844</tvg_id>
@@ -2409,7 +2408,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Видак HD</caption>
+			<caption>KBC Видак VHS HD</caption>
 			<channel_id>ch2827</channel_id>
 			<epg_id>ch2827</epg_id>
 			<tvg_id>ch2827</tvg_id>
@@ -2427,7 +2426,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Гоблин HD</caption>
+			<caption>КВС Гоблин HD</caption>
 			<channel_id>ch2843</channel_id>
 			<epg_id>ch2843</epg_id>
 			<tvg_id>ch2843</tvg_id>
@@ -2436,7 +2435,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-ДрамаTic HD</caption>
+			<caption>КВС Драма HD</caption>
 			<channel_id>ch2828</channel_id>
 			<epg_id>ch2828</epg_id>
 			<tvg_id>ch2828</tvg_id>
@@ -2445,7 +2444,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Кошмарное HD</caption>
+			<caption>КВС Ужасы HD</caption>
 			<channel_id>ch2826</channel_id>
 			<epg_id>ch2826</epg_id>
 			<tvg_id>ch2826</tvg_id>
@@ -2463,7 +2462,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-СпортМикс HD</caption>
+			<caption>КВС Спорт Микс HD</caption>
 			<channel_id>ch2848</channel_id>
 			<epg_id>ch2848</epg_id>
 			<tvg_id>ch2848</tvg_id>
@@ -2472,7 +2471,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Страна СССР HD</caption>
+			<caption>КВС СССР HD</caption>
 			<channel_id>ch2835</channel_id>
 			<epg_id>ch2835</epg_id>
 			<tvg_id>ch2835</tvg_id>
@@ -2481,7 +2480,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Шпионское HD</caption>
+			<caption>КВС Под Прикрытием HD</caption>
 			<channel_id>ch2836</channel_id>
 			<epg_id>ch2836</epg_id>
 			<tvg_id>ch2836</tvg_id>
@@ -5561,6 +5560,110 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM New Year HD</caption>
+			<channel_id>ch3840</channel_id>
+			<epg_id>ch3840</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/3840.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM в России HD</caption>
+			<channel_id>ch4280</channel_id>
+			<epg_id>ch4280</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4280.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ДизельШоу HD</caption>
+			<channel_id>ch4297</channel_id>
+			<epg_id>ch4297</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4297.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Бенефис HD</caption>
+			<channel_id>ch4198</channel_id>
+			<epg_id>ch4198</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4198.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RuFamily HD</caption>
+			<channel_id>ch4040</channel_id>
+			<epg_id>ch4040</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4040.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RuAdvent HD</caption>
+			<channel_id>ch4042</channel_id>
+			<epg_id>ch4042</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4042.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Advent HD</caption>
+			<channel_id>ch4043</channel_id>
+			<epg_id>ch4043</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4043.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Ситком ТВ HD</caption>
+			<channel_id>ch4197</channel_id>
+			<epg_id>ch4197</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4197.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Маньяк HD</caption>
+			<channel_id>ch4255</channel_id>
+			<epg_id>ch4255</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4255.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Хитком HD</caption>
+			<channel_id>ch4261</channel_id>
+			<epg_id>ch4261</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4261.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM CrimeEmpire HD</caption>
+			<channel_id>ch4279</channel_id>
+			<epg_id>ch4279</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4279.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ChinaDrama HD</caption>
+			<channel_id>ch4281</channel_id>
+			<epg_id>ch4281</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4281.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM HP HD</caption>
+			<channel_id>ch4298</channel_id>
+			<epg_id>ch4298</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4298.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>BCU Kids 4K</caption>
 			<channel_id>ch1428</channel_id>
 			<epg_id>ch1428</epg_id>
@@ -5596,7 +5699,7 @@
 			<tv_category_id>6</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>BOX Premiere 4K</caption>
+			<caption>BCU Premiere+ 4K HDR</caption>
 			<channel_id>ch2297</channel_id>
 			<epg_id>ch2297</epg_id>
 			<tvg_id>ch2297</tvg_id>
@@ -6412,7 +6515,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Союзмультзал</caption>
+			<caption>KBC СоюзМультизал HD</caption>
 			<channel_id>ch2829</channel_id>
 			<epg_id>ch2829</epg_id>
 			<tvg_id>ch2829</tvg_id>
@@ -6943,7 +7046,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Сказочное Remake</caption>
+			<caption>KBC Сказки Remake HD</caption>
 			<channel_id>ch3132</channel_id>
 			<epg_id>ch3132</epg_id>
 			<tvg_id>ch3132</tvg_id>
@@ -7669,6 +7772,14 @@
 			<channel_id>ch4175</channel_id>
 			<epg_id>ch4175</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/4175.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Фантазёр HD</caption>
+			<channel_id>ch4246</channel_id>
+			<epg_id>ch4246</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4246.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -9281,6 +9392,7 @@
 			<epg_id>ch1710</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1710.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>PT: Dazn 1 HD</caption>
@@ -9323,18 +9435,20 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>MY: Astro Premier League 1 HD</caption>
+			<caption>PT: Odisseia HD</caption>
 			<channel_id>ch1989</channel_id>
 			<epg_id>ch1989</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1989.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>MY: Astro Premier League 2 HD</caption>
+			<caption>PT: AMC Crime HD</caption>
 			<channel_id>ch1990</channel_id>
 			<epg_id>ch1990</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1990.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>CH: Blue Sport 1 HD</caption>
@@ -9747,7 +9861,7 @@
 			<tv_category_id>10</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Bridge Этно HD</caption>
+			<caption>Bridge Лайв HD</caption>
 			<channel_id>ch2261</channel_id>
 			<epg_id>ch2261</epg_id>
 			<tvg_id>ch2261</tvg_id>
@@ -10550,6 +10664,20 @@
 			<icon_url>http://hls.gd/images/chIcons/4183.png</icon_url>
 			<tv_category_id>10</tv_category_id>
 			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Mezzo HD</caption>
+			<channel_id>ch4144</channel_id>
+			<epg_id>ch4144</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4144.png</icon_url>
+			<tv_category_id>10</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Stingray C Music</caption>
+			<channel_id>ch4143</channel_id>
+			<epg_id>ch4143</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4143.png</icon_url>
+			<tv_category_id>10</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>365 дней ТВ</caption>
@@ -11395,7 +11523,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Animals HD</caption>
+			<caption>KBC Animals HD</caption>
 			<channel_id>ch2847</channel_id>
 			<epg_id>ch2847</epg_id>
 			<tvg_id>ch2847</tvg_id>
@@ -11740,12 +11868,13 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Жар Птица</caption>
+			<caption>ЭХ! HD</caption>
 			<channel_id>ch531</channel_id>
 			<epg_id>ch531</epg_id>
 			<tvg_id>ch531</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/531.png</icon_url>
 			<tv_category_id>13</tv_category_id>
+			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Зал Суда</caption>
@@ -12373,11 +12502,27 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM вДудь HD</caption>
-			<channel_id>ch4050</channel_id>
-			<epg_id>ch4050</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4050.png</icon_url>
-			<tv_category_id>14</tv_category_id>
+			<caption>100 Процентов Ток-шоу HD</caption>
+			<channel_id>ch3792</channel_id>
+			<epg_id>ch3792</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/3792.png</icon_url>
+			<tv_category_id>13</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>100 Процентов к 1 HD</caption>
+			<channel_id>ch3791</channel_id>
+			<epg_id>ch3791</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/3791.png</icon_url>
+			<tv_category_id>13</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Вкус HD</caption>
+			<channel_id>ch1096</channel_id>
+			<epg_id>ch1096</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/1096.png</icon_url>
+			<tv_category_id>13</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
@@ -12669,7 +12814,7 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Pornbox Gender X Films</caption>
+			<caption>Pornbox Alex Legend</caption>
 			<channel_id>ch052</channel_id>
 			<epg_id>ch052</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/52.png</icon_url>
@@ -13013,14 +13158,6 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Sex View Gay</caption>
-			<channel_id>ch1893</channel_id>
-			<epg_id>ch1893</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/1893.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
 			<caption>BCU Charm HD</caption>
 			<channel_id>ch1546</channel_id>
 			<epg_id>ch1546</epg_id>
@@ -13136,14 +13273,6 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>EroLuxe Gays</caption>
-			<channel_id>ch2902</channel_id>
-			<epg_id>ch2902</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2902.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
 			<caption>EroLuxe Gloryhole</caption>
 			<channel_id>ch2903</channel_id>
 			<epg_id>ch2903</epg_id>
@@ -13184,14 +13313,6 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>EroLuxe Lesbians</caption>
-			<channel_id>ch2908</channel_id>
-			<epg_id>ch2908</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2908.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
 			<caption>EroLuxe Milf</caption>
 			<channel_id>ch2909</channel_id>
 			<epg_id>ch2909</epg_id>
@@ -13220,14 +13341,6 @@
 			<channel_id>ch2912</channel_id>
 			<epg_id>ch2912</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2912.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Shemales</caption>
-			<channel_id>ch2913</channel_id>
-			<epg_id>ch2913</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2913.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>

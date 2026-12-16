@@ -61,25 +61,25 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32806</id>
-			<caption>Video On Demand</caption>
+			<caption>Медиатека</caption>
 			<icon_url>plugin_file://icons/categories/vod.png</icon_url>
 			<special_group>##mediateka##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -119,7 +119,7 @@
 			<tvg_id>1:363</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RUSSIAK200.png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Россия 1</caption>
@@ -146,7 +146,7 @@
 			<tvg_id>1:380</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MIRHD200.png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>3</archive>
+			<archive>5</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>НТВ</caption>
@@ -155,7 +155,7 @@
 			<tvg_id>1:408</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/NTV200.png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>НТВ Мир</caption>
@@ -164,7 +164,7 @@
 			<tvg_id>1:431</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/NTVMIR200 (1).png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>НТВ HD</caption>
@@ -182,7 +182,7 @@
 			<tvg_id>1:302</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MOSKVADOVERIE2001.png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>5 канал Россия</caption>
@@ -191,7 +191,7 @@
 			<tvg_id>1:20</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/5TVRUS.png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Рен ТВ</caption>
@@ -218,7 +218,7 @@
 			<tvg_id>1:545</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/TVC200.png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>3</archive>
+			<archive>5</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Рен ТВ int</caption>
@@ -232,11 +232,11 @@
 		<tv_channel>
 			<caption>360°</caption>
 			<channel_id>411</channel_id>
-			<epg_id>1:15</epg_id>
+			<epg_id>360°</epg_id>
 			<tvg_id>1:15</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/3602200.png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Звезда HD</caption>
@@ -245,7 +245,7 @@
 			<tvg_id>1:323</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/ZVEZDARUS200.png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Звезда +</caption>
@@ -254,7 +254,7 @@
 			<tvg_id>1:1834</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/ZVEZDARUS200.png</icon_url>
 			<tv_category_id>1</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>ОТР</caption>
@@ -317,11 +317,11 @@
 		<tv_channel>
 			<caption>.black</caption>
 			<channel_id>84</channel_id>
-			<epg_id>.black</epg_id>
+			<epg_id>12:ch465</epg_id>
 			<tvg_id>.black</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/doc_2021-06-25_11-40-52.black.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>.red</caption>
@@ -330,7 +330,7 @@
 			<tvg_id>2:sony-tv</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/doc_2021-06-25_11-46-30.red.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>.red HD</caption>
@@ -339,7 +339,7 @@
 			<tvg_id>12:ch070</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/doc_2021-06-25_11-46-30.red.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>.sci‑fi</caption>
@@ -348,7 +348,7 @@
 			<tvg_id>12:ch464</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/doc_2021-06-25_11-44-30.sci-fi.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Amedia 1 HD</caption>
@@ -393,7 +393,7 @@
 			<tvg_id>1:1826</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/BOLTTV200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Epic drama</caption>
@@ -411,7 +411,7 @@
 			<tvg_id>1:117</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/FOXTV200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>FilmZone</caption>
@@ -512,7 +512,7 @@
 			<tvg_id>1:2222</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/STARFAMILY200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>TOP 80&apos;s</caption>
@@ -561,7 +561,7 @@
 			<tvg_id>1:1853</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/viju TV1000.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viju TV1000 Action</caption>
@@ -615,7 +615,7 @@
 			<tvg_id>1:1600</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/viju+ Comedy.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viju+ Megahit HD</caption>
@@ -624,7 +624,7 @@
 			<tvg_id>1:239</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/viju+ Megahit.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viju+ Premiere HD</caption>
@@ -633,7 +633,7 @@
 			<tvg_id>7:1013</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/viju+ Premiere.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viju+ Serial HD</caption>
@@ -642,7 +642,7 @@
 			<tvg_id>1:1278</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/viju+ Serial.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Индия</caption>
@@ -660,7 +660,7 @@
 			<tvg_id>1:1490</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/ARSENALTV200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Блокбастер</caption>
@@ -686,7 +686,7 @@
 			<tvg_id>1:305</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/DOMKINO200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Дом кино Премиум HD</caption>
@@ -695,7 +695,7 @@
 			<tvg_id>1:1287</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/DOMKINOPREMIUMHD200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Дорама</caption>
@@ -712,7 +712,7 @@
 			<tvg_id>1:877</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/dushevnoe.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Еврокино</caption>
@@ -721,7 +721,7 @@
 			<tvg_id>1:314</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/EUROKINO200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Иллюзион+</caption>
@@ -739,7 +739,7 @@
 			<tvg_id>1:332</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/INDIYSKOEKINO200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Камеди</caption>
@@ -757,7 +757,7 @@
 			<tvg_id>1:358</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOTV2001.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Кино ТВ HD</caption>
@@ -766,7 +766,7 @@
 			<tvg_id>1:810</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOTV2001.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Киноджем 1 HD</caption>
@@ -809,7 +809,7 @@
 			<tvg_id>1:350</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOMIKS200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Киномикс HD</caption>
@@ -818,7 +818,7 @@
 			<tvg_id>1:350</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOMIKS200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Наш Кинопоказ</caption>
@@ -845,7 +845,7 @@
 			<tvg_id>1:419</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOPREMERA200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Киносвидание</caption>
@@ -854,7 +854,7 @@
 			<tvg_id>1:415</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOSVIDANIE200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Киносвидание HD</caption>
@@ -863,7 +863,7 @@
 			<tvg_id>1:415</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOSVIDANIE200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Киносемья</caption>
@@ -872,7 +872,7 @@
 			<tvg_id>1:123</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOSEMIA200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Киносемья HD</caption>
@@ -881,7 +881,7 @@
 			<tvg_id>1:123</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOSEMIA200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Киносерия</caption>
@@ -890,7 +890,7 @@
 			<tvg_id>1:387</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOSERIA200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Киносерия HD</caption>
@@ -899,7 +899,7 @@
 			<tvg_id>1:387</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOSERIA200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Киноужас</caption>
@@ -917,7 +917,7 @@
 			<tvg_id>1:416</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOHIT200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Кинохит HD</caption>
@@ -926,7 +926,7 @@
 			<tvg_id>1:416</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KINOHIT200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Комедийное HD</caption>
@@ -935,7 +935,7 @@
 			<tvg_id>1:355</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KOMEDIYNOEHD200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Комедия</caption>
@@ -944,7 +944,7 @@
 			<tvg_id>1:754</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RUSKOMEDY200 (1).png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Красная Линия</caption>
@@ -962,7 +962,7 @@
 			<tvg_id>1:1433</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/LUBIMOEHD200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Мир сериала</caption>
@@ -980,7 +980,7 @@
 			<tvg_id>1:1804</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MOSFILM200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Мужское кино</caption>
@@ -989,7 +989,7 @@
 			<tvg_id>1:724</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MUZHSKOEKINO200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Мужское кино HD</caption>
@@ -998,7 +998,7 @@
 			<tvg_id>1:724</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MUZHSKOEKINO200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>НСТ</caption>
@@ -1016,7 +1016,7 @@
 			<tvg_id>1:907</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/NTVSERIAL200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>НТВ Хит</caption>
@@ -1025,7 +1025,7 @@
 			<tvg_id>1:1155</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/NTVHIT200 (1).png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Наш Кинопоказ HD</caption>
@@ -1043,7 +1043,7 @@
 			<tvg_id>1:876</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/NASHEHD200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Наше Мужское</caption>
@@ -1069,7 +1069,7 @@
 			<tvg_id>1:401</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/NASHENOVOEKINO200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Наше новое кино HD</caption>
@@ -1087,7 +1087,7 @@
 			<tvg_id>1:439</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/OSTROSUZHETNOEHD200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Победа</caption>
@@ -1096,7 +1096,7 @@
 			<tvg_id>1:1241</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/POBEDA200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Премиальное HD</caption>
@@ -1105,7 +1105,7 @@
 			<tvg_id>1:356</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/PREMIALNOEHD200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Про любовь</caption>
@@ -1132,7 +1132,7 @@
 			<tvg_id>1:400</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RODNOEKINO200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Русский Иллюзион</caption>
@@ -1150,7 +1150,7 @@
 			<tvg_id>8:ch2628</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/blank.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Русский бестселлер</caption>
@@ -1159,7 +1159,7 @@
 			<tvg_id>1:507</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RUSBESTSELLER2001.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Русский детектив</caption>
@@ -1168,7 +1168,7 @@
 			<tvg_id>1:508</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RUSDETECTIVE200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Русский роман</caption>
@@ -1177,7 +1177,7 @@
 			<tvg_id>1:510</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RUSROMANHD2001.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Страшное HD</caption>
@@ -1222,7 +1222,7 @@
 			<tvg_id>1:354</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/SHOKIRUYUSHCHEEHD200.png</icon_url>
 			<tv_category_id>2</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>SKY HIGH Civil S</caption>
@@ -1935,7 +1935,7 @@
 			<tvg_id>1:499</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RUSSIA24200.png</icon_url>
 			<tv_category_id>4</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Мир 24 HD</caption>
@@ -1953,7 +1953,7 @@
 			<tvg_id>1:1004</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/IZRU200.png</icon_url>
 			<tv_category_id>4</tv_category_id>
-			<archive>3</archive>
+			<archive>5</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Москва 24</caption>
@@ -1980,7 +1980,7 @@
 			<tvg_id>1:199</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RTVI200.png</icon_url>
 			<tv_category_id>4</tv_category_id>
-			<archive>3</archive>
+			<archive>5</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Дождь</caption>
@@ -2049,7 +2049,7 @@
 			<tvg_id>1:17</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/365DNEYTV200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Animal Planet</caption>
@@ -2066,7 +2066,7 @@
 			<tvg_id>1:38</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/ANIMALPLANETHD200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky Sport Bundesliga</caption>
@@ -2075,16 +2075,16 @@
 			<tvg_id>1:1517</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/SKYSPORTBUNDES1HD200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Cellcom Family IL</caption>
+			<caption>Россия 1 (+4)</caption>
 			<channel_id>165</channel_id>
-			<epg_id>Cellcom Family IL</epg_id>
+			<epg_id>1:495</epg_id>
 			<tvg_id>8:IL: Cellcom Family</tvg_id>
-			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/blank.png</icon_url>
+			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RUSSIA1PL4200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Da Vinci Learning</caption>
@@ -2110,7 +2110,7 @@
 			<tvg_id>1:1185</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/DISCOVERYHD200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Cinemax 2</caption>
@@ -2205,7 +2205,7 @@
 			<tvg_id>1:129</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/HISTORYENG200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Investigation Discovery</caption>
@@ -2214,7 +2214,7 @@
 			<tvg_id>1:1946</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/DISCIDHD200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Museum HD</caption>
@@ -2248,7 +2248,7 @@
 			<tvg_id>1:1205</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/NATGEOWILD200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>National Geographic</caption>
@@ -2290,7 +2290,7 @@
 			<tvg_id>1:1943</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/TLCHD200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Travel Channel HD</caption>
@@ -2351,7 +2351,7 @@
 			<tvg_id>1:1548</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/viju History.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viju Nature</caption>
@@ -2446,7 +2446,7 @@
 			<tvg_id>1:306</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/DOMZHIVOTNYE200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Драйв</caption>
@@ -2473,7 +2473,7 @@
 			<tvg_id>1:698</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/ZHIVAYAPLANETA200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Загородная жизнь</caption>
@@ -2482,7 +2482,7 @@
 			<tvg_id>1:321</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/ZAGORODZHIZN200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Загородный int</caption>
@@ -2542,7 +2542,7 @@
 			<tvg_id>1:138</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MOYAPLANETA200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>НТВ Право</caption>
@@ -2551,7 +2551,7 @@
 			<tvg_id>1:906</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/NTVPRAVO200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Наука</caption>
@@ -2585,7 +2585,7 @@
 			<tvg_id>1:438</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/ORUZHIE200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Охота и рыбалка</caption>
@@ -2594,7 +2594,7 @@
 			<tvg_id>1:446</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/OHOTAYRYBALKA200.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Первый Вегетарианский</caption>
@@ -2808,7 +2808,7 @@
 			<tvg_id>1:307</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/DOMASHNIY200.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Домашний HD</caption>
@@ -2817,7 +2817,7 @@
 			<tvg_id>1:307</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/DOMASHNIYHD200.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Домашний int</caption>
@@ -2826,6 +2826,7 @@
 			<tvg_id>1:1825</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/DOMASHNIYINT200.png</icon_url>
 			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>КВН ТВ</caption>
@@ -2834,6 +2835,7 @@
 			<tvg_id>1:833</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KVNTV200.png</icon_url>
 			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>НТВ Стиль</caption>
@@ -2894,7 +2896,7 @@
 			<tvg_id>1:538</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/STSTVINT2001.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>СТС Love</caption>
@@ -2903,7 +2905,7 @@
 			<tvg_id>1:540</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/STSLOVE200.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Сарафан</caption>
@@ -2912,7 +2914,7 @@
 			<tvg_id>1:513</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/SARAFANTV200.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Суббота</caption>
@@ -2921,7 +2923,7 @@
 			<tvg_id>1:1079</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/subbota_tv_russia.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Суббота HD</caption>
@@ -2930,7 +2932,7 @@
 			<tvg_id>1:1079</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/subbota_tv_russia.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>ТВ3</caption>
@@ -2939,7 +2941,7 @@
 			<tvg_id>1:552</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/TV3RUS200.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>ТВ3 HD</caption>
@@ -2948,7 +2950,7 @@
 			<tvg_id>1:552</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/TV3RUSHD200.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>ТНТ</caption>
@@ -3001,7 +3003,7 @@
 			<tvg_id>1:468</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/TCHE2001.png</icon_url>
 			<tv_category_id>6</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Ю</caption>
@@ -3015,7 +3017,7 @@
 		<tv_channel>
 			<caption>Мир Баскетбола</caption>
 			<channel_id>157</channel_id>
-			<epg_id>1:2185</epg_id>
+			<epg_id>Мир Баскетбола</epg_id>
 			<tvg_id>1:2185</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/blank.png</icon_url>
 			<tv_category_id>6</tv_category_id>
@@ -3221,6 +3223,7 @@
 			<tvg_id>1:281</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHBOETC200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>MusicBox Russia HD</caption>
@@ -3524,6 +3527,7 @@
 			<tvg_id>1:533</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MULTIMUZIKA200.png</icon_url>
 			<tv_category_id>8</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>О!</caption>
@@ -3556,7 +3560,7 @@
 			<tvg_id>1:1147</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/STSKIDS2001.png</icon_url>
 			<tv_category_id>8</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Смайлик ТВ</caption>
@@ -3645,7 +3649,7 @@
 			<tvg_id>1:101</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/EUROSPORT1HD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Eurosport 2 HD</caption>
@@ -3679,7 +3683,7 @@
 			<tvg_id>1:512</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/RUSEXTREMEHD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>MMA-TV</caption>
@@ -3729,7 +3733,7 @@
 			<tvg_id>1:517</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/SETANTA1200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Setanta Sports 2</caption>
@@ -3738,7 +3742,7 @@
 			<tvg_id>1:518</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/SETANTA2200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Setanta Sports Ukraine</caption>
@@ -3773,7 +3777,7 @@
 			<tvg_id>1:2244</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/udar.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>viju+ Sport</caption>
@@ -3835,7 +3839,7 @@
 			<tvg_id>1:369</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KHLHD2001.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>KHL</caption>
@@ -3844,7 +3848,7 @@
 			<tvg_id>1:370</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/KHLTV2001.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч!</caption>
@@ -3853,7 +3857,7 @@
 			<tvg_id>1:749</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHTV2OO.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! HD</caption>
@@ -3862,7 +3866,7 @@
 			<tvg_id>1:787</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHTVHD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Арена</caption>
@@ -3871,7 +3875,7 @@
 			<tvg_id>1:526</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHARENA200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Арена HD</caption>
@@ -3880,7 +3884,7 @@
 			<tvg_id>1:527</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHARENAHD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Боец</caption>
@@ -3889,7 +3893,7 @@
 			<tvg_id>1:281</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHBOETC200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Игра</caption>
@@ -3898,7 +3902,7 @@
 			<tvg_id>1:524</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHIGRA200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Игра HD</caption>
@@ -3907,7 +3911,7 @@
 			<tvg_id>1:125</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHIGRAHD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Премьер</caption>
@@ -3916,7 +3920,7 @@
 			<tvg_id>1:417</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHPREMIER200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Премьер HD</caption>
@@ -3925,7 +3929,7 @@
 			<tvg_id>1:418</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHPREMIERHD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Страна</caption>
@@ -3934,7 +3938,7 @@
 			<tvg_id>1:1211</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHSTRANA200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Футбол 1</caption>
@@ -3943,7 +3947,7 @@
 			<tvg_id>1:424</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHFUTBOL1200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Футбол 1 HD</caption>
@@ -3952,7 +3956,7 @@
 			<tvg_id>1:425</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHFUTBOL1HD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Футбол 2</caption>
@@ -3961,7 +3965,7 @@
 			<tvg_id>1:426</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHFUTBOL2200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Футбол 2 HD</caption>
@@ -3970,7 +3974,7 @@
 			<tvg_id>1:427</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHFUTBOL2HD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Футбол 3</caption>
@@ -3979,7 +3983,7 @@
 			<tvg_id>1:428</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHFUTBOL3200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Футбол 3 HD</caption>
@@ -3988,7 +3992,7 @@
 			<tvg_id>1:429</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHFUTBOL3HD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Aruch Sdarot Hahodiot 2 IL</caption>
@@ -4014,7 +4018,7 @@
 			<tvg_id>1:597</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/FUTBOL2001.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Планета</caption>
@@ -4023,6 +4027,7 @@
 			<tvg_id>1:420</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/match_planeta.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Матч! Страна HD</caption>
@@ -4031,6 +4036,7 @@
 			<tvg_id>1:1211</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/MATCHSTRANA200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky Sport 1 HD</caption>
@@ -4039,7 +4045,7 @@
 			<tvg_id>1:1506</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/SKYSPORT1HD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky Sport 2 HD</caption>
@@ -4048,7 +4054,7 @@
 			<tvg_id>1:1507</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/SKYSPORT2HD200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky Sport Bundesliga 1 HD</caption>
@@ -4082,7 +4088,7 @@
 			<tvg_id>1:1892</tvg_id>
 			<icon_url>http://stb.fox-tv.fun/images/logo_chanel/SKYSPORTAUS200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
-			<archive>5</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky Sport 4 (Game events)</caption>

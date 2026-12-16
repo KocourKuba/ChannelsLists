@@ -101,19 +101,19 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -139,7 +139,7 @@
 			<caption>Первый канал</caption>
 			<channel_id>bigteisti6/pervbIiy_kAnAl</channel_id>
 			<epg_id>elb340</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/pervy.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/perviysd.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -171,7 +171,7 @@
 			<caption>Россия 1</caption>
 			<channel_id>bigteisti6/rossiya_1</channel_id>
 			<epg_id>elb364</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/rossia1.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/russiasd.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -195,7 +195,7 @@
 			<caption>НТВ</caption>
 			<channel_id>bigteisti6/ntv</channel_id>
 			<epg_id>elb319</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/ntv.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/ntvsd.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -227,7 +227,7 @@
 			<caption>ТНТ</caption>
 			<channel_id>bigteisti6/tnt</channel_id>
 			<epg_id>elb418</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/tnt.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/tntsd.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -291,7 +291,7 @@
 			<caption>Рен ТВ</caption>
 			<channel_id>bigteisti6/ren_tv</channel_id>
 			<epg_id>elb359</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/rentv.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/rentvsd.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -307,7 +307,7 @@
 			<caption>ТВ Центр</caption>
 			<channel_id>bigteisti6/tv_centr</channel_id>
 			<epg_id>elb406</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/tvcentr.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/tvcsd.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -387,7 +387,7 @@
 			<caption>Пятница!</caption>
 			<channel_id>bigteisti6/pyatnicA_</channel_id>
 			<epg_id>elb352</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/piatnica.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/fridaysd.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -1355,7 +1355,7 @@
 			<caption>HOT Cinema 1 HD</caption>
 			<channel_id>bigteisti6/HOT_Cinema_1</channel_id>
 			<epg_id>elb4887</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/hot1.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/kino/hot-cinema-1-il.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -1363,7 +1363,7 @@
 			<caption>HOT Cinema 2 HD</caption>
 			<channel_id>bigteisti6/HOT_Cinema_2</channel_id>
 			<epg_id>elb4888</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/hot2.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/kino/hot-cinema-2-il.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -1371,7 +1371,7 @@
 			<caption>HOT Cinema 3 HD</caption>
 			<channel_id>bigteisti6/HOT_Cinema_3</channel_id>
 			<epg_id>elb4889</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/hot3.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/kino/hot-cinema-3-il.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -1379,7 +1379,7 @@
 			<caption>HOT Cinema 4 HD</caption>
 			<channel_id>bigteisti6/HOT_Cinema_4</channel_id>
 			<epg_id>elb4890</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/hot4.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/kino/hot-cinema-4-il.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -1624,7 +1624,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Romance HD</caption>
+			<caption>Vesna HD</caption>
 			<channel_id>bigteisti10/08936905</channel_id>
 			<epg_id>elb101</epg_id>
 			<icon_url>https://bittv.ltd/images/icon/200x200/kino/romance.png</icon_url>
@@ -1916,6 +1916,22 @@
 			<channel_id>bigteisti1/aa_2_5009</channel_id>
 			<epg_id>elb4905</epg_id>
 			<icon_url>https://bittv.ltd/images/icon/200x200/razv/legenda.png</icon_url>
+			<tv_category_id>3</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Кинокнига HD</caption>
+			<channel_id>bigteisti1/aa_4_5014</channel_id>
+			<epg_id>elb4986</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/kino/kinokniga.png</icon_url>
+			<tv_category_id>3</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>KinoJam3 HD</caption>
+			<channel_id>bigteisti2/aa_4_5015</channel_id>
+			<epg_id>elb4987</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/kino/kinojam3.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -2355,7 +2371,7 @@
 			<caption>Супергерои HD</caption>
 			<channel_id>bigteisti1/superhero</channel_id>
 			<epg_id>elb399</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/malysh.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/dets/supergeroi.png</icon_url>
 			<tv_category_id>4</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -2792,6 +2808,22 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>VHS-ка Детский HD</caption>
+			<channel_id>bigteisti3/aa_4_5016</channel_id>
+			<epg_id>elb4988</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/dets/vhska-detsky.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TopoToon HD</caption>
+			<channel_id>bigteisti6/aa_4_5017</channel_id>
+			<epg_id>elb4989</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/topotoon.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Эх! HD</caption>
 			<channel_id>bigteisti19/09946942</channel_id>
 			<epg_id>elb1360</epg_id>
@@ -2867,7 +2899,7 @@
 			<caption>Planeta 4K BG</caption>
 			<channel_id>bigteisti2/M1_SAMARA</channel_id>
 			<epg_id>elb3433</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/yo.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/music/planeta4k-bg.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3011,7 +3043,7 @@
 			<caption>DanceTV Techno Warehouse HD</caption>
 			<channel_id>bigteisti20/08946967</channel_id>
 			<epg_id>elb2240</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/music/DanceTV.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/music/dancetvteechno.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3451,7 +3483,7 @@
 			<caption>MM World Hits HD</caption>
 			<channel_id>bigteisti13/minimax_world_hits</channel_id>
 			<epg_id>elb560</epg_id>
-			<icon_url>https://bittv.ltd/img/logos/minimax/1029.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/mm/minimax-world-hits.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3459,7 +3491,7 @@
 			<caption>MM Rock HD</caption>
 			<channel_id>bigteisti13/minimax_rock</channel_id>
 			<epg_id>elb559</epg_id>
-			<icon_url>https://bittv.ltd/img/logos/minimax/1016.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/mm/minimax-rock.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3787,7 +3819,7 @@
 			<caption>DanceTV Deep House District HD</caption>
 			<channel_id>bigteisti3/aa_2_5025</channel_id>
 			<epg_id>elb2240</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/music/DanceTV.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/music/dancetvdeep.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3795,7 +3827,7 @@
 			<caption>DanceTV EDM Mainstage HD</caption>
 			<channel_id>bigteisti3/aa_2_5026</channel_id>
 			<epg_id>elb2240</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/music/DanceTV.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/music/dancetvedm.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4207,14 +4239,6 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Мир баскетбола HD</caption>
-			<channel_id>bigteisti8/mir_basketbola_hd</channel_id>
-			<epg_id>elb284</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/sport/mir-basketbola.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Eurosport 1 HD Premium+</caption>
 			<channel_id>bigteisti6/eurosport_1</channel_id>
 			<epg_id>elb1459</epg_id>
@@ -4335,10 +4359,10 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Старт Туран</caption>
+			<caption>Туран ТВ KZ</caption>
 			<channel_id>bigteisti10/08946966</channel_id>
 			<epg_id>elb3362</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/sport/startturan.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/turan-tv.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -5090,7 +5114,7 @@
 			<caption>5Sport 4K IL</caption>
 			<channel_id>bigteisti8/08936902</channel_id>
 			<epg_id>elb4143</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/sport/5sport-4k.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/yes-sport-5-4k.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -5130,7 +5154,7 @@
 			<caption>5Sport HD IL</caption>
 			<channel_id>bigteisti3/SPORT_5_IL</channel_id>
 			<epg_id>elb4145</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/sport/sport5il.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/yes-sport-5.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -5138,7 +5162,7 @@
 			<caption>5Sport Gold HD IL</caption>
 			<channel_id>bigteisti3/SPORT_5_GOLD_IL</channel_id>
 			<epg_id>elb4144</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/sport/5gold.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/5sport-gold-il.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -5146,7 +5170,7 @@
 			<caption>5Sport Live HD IL</caption>
 			<channel_id>bigteisti3/SPORT_5_LIVE_IL</channel_id>
 			<epg_id>elb4146</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/sport/5sport-live.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/5sport-live-il.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -5890,7 +5914,7 @@
 			<caption>DAZN 1 HD DE</caption>
 			<channel_id>bigteisti3/dazn_1_hd</channel_id>
 			<epg_id>elb1281</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/sport/dazn1-es.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/daznbar1.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -5898,7 +5922,7 @@
 			<caption>DAZN 2 HD DE</caption>
 			<channel_id>bigteisti3/dazn_2_hd</channel_id>
 			<epg_id>elb1282</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/sport/dazn2-es.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/daznbar2.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -6927,6 +6951,126 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>Ziggo Sport 1 HD NL</caption>
+			<channel_id>bigteisti10/aa_4_5020</channel_id>
+			<epg_id>elb3502</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/ziggo-sport1-nl.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ViP Sport Betking Live 4</caption>
+			<channel_id>bigteisti6/aa_3_529</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/220x132/VitalSport6.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ViP Sport Betking Live 5</caption>
+			<channel_id>bigteisti10/aa_3_648</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/220x132/VitalSport6.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 9 Live HDR</caption>
+			<channel_id>bigteisti6/aa_2_5003</channel_id>
+			<epg_id>elb4982</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/box/box-sr-sport-9-live-4k-hdr.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 10 Live HDR</caption>
+			<channel_id>bigteisti3/aa_2_5021</channel_id>
+			<epg_id>elb4983</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/box/box-sr-sport-10-live-4k-hdr.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 1 HD RS</caption>
+			<channel_id>bigteisti3/aa_4_535</channel_id>
+			<epg_id>elb804</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/arena-premium-1-rs.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 2 HD RS</caption>
+			<channel_id>bigteisti1/aa_4_704</channel_id>
+			<epg_id>elb805</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/arena-premium-2-rs.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 3 HD RS</caption>
+			<channel_id>bigteisti1/aa_4_710</channel_id>
+			<epg_id>elb806</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/arena-premium-3-rs.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 4 HD RS</caption>
+			<channel_id>bigteisti8/aa_4_849</channel_id>
+			<epg_id>elb4984</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/arena-premium-4-rs.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 5 HD RS</caption>
+			<channel_id>bigteisti3/aa_3_991</channel_id>
+			<epg_id>elb4985</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/arena-premium-5-rs.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 2 HD NL</caption>
+			<channel_id>bigteisti1/aa_4_5021</channel_id>
+			<epg_id>elb3503</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/ziggo-sport2-nl.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 3 HD NL</caption>
+			<channel_id>bigteisti2/aa_4_5022</channel_id>
+			<epg_id>elb3504</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/ziggo-sport3-nl.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 4 HD NL</caption>
+			<channel_id>bigteisti3/aa_4_5023</channel_id>
+			<epg_id>elb3505</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/ziggo-sport4-nl.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 5 HD NL</caption>
+			<channel_id>bigteisti6/aa_4_5024</channel_id>
+			<epg_id>elb3506</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/ziggo-sport5-nl.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 6 HD NL</caption>
+			<channel_id>bigteisti8/aa_4_5025</channel_id>
+			<epg_id>elb3507</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/sport/ziggo-sport6-nl.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Viasat True Crime HD</caption>
 			<channel_id>bigteisti13/dmlwbWVnYWhpd</channel_id>
 			<epg_id>elb3366</epg_id>
@@ -7138,7 +7282,7 @@
 			<caption>Discovery Channel HD</caption>
 			<channel_id>bigteisti8/discovery</channel_id>
 			<epg_id>elb1310</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/discovery-channelhd.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/discovery-channel.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7170,7 +7314,7 @@
 			<caption>Animal Planet HD</caption>
 			<channel_id>bigteisti2/AnimalPlanet</channel_id>
 			<epg_id>elb791</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/animal-planet-euhd.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/animal-planet-eu.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7234,7 +7378,7 @@
 			<caption>Galaxy HD</caption>
 			<channel_id>bigteisti9/GALAXY</channel_id>
 			<epg_id>elb402</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/galaxy-tv.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/galaxy-tv.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7250,7 +7394,7 @@
 			<caption>Curiosity Stream HD</caption>
 			<channel_id>bigteisti1/curiosity_stream_HD</channel_id>
 			<epg_id>elb49</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/Curiosity.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/curiosity-stream.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7346,7 +7490,7 @@
 			<caption>365 дней HD</caption>
 			<channel_id>bigteisti9/365DNEY</channel_id>
 			<epg_id>elb12</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/365-dney.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/365-dnej.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7402,7 +7546,7 @@
 			<caption>CGTN Русский HD</caption>
 			<channel_id>bigteisti10/CGTNRUS</channel_id>
 			<epg_id>elb44</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/cctv-ru.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/cctv-ru.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7458,7 +7602,7 @@
 			<caption>DocuBox HD</caption>
 			<channel_id>bigteisti6/docubox_hd</channel_id>
 			<epg_id>elb1323</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/DocuBoxHD.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/docubox-hd.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7535,10 +7679,10 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Epic HD</caption>
+			<caption>Ep!c HD</caption>
 			<channel_id>bigteisti10/08936907</channel_id>
 			<epg_id>elb55</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/epichd.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/epic.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7602,7 +7746,7 @@
 			<caption>Viasat Explore CEE HD</caption>
 			<channel_id>bigteisti9/08936904</channel_id>
 			<epg_id>elb3348</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/viasat-explore-cee.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/viasat-explore-cee.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7610,7 +7754,7 @@
 			<caption>Viasat History CEE HD</caption>
 			<channel_id>bigteisti6/08936905</channel_id>
 			<epg_id>elb1603</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/history-viasat-en.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/history-viasat-en.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7642,7 +7786,7 @@
 			<caption>FashionBox HD</caption>
 			<channel_id>bigteisti6/ID_Fashion_HD</channel_id>
 			<epg_id>elb1480</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/FashionBoxHD.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/fashionbox-hd.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7738,7 +7882,7 @@
 			<caption>Big Planet HD</caption>
 			<channel_id>bigteisti6/big_planet</channel_id>
 			<epg_id>elb28</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/big-planethd.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/big-planet.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7791,10 +7935,10 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>English Club HD</caption>
+			<caption>English Class HD</caption>
 			<channel_id>bigteisti2/EnglishClubTV</channel_id>
 			<epg_id>elb54</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/english-club-tv.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/english-class.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7834,7 +7978,7 @@
 			<caption>Viasat Nature CEE HD</caption>
 			<channel_id>bigteisti13/mn_Future</channel_id>
 			<epg_id>elb3355</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/viasat-nature-cee.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/viasat-nature-cee.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -7983,6 +8127,14 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>НТВ Следствие вели</caption>
+			<channel_id>bigteisti8/aa_4_5018</channel_id>
+			<epg_id>elb4990</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/pozn/ntv-sledstvie-veli.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Russian Extreme UHD</caption>
 			<channel_id>bigteisti3/ultra_rex_4k</channel_id>
 			<epg_id>elb110</epg_id>
@@ -8058,7 +8210,7 @@
 			<caption>Кухня ТВ HD</caption>
 			<channel_id>bigteisti6/kuhnya_tv_HD</channel_id>
 			<epg_id>elb257</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/kuxnia-tvhd.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/kuxnia-tv.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8082,7 +8234,7 @@
 			<caption>FoodTime HD</caption>
 			<channel_id>bigteisti10/EDAPREMIUM</channel_id>
 			<epg_id>elb68</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/FoodTimeHD.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/eda-hd.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8090,7 +8242,7 @@
 			<caption>Food Network HD</caption>
 			<channel_id>bigteisti1/foodnetworkhd</channel_id>
 			<epg_id>elb1514</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/food-network.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/food-network-eu.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8210,7 +8362,7 @@
 			<caption>2x2 HD</caption>
 			<channel_id>bigteisti6/2x2</channel_id>
 			<epg_id>elb10</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/2x2HD.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/2na2.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8218,7 +8370,7 @@
 			<caption>ЦТВ</caption>
 			<channel_id>bigteisti6/centrAl_noe_televidenie</channel_id>
 			<epg_id>elb437</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/centralnoye-tv.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/centralnoye-tv.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8234,7 +8386,7 @@
 			<caption>360 HD</caption>
 			<channel_id>bigteisti19/08946920</channel_id>
 			<epg_id>elb411</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/360-podmoskovie.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/360-podmoskovie.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8258,15 +8410,15 @@
 			<caption>RutubeTV HD</caption>
 			<channel_id>bigteisti10/08946982</channel_id>
 			<epg_id>elb4738</epg_id>
-			<icon_url>https://bittv.ltd/img/logos/show/rutubetvhd.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/rutubetv.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>НТВ Стиль</caption>
+			<caption>НТВ Стиль Жизни</caption>
 			<channel_id>bigteisti1/ntvstil</channel_id>
 			<epg_id>elb322</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/ntv-style.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/ntv-style.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8274,7 +8426,7 @@
 			<caption>НТВ Право</caption>
 			<channel_id>bigteisti2/NTV_PRAVO</channel_id>
 			<epg_id>elb320</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/ntv-pravo.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/ntv-pravo.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8290,7 +8442,7 @@
 			<caption>Ностальгия</caption>
 			<channel_id>bigteisti10/NOSTALGIA</channel_id>
 			<epg_id>elb317</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/nostalgia1.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/nostalgia.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8306,7 +8458,7 @@
 			<caption>Вопросы и ответы</caption>
 			<channel_id>bigteisti9/VOPROSIIOTVETI</channel_id>
 			<epg_id>elb182</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/voprosy-i-otvety.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/voprosy-i-otvety.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8314,15 +8466,15 @@
 			<caption>Сарафан</caption>
 			<channel_id>bigteisti9/SARAFAN</channel_id>
 			<epg_id>elb380</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/sarafan.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/sarafan.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>8 канал International</caption>
+			<caption>8 канал HD</caption>
 			<channel_id>bigteisti2/8kanal</channel_id>
 			<epg_id>elb749</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/razv/8kanal-eu.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/8kanal-krasnoyarsk.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8338,7 +8490,7 @@
 			<caption>Театр HD</caption>
 			<channel_id>bigteisti8/TEATR_HD</channel_id>
 			<epg_id>elb2953</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/teatrhd.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/teatr.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8370,7 +8522,7 @@
 			<caption>Ключ HD</caption>
 			<channel_id>bigteisti9/kluch_hd</channel_id>
 			<epg_id>elb248</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/kluch.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/kluch.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8386,7 +8538,7 @@
 			<caption>Калейдоскоп ТВ</caption>
 			<channel_id>bigteisti6/kAleiydoskop_tv</channel_id>
 			<epg_id>elb221</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/220x132/kaleydoskop.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/razv/kaleydoskop-tv.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8434,7 +8586,7 @@
 			<caption>MM OldSchool HD</caption>
 			<channel_id>bigteisti13/minimax_oldschool</channel_id>
 			<epg_id>elb494</epg_id>
-			<icon_url>https://bittv.ltd/img/logos/minimax/1014.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/mm/minimax-oldschool.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8471,6 +8623,14 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>НТВ Своя игра</caption>
+			<channel_id>bigteisti9/aa_4_5019</channel_id>
+			<epg_id>elb4991</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/obwie/ntv-svoja-igra.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>BCU Кинозал Premiere 1 HDR</caption>
 			<channel_id>bigteisti19/09946902</channel_id>
 			<epg_id>elb3542</epg_id>
@@ -8498,7 +8658,7 @@
 			<caption>BCU Fantasy HDR</caption>
 			<channel_id>bigteisti19/09946906</channel_id>
 			<epg_id>elb3559</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-sssr-hd.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-fantasy-hdr.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8567,7 +8727,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Ultra 4K</caption>
+			<caption>BCU Ultra 4K HDR</caption>
 			<channel_id>bigteisti20/29946916</channel_id>
 			<epg_id>elb3555</epg_id>
 			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-ultra4k.png</icon_url>
@@ -8634,7 +8794,7 @@
 			<caption>BCU VHS HDR</caption>
 			<channel_id>bigteisti19/09946928</channel_id>
 			<epg_id>elb3556</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-vhs-hd.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-vhs.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8674,7 +8834,7 @@
 			<caption>BCUMedia OLD</caption>
 			<channel_id>bigteisti19/08946982</channel_id>
 			<epg_id>elb3561</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-kinozakaz.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-media.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8706,15 +8866,15 @@
 			<caption>BCU Family HDR</caption>
 			<channel_id>bigteisti19/08946987</channel_id>
 			<epg_id>elb3526</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-cosmo.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-family-hdr.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BCU Cosmo OLD</caption>
 			<channel_id>bigteisti19/08946988</channel_id>
-			<epg_id>elb3526</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-cosmo.png</icon_url>
+			<epg_id>elb3527</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-cosmo-hdr.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8786,7 +8946,7 @@
 			<caption>BCU Праздники HDR</caption>
 			<channel_id>bigteisti20/29946915</channel_id>
 			<epg_id>elb3557</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-svaty-4k.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-prazdniki-hdr.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8818,7 +8978,7 @@
 			<caption>BCUMedia HD</caption>
 			<channel_id>bigteisti19/09946917</channel_id>
 			<epg_id>elb3561</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-kinozakaz.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/bcu-media.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -9098,7 +9258,7 @@
 			<caption>MM NewFilm 3 HD</caption>
 			<channel_id>bigteisti13/minimax_newfilm_3</channel_id>
 			<epg_id>elb492</epg_id>
-			<icon_url>https://bittv.ltd/img/logos/minimax/1012.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/mm/minimax-new-film3.png</icon_url>
 			<tv_category_id>11</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -9639,10 +9799,10 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BOX Premiere 4K</caption>
+			<caption>BCU Premiere+ 4K HDR</caption>
 			<channel_id>bigteisti13/zeta_YX</channel_id>
 			<epg_id>elb3589</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/box/box-premiere-plus-4khdr.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/bcu/box-premiere-4k.png</icon_url>
 			<tv_category_id>12</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -9775,7 +9935,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BOX Russian 4K</caption>
+			<caption>BOX Russian 4K HDR</caption>
 			<channel_id>bigteisti13/hi_Flow</channel_id>
 			<epg_id>elb4711</epg_id>
 			<icon_url>https://bittv.ltd/images/icon/200x200/box/box-russian-4k.png</icon_url>
@@ -9795,6 +9955,14 @@
 			<channel_id>bigteisti13/jk_Legend</channel_id>
 			<epg_id>elb3623</epg_id>
 			<icon_url>https://bittv.ltd/images/icon/200x200/box/box-sssr-4k.png</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX UltraStars 4K</caption>
+			<channel_id>bigteisti6/aa_2_5002</channel_id>
+			<epg_id>elb4981</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/box/box-ultrastars-4k.png</icon_url>
 			<tv_category_id>12</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -10863,10 +11031,26 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Velilla TV CatTV 4K</caption>
+			<caption>Velilla TV Earth 4K</caption>
 			<channel_id>bigteisti3/aa_1_5014</channel_id>
 			<epg_id>elb4901</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/velilla/CatTV4K_200x200.png</icon_url>
+			<icon_url>https://bittv.ltd/images/icon/200x200/velilla/velillatvearth.png</icon_url>
+			<tv_category_id>17</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV Friends/Друзья HD</caption>
+			<channel_id>bigteisti1/aa_1_5006</channel_id>
+			<epg_id>Velilla TV Friends/Друзья HD</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/velilla/velilla-friends.png</icon_url>
+			<tv_category_id>17</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV Балабол HD</caption>
+			<channel_id>bigteisti6/aa_2_5001</channel_id>
+			<epg_id>elb4980</epg_id>
+			<icon_url>https://bittv.ltd/images/icon/200x200/velilla/velilla-ruserial.png</icon_url>
 			<tv_category_id>17</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -11795,15 +11979,6 @@
 			<channel_id>bigteisti2/08946979</channel_id>
 			<epg_id>CineMan ExExEx TWO (18+)</epg_id>
 			<icon_url>https://bittv.ltd/images/icon/200x200/cineman/CineManExExEx2.png</icon_url>
-			<tv_category_id>19</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Velilla TV Adult Channel HD</caption>
-			<channel_id>bigteisti20/08946966</channel_id>
-			<epg_id>elb4573</epg_id>
-			<icon_url>https://bittv.ltd/images/icon/200x200/velilla/velilla-adult.png</icon_url>
 			<tv_category_id>19</tv_category_id>
 			<archive>3</archive>
 			<protected>1</protected>

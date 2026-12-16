@@ -66,25 +66,25 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32806</id>
-			<caption>Video On Demand</caption>
+			<caption>Медиатека</caption>
 			<icon_url>plugin_file://icons/categories/vod.png</icon_url>
 			<special_group>##mediateka##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -331,14 +331,6 @@
 			<tv_category_id>3</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>ЛДПР ТВ HD</caption>
-			<channel_id>435</channel_id>
-			<epg_id>ttv17462</epg_id>
-			<tvg_id>ttv17462</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/MDNGXlh8PC3Lo8Nlxzc2b80r2IGYsI.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>Москва 24</caption>
 			<channel_id>226</channel_id>
 			<epg_id>ttv6449</epg_id>
@@ -371,6 +363,20 @@
 			<icon_url>http://ttvrun.one/uploads/8tDMtMDJSVBpzQHktdZxLeehqbi34A.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Bloomberg TV (EU)</caption>
+			<channel_id>2112</channel_id>
+			<epg_id>ttv30902</epg_id>
+			<icon_url>http://ttvrun.one/uploads/HwKbQm7xqcec9VMWiOU6qdCnELMuMw.png</icon_url>
+			<tv_category_id>3</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Deutsche Welle HD (EU)</caption>
+			<channel_id>635</channel_id>
+			<epg_id>ttv26832</epg_id>
+			<icon_url>http://ttvrun.one/uploads/SD2cdT9daJt1uyEgkA5B6gsNeBe4ZH.png</icon_url>
+			<tv_category_id>3</tv_category_id>
 		</tv_channel>
 		<tv_channel>
 			<caption>+100500</caption>
@@ -2267,7 +2273,7 @@
 			<channel_id>3933</channel_id>
 			<epg_id>ttv32895</epg_id>
 			<tvg_id>ttv32895</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/tgrdDMF9gUxGg0LLjsrlzNSK2qNYSd.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/6LPTiOfcDDhl30jelf9bNdrrtQezpz.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -5714,7 +5720,7 @@
 			<channel_id>3718</channel_id>
 			<epg_id>ttv32596</epg_id>
 			<tvg_id>ttv32596</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/W9E9xVDgELlLdt7kU9wnCrxDCpfGs3.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/OP55QUjvOcUPC6HBGQ3CTdMOL7AeTm.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -5723,7 +5729,7 @@
 			<channel_id>3724</channel_id>
 			<epg_id>ttv32593</epg_id>
 			<tvg_id>ttv32593</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/CzM3bvuVGWt12Ela8q55lrD1n7iOTd.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/fSyqITzkZKCAuMAsmqt4hl73peAtNV.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -5858,7 +5864,7 @@
 			<channel_id>3632</channel_id>
 			<epg_id>ttv32432</epg_id>
 			<tvg_id>ttv32432</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/UjKNzBCbJDaolWA92zbw9ghgRI3v9N.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/ImnCXsUZorvXe9sTv4r7JME4aVZHij.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -5930,7 +5936,7 @@
 			<channel_id>3639</channel_id>
 			<epg_id>ttv32446</epg_id>
 			<tvg_id>ttv32446</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/PVPedvApRzdFMwYnOvIBl8hX76IQTZ.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/6zBVTLaNQuTquRi5CNi7Xin9m4qgI6.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -5948,7 +5954,7 @@
 			<channel_id>3317</channel_id>
 			<epg_id>ttv31915</epg_id>
 			<tvg_id>ttv31915</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/SAfa7WDyw8sl4z9QmkyWCQEd3uYrVr.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/M88xFpRc9XIFvOqKqEXwlMRHjTk3es.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -6740,7 +6746,7 @@
 			<channel_id>3646</channel_id>
 			<epg_id>ttv32452</epg_id>
 			<tvg_id>ttv32452</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/Veavmo9vBdkteMNJWrPKCGD2FICiFQ.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/TzL4bFP0Djhn0gYuPskG1n9PMRZMJc.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -8612,7 +8618,7 @@
 			<channel_id>3790</channel_id>
 			<epg_id>ttv32366</epg_id>
 			<tvg_id>ttv32366</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/RafwXTlExhkhwjfFAS0hYg7Lfyx5Ty.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/EhGDax46Nqj5BcctiCxvqbrjthLeVD.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -9351,7 +9357,7 @@
 			<caption>SuzuS TV Жан-Клод ван Дамм HD</caption>
 			<channel_id>4080</channel_id>
 			<epg_id>ttv33086</epg_id>
-			<icon_url>http://ttvrun.one/uploads/yGnJ3Oi3VkRGVQ4jZmwVCnGxtem5ze.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/Cyn1sFwt2VxDO1kiU15rOlgEJmafeF.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -9399,7 +9405,7 @@
 			<caption>TVbonus New Year</caption>
 			<channel_id>4095</channel_id>
 			<epg_id>ttv33105</epg_id>
-			<icon_url>http://ttvrun.one/uploads/qB0CeRVkxbFtsrRcR7PrVwfQnb6Kg0.png</icon_url>
+			<icon_url>http://ttvrun.one/uploads/5LrNVe2KxhrV8aXm1xWqyGucNXhrKF.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -9520,6 +9526,1382 @@
 			<channel_id>4074</channel_id>
 			<epg_id>ttv33098</epg_id>
 			<icon_url>http://ttvrun.one/uploads/dXa4vytP6sBYoyYgh0r4GnQv9FRsCv.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>13 карт</caption>
+			<channel_id>4098</channel_id>
+			<epg_id>ttv32846</epg_id>
+			<icon_url>http://ttvrun.one/uploads/nFCvXcnXH9csLkpqz9dcXX4rRwyHgq.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Tom and Jerry</caption>
+			<channel_id>4164</channel_id>
+			<epg_id>ttv33229</epg_id>
+			<icon_url>http://ttvrun.one/uploads/NGVzzqODbnZVokLQA4zSECqAGT8Z0q.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Боевик</caption>
+			<channel_id>4153</channel_id>
+			<epg_id>ttv33210</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Z0nCkm1l1BY6pwSE4Fmq5bWahOVS7z.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Воронины</caption>
+			<channel_id>4258</channel_id>
+			<epg_id>ttv33375</epg_id>
+			<icon_url>http://ttvrun.one/uploads/PWsZj0rNIKmtFAtzFS7rvRqzUvXTEQ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Девушки с Макаровым</caption>
+			<channel_id>4241</channel_id>
+			<epg_id>ttv33296</epg_id>
+			<icon_url>http://ttvrun.one/uploads/xfphq5ZPKkHTrVeINeH7g4y4FL41A8.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Комедии СССР</caption>
+			<channel_id>4163</channel_id>
+			<epg_id>ttv33228</epg_id>
+			<icon_url>http://ttvrun.one/uploads/ZG1VARdm8qjeiv0JJ9NUxFOiJApsdO.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Мини детективы</caption>
+			<channel_id>4169</channel_id>
+			<epg_id>ttv33236</epg_id>
+			<icon_url>http://ttvrun.one/uploads/gVz9NHERNqSMNGpsEdFSOU734kt6v1.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Мультсериалы 90-х</caption>
+			<channel_id>4255</channel_id>
+			<epg_id>ttv33329</epg_id>
+			<icon_url>http://ttvrun.one/uploads/ETxIePMFrDWxeRa40iCg9h0i2P4LWW.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Нарко</caption>
+			<channel_id>4148</channel_id>
+			<epg_id>ttv33202</epg_id>
+			<icon_url>http://ttvrun.one/uploads/FU97yiuMT9w8LZ5Tv8EjuP6ew7JEcq.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Перри Мейсон</caption>
+			<channel_id>4208</channel_id>
+			<epg_id>ttv33222</epg_id>
+			<icon_url>http://ttvrun.one/uploads/5vkhljr12b2g3aJpLpkZyoeqt7L77N.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Ситкомы</caption>
+			<channel_id>4259</channel_id>
+			<epg_id>ttv33377</epg_id>
+			<icon_url>http://ttvrun.one/uploads/fEnN05rAK0lEoBoS0MvEzCkMpNza2E.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Сонька золотая ручка</caption>
+			<channel_id>4149</channel_id>
+			<epg_id>ttv33203</epg_id>
+			<icon_url>http://ttvrun.one/uploads/o8ldQqvuf6MBxCgZqFK68sLkf2favI.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Сонька. Продолжение легенды</caption>
+			<channel_id>4150</channel_id>
+			<epg_id>ttv33204</epg_id>
+			<icon_url>http://ttvrun.one/uploads/d64W96z8DGCfZli2bzYB4HSRCFIcvY.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Убийства в одном здании</caption>
+			<channel_id>4168</channel_id>
+			<epg_id>ttv33235</epg_id>
+			<icon_url>http://ttvrun.one/uploads/p1wgyXaZygH28PAOUiqKsueMRDK3r7.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Шерлок</caption>
+			<channel_id>4152</channel_id>
+			<epg_id>ttv33209</epg_id>
+			<icon_url>http://ttvrun.one/uploads/rNWnSff91y6idhNZH8ShaIS4ff9nR2.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ANV TV Элементарно</caption>
+			<channel_id>4195</channel_id>
+			<epg_id>ttv33212</epg_id>
+			<icon_url>http://ttvrun.one/uploads/21bTf44BahH0ttd4npHFPaYYfyMd9G.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>JOKER Кэрри HD</caption>
+			<channel_id>4101</channel_id>
+			<epg_id>ttv33136</epg_id>
+			<icon_url>http://ttvrun.one/uploads/JbmEhHF2LTZdhLOK3HgJKU4C5kkLZU.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>JOKER Осколки HD</caption>
+			<channel_id>4102</channel_id>
+			<epg_id>ttv33137</epg_id>
+			<icon_url>http://ttvrun.one/uploads/ttBnydgFEnd7fc3LMzkgk1AZuzqACz.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>JOKER Очень странные дела HD</caption>
+			<channel_id>4104</channel_id>
+			<epg_id>ttv33139</epg_id>
+			<icon_url>http://ttvrun.one/uploads/eRBwfkEv6hatHTZElHTCTR263gXelx.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>JOKER У меня очень плохое предчувствие HD</caption>
+			<channel_id>4103</channel_id>
+			<epg_id>ttv33138</epg_id>
+			<icon_url>http://ttvrun.one/uploads/TPMTRupdZuzinwU0ZZqyNGPAw83jhE.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>JOKER Уэнздей HD</caption>
+			<channel_id>4106</channel_id>
+			<epg_id>ttv33144</epg_id>
+			<icon_url>http://ttvrun.one/uploads/n8OIUmcgccJjrKxQDe4zWk1PpsgP8L.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>King of the Hill</caption>
+			<channel_id>4256</channel_id>
+			<epg_id>ttv33194</epg_id>
+			<icon_url>http://ttvrun.one/uploads/4HlLVJ47oApFuCgSI9zrqlLPV4GwSL.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Le-x TV Dok: Великая Отечественная (сериал 1978)</caption>
+			<channel_id>4109</channel_id>
+			<epg_id>ttv33127</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Q6bHdzS4YQADw7GSEKZnub40KGfe64.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Premium HD</caption>
+			<channel_id>4100</channel_id>
+			<epg_id>ttv33142</epg_id>
+			<icon_url>http://ttvrun.one/uploads/11a9w1Kei2KtJw2D6kfWRMU6pfwx3a.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Вин Дизель HD</caption>
+			<channel_id>4115</channel_id>
+			<epg_id>ttv33171</epg_id>
+			<icon_url>http://ttvrun.one/uploads/RLgFZhnprsDodXoKep6H1CXarfK6k6.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Восьмидесятые HD</caption>
+			<channel_id>4130</channel_id>
+			<epg_id>ttv33184</epg_id>
+			<icon_url>http://ttvrun.one/uploads/zLYKNzE7h7uLHjtCAA0ozI9UrEZF4G.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Джейсон Стэйтем HD</caption>
+			<channel_id>4124</channel_id>
+			<epg_id>ttv33173</epg_id>
+			<icon_url>http://ttvrun.one/uploads/xMRnmav80HSdMgeIFlnV5QkAiAxa8B.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Дуэйн Джонсон HD</caption>
+			<channel_id>4116</channel_id>
+			<epg_id>ttv33172</epg_id>
+			<icon_url>http://ttvrun.one/uploads/wBZ3UZqoA1L43A3Gy3DhkQIwb0dzUF.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Киану Ривз HD</caption>
+			<channel_id>4112</channel_id>
+			<epg_id>ttv33167</epg_id>
+			<icon_url>http://ttvrun.one/uploads/uRxVmgZtFKO0XVexqLeEQBncmD4I6G.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Люк Бессон HD</caption>
+			<channel_id>4133</channel_id>
+			<epg_id>ttv33188</epg_id>
+			<icon_url>http://ttvrun.one/uploads/FGd3342KXq6OVXZj6HIOMt49hhbDSm.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Сильвестр Сталлоне HD</caption>
+			<channel_id>4125</channel_id>
+			<epg_id>ttv33174</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Z2Ar3lRjlaZk0mkuvjX5vaTyOoow1Q.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Франшизы 2 HD</caption>
+			<channel_id>4137</channel_id>
+			<epg_id>ttv33193</epg_id>
+			<icon_url>http://ttvrun.one/uploads/e95FiwiUWsDLTK7Y34SlSNrJ6f4fXy.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>SuzuS TV Франшизы HD</caption>
+			<channel_id>4139</channel_id>
+			<epg_id>ttv33191</epg_id>
+			<icon_url>http://ttvrun.one/uploads/eP9s66vQY1evLo01Sws5yRhYkceKC4.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TheBestDetective</caption>
+			<channel_id>4154</channel_id>
+			<epg_id>ttv33176</epg_id>
+			<icon_url>http://ttvrun.one/uploads/2S15lGi64dWiyIhPoqoUeZXOq5hDHf.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TheBestOldThriller</caption>
+			<channel_id>4193</channel_id>
+			<epg_id>ttv33267</epg_id>
+			<icon_url>http://ttvrun.one/uploads/qMr4xedDF8Mr3IhvoXqmA98eXqVPAI.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVbonus Dream Time</caption>
+			<channel_id>4117</channel_id>
+			<epg_id>ttv33165</epg_id>
+			<icon_url>http://ttvrun.one/uploads/07hj2KXdUi8Z8lj7Z5SytrdgAgRh3z.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVbonus WD</caption>
+			<channel_id>4129</channel_id>
+			<epg_id>ttv33179</epg_id>
+			<icon_url>http://ttvrun.one/uploads/prhYiX0EDg4xcIwIAUceiQkPlruP4c.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVbonus Советская Комедия</caption>
+			<channel_id>4162</channel_id>
+			<epg_id>ttv33226</epg_id>
+			<icon_url>http://ttvrun.one/uploads/APALigR2N498CizFCaPnmiIyMXYRiN.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVbonus Французские комедии</caption>
+			<channel_id>4138</channel_id>
+			<epg_id>ttv33189</epg_id>
+			<icon_url>http://ttvrun.one/uploads/X9SiFHkVprjOzNIjYNbF2YEby2ZajB.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVbonus Фредди против Джейсона</caption>
+			<channel_id>4215</channel_id>
+			<epg_id>ttv33289</epg_id>
+			<icon_url>http://ttvrun.one/uploads/CnfuGbgetCGxVGVBpWNtkIZ7K5I4UH.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Агент 007 TV</caption>
+			<channel_id>4131</channel_id>
+			<epg_id>ttv33186</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Gcm7ItA0r1FG6Ecs9Y54WnFM5dRY3D.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Байки из склепа</caption>
+			<channel_id>4229</channel_id>
+			<epg_id>ttv32571</epg_id>
+			<icon_url>http://ttvrun.one/uploads/FI2NiodAD2yIOi8o39DSRdDUcDaPSL.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Баффи-истребительница вампиров</caption>
+			<channel_id>4232</channel_id>
+			<epg_id>ttv32575</epg_id>
+			<icon_url>http://ttvrun.one/uploads/FzNelZ1dO4ErK8a0BasTr2oTrpIY0W.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Большая разница</caption>
+			<channel_id>4135</channel_id>
+			<epg_id>ttv33190</epg_id>
+			<icon_url>http://ttvrun.one/uploads/HU9Hk7DbqSkYZjUZAyrZ9t4zmnhr6j.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Букины</caption>
+			<channel_id>4145</channel_id>
+			<epg_id>ttv32751</epg_id>
+			<icon_url>http://ttvrun.one/uploads/br5OS5MbMMloesyTELQOSp03c25c2s.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>В поисках капитана Гранта</caption>
+			<channel_id>4222</channel_id>
+			<epg_id>ttv33292</epg_id>
+			<icon_url>http://ttvrun.one/uploads/9IjSX05grDy3kzLf9y0L6XN3iZXgSP.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Всегда говори всегда</caption>
+			<channel_id>4254</channel_id>
+			<epg_id>ttv33272</epg_id>
+			<icon_url>http://ttvrun.one/uploads/EbLc4O7MO5UyQ0R2XxqAFbzGILaEut.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Да будет так.</caption>
+			<channel_id>4187</channel_id>
+			<epg_id>ttv33258</epg_id>
+			<icon_url>http://ttvrun.one/uploads/uNJO4IEsK1gMWCsXeZgAjqt7dmMumh.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Да здравствует король Джулиан!</caption>
+			<channel_id>4221</channel_id>
+			<epg_id>ttv33291</epg_id>
+			<icon_url>http://ttvrun.one/uploads/RQZDYJUL2rMsIAKhzzYk1apSQ0KKiS.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Дальнобойщики</caption>
+			<channel_id>4194</channel_id>
+			<epg_id>ttv32097</epg_id>
+			<icon_url>http://ttvrun.one/uploads/t3dUftbjwVoEL6yk7JmG6p090vLqGz.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Дальнобойщики .</caption>
+			<channel_id>4183</channel_id>
+			<epg_id>ttv33255</epg_id>
+			<icon_url>http://ttvrun.one/uploads/NC9gyvZbSagYrGzx6zT4iq59dv0mwh.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Двойная сплошная</caption>
+			<channel_id>4178</channel_id>
+			<epg_id>ttv33240</epg_id>
+			<icon_url>http://ttvrun.one/uploads/nadVdfP9slqPyOfqHjAwGvk7ug1h3J.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Девочка из завтра</caption>
+			<channel_id>4248</channel_id>
+			<epg_id>ttv32750</epg_id>
+			<icon_url>http://ttvrun.one/uploads/gM5dOkIxMQtxpCzhk1lzSMNkgNlq2x.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Детективное агентство Лунный свет</caption>
+			<channel_id>4235</channel_id>
+			<epg_id>ttv32573</epg_id>
+			<icon_url>http://ttvrun.one/uploads/DTC26dgPh24IVGWE155UZhsUAZi727.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Джимми Нейтрон</caption>
+			<channel_id>4198</channel_id>
+			<epg_id>ttv32651</epg_id>
+			<icon_url>http://ttvrun.one/uploads/CMVm71ImWVLnRZ0mUcIwWqXmiQqKWt.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Дрожь земли</caption>
+			<channel_id>4249</channel_id>
+			<epg_id>ttv32574</epg_id>
+			<icon_url>http://ttvrun.one/uploads/i8jSH8MIWWSTSv2F88srYY6dUMT8OO.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Жизнь  поле для охоты</caption>
+			<channel_id>4199</channel_id>
+			<epg_id>ttv33251</epg_id>
+			<icon_url>http://ttvrun.one/uploads/68IOjuJtKGCiylFZhiA0wyLWbkgmIt.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Звездочет</caption>
+			<channel_id>4179</channel_id>
+			<epg_id>ttv33241</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Dpsf2JlHsGXNmRL6xJUCDmQ4jhiwWD.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Кадетство и  Кремлевские курсанты</caption>
+			<channel_id>4240</channel_id>
+			<epg_id>ttv32769</epg_id>
+			<icon_url>http://ttvrun.one/uploads/fOCYVA0zfURJG4xdgodG8UOfEbgZRE.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Каменская</caption>
+			<channel_id>4203</channel_id>
+			<epg_id>ttv33271</epg_id>
+			<icon_url>http://ttvrun.one/uploads/zl4cgtAu6yURP9CnBYUH6xJfaAjg91.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Катина любовь</caption>
+			<channel_id>4228</channel_id>
+			<epg_id>ttv33246</epg_id>
+			<icon_url>http://ttvrun.one/uploads/7WGR0vq5hpSX4QhwwbPTC26GX3wdZ0.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Клон</caption>
+			<channel_id>4173</channel_id>
+			<epg_id>ttv33205</epg_id>
+			<icon_url>http://ttvrun.one/uploads/MZTon5iErvjdwpqsDJHAEn30s0xNdT.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Клон / O Clone</caption>
+			<channel_id>4174</channel_id>
+			<epg_id>ttv33243</epg_id>
+			<icon_url>http://ttvrun.one/uploads/YHLTzBLkatN4Y7tMMmlY9Kp8Tj2Fb8.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Аватар: Легенда о Корре</caption>
+			<channel_id>4242</channel_id>
+			<epg_id>ttv33302</epg_id>
+			<icon_url>http://ttvrun.one/uploads/83wbnUnQ2AFgJCSevSUuQVaEpWxqi2.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Баффи истребительница вампиров</caption>
+			<channel_id>4233</channel_id>
+			<epg_id>ttv32928</epg_id>
+			<icon_url>http://ttvrun.one/uploads/R7pSIq7OBds4PU5cl3iHghasnaaSOw.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Дарья</caption>
+			<channel_id>4226</channel_id>
+			<epg_id>ttv32085</epg_id>
+			<icon_url>http://ttvrun.one/uploads/1jfmDtjFZ6X6IkumMw0pICVM2FxKXv.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Даша и друзья</caption>
+			<channel_id>4204</channel_id>
+			<epg_id>ttv33278</epg_id>
+			<icon_url>http://ttvrun.one/uploads/AFunYmxVN4Xav7B2GU8twPBtv6zTk6.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Девочка из завтра</caption>
+			<channel_id>4252</channel_id>
+			<epg_id>ttv33312</epg_id>
+			<icon_url>http://ttvrun.one/uploads/vFW7IqI9yHvacYGtikIPqXxQkiWXFj.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Каменская</caption>
+			<channel_id>4197</channel_id>
+			<epg_id>ttv31897</epg_id>
+			<icon_url>http://ttvrun.one/uploads/d13UFOL5EiOF7y96PQFd1SjnxLyPE3.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Приключения Джимми Нейтрона</caption>
+			<channel_id>4205</channel_id>
+			<epg_id>ttv33279</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Mfow16WyHSsRl7rTeG2Z4Do9e2d7d6.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Приключения Сабрины</caption>
+			<channel_id>4227</channel_id>
+			<epg_id>ttv33295</epg_id>
+			<icon_url>http://ttvrun.one/uploads/KgL5v4IKZUwGxBdNRSTYtAMBuJj36C.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Ранетки</caption>
+			<channel_id>4224</channel_id>
+			<epg_id>ttv32395</epg_id>
+			<icon_url>http://ttvrun.one/uploads/cWYzkTXp3aVBYMUPJOOQGyairuBE0L.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Свин, Коза, Банан и Сверчок</caption>
+			<channel_id>4189</channel_id>
+			<epg_id>ttv33264</epg_id>
+			<icon_url>http://ttvrun.one/uploads/X21lvQwc2GFonCBqy9QEswGWdFbjWc.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Удивительный мир Гамбола</caption>
+			<channel_id>4191</channel_id>
+			<epg_id>ttv32396</epg_id>
+			<icon_url>http://ttvrun.one/uploads/lHbC3XnKvmQ9JoLYen0TyWeWeaMIgs.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Царь горы</caption>
+			<channel_id>4262</channel_id>
+			<epg_id>ttv32073</epg_id>
+			<icon_url>http://ttvrun.one/uploads/lrWixQFtoOBxZid2PyyVRCSFGW59A3.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Колобок ТВ - Эй, Арнольд</caption>
+			<channel_id>4218</channel_id>
+			<epg_id>ttv33283</epg_id>
+			<icon_url>http://ttvrun.one/uploads/qoZBpbvJexB7LkcI3VrV8q3ODKa4ig.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Комедии СССР</caption>
+			<channel_id>4111</channel_id>
+			<epg_id>ttv33164</epg_id>
+			<icon_url>http://ttvrun.one/uploads/deID1TFXEouabNOIa2c6oBRdeWYRyw.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Крыжовник HD</caption>
+			<channel_id>4105</channel_id>
+			<epg_id>ttv33133</epg_id>
+			<icon_url>http://ttvrun.one/uploads/7uJP3bdg4KBz485ZPygFBUebJPB8Q4.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Кухня</caption>
+			<channel_id>4136</channel_id>
+			<epg_id>ttv33192</epg_id>
+			<icon_url>http://ttvrun.one/uploads/7hMf0jxbVal8u3zRLPDEA7YYkYVU49.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Легенда о Корре</caption>
+			<channel_id>4239</channel_id>
+			<epg_id>ttv32752</epg_id>
+			<icon_url>http://ttvrun.one/uploads/p48Jc6gHvnia1BJTaQsM6xYTnP3HEN.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Мой Сериал</caption>
+			<channel_id>4160</channel_id>
+			<epg_id>ttv33224</epg_id>
+			<icon_url>http://ttvrun.one/uploads/jBmTlhu4DUENbFRtOVoRRLgUtvNURj.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Моя мама 2016</caption>
+			<channel_id>4261</channel_id>
+			<epg_id>ttv32762</epg_id>
+			<icon_url>http://ttvrun.one/uploads/1rTnefgsGMoRfnWLsABb8QrSxLxRUi.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Мужчины не плачут</caption>
+			<channel_id>4184</channel_id>
+			<epg_id>ttv33248</epg_id>
+			<icon_url>http://ttvrun.one/uploads/f12DMQlvi6cQbIhALWqtbKL9iOqEZX.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Намедни</caption>
+			<channel_id>4132</channel_id>
+			<epg_id>ttv33187</epg_id>
+			<icon_url>http://ttvrun.one/uploads/VMkYJCj2vPkyx6430NBVk5EWOXkYrA.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>НАШ Забугор 80-90</caption>
+			<channel_id>4165</channel_id>
+			<epg_id>ttv33232</epg_id>
+			<icon_url>http://ttvrun.one/uploads/0eIg645uOVZlcoY7vrTzeFtJRXtns0.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>НАШ Сериал</caption>
+			<channel_id>4161</channel_id>
+			<epg_id>ttv33225</epg_id>
+			<icon_url>http://ttvrun.one/uploads/05DfcZDstC2ztYWvl1aCUO6qI5SxTZ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Неотложка</caption>
+			<channel_id>4185</channel_id>
+			<epg_id>ttv33249</epg_id>
+			<icon_url>http://ttvrun.one/uploads/T3sCExllKnJwB7kJEAlKveIJ1iOSeg.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>новогоднее настроение с а</caption>
+			<channel_id>4166</channel_id>
+			<epg_id>ttv33230</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Xhtwyqm00qdFA1UPYj9WFhRY2XVkEv.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Осторожно, Задов! или Похождения прапорщика</caption>
+			<channel_id>4188</channel_id>
+			<epg_id>ttv33263</epg_id>
+			<icon_url>http://ttvrun.one/uploads/x8VJnfj7ghU72qGKpqQrchAdBT04lV.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Прииск</caption>
+			<channel_id>4186</channel_id>
+			<epg_id>ttv33250</epg_id>
+			<icon_url>http://ttvrun.one/uploads/IyWvMzfwRVV3i1i7Au3uokXWcawHU7.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Агент особого назначения</caption>
+			<channel_id>4167</channel_id>
+			<epg_id>ttv33197</epg_id>
+			<icon_url>http://ttvrun.one/uploads/YB93oAW1ijTv7cPL6GQRowhS3IxWiQ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Агенты Щ.И.Т.</caption>
+			<channel_id>4171</channel_id>
+			<epg_id>ttv33237</epg_id>
+			<icon_url>http://ttvrun.one/uploads/4mmmQ64uHhjTto3mJ2O3VMgiBO4B0U.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Виола Тараканова</caption>
+			<channel_id>4265</channel_id>
+			<epg_id>ttv33316</epg_id>
+			<icon_url>http://ttvrun.one/uploads/HngwcPj6nWOYf0p17QlcEBuwreHYa1.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Герои</caption>
+			<channel_id>4253</channel_id>
+			<epg_id>ttv33313</epg_id>
+			<icon_url>http://ttvrun.one/uploads/IWAbG7maEE8TXjMezfn9GB5nmMnsYj.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Громовы</caption>
+			<channel_id>4269</channel_id>
+			<epg_id>ttv33401</epg_id>
+			<icon_url>http://ttvrun.one/uploads/HmKbxZFolMcnpKxN3hYYh0mF7HTDGF.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Дама с Собачкой</caption>
+			<channel_id>4231</channel_id>
+			<epg_id>ttv33288</epg_id>
+			<icon_url>http://ttvrun.one/uploads/ztaXc5NqCTfiRpShFkkT6LKWiGWTo7.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Девушки с Макаровым</caption>
+			<channel_id>4243</channel_id>
+			<epg_id>ttv33303</epg_id>
+			<icon_url>http://ttvrun.one/uploads/udyph84b8EeSWQ3WyL8mnjbSAuU13h.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Детективное агентство Лунный свет</caption>
+			<channel_id>4236</channel_id>
+			<epg_id>ttv33299</epg_id>
+			<icon_url>http://ttvrun.one/uploads/JCdnKixFFzfMFlwBoPvNfMuIQNuxmD.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Дети Перемен</caption>
+			<channel_id>4214</channel_id>
+			<epg_id>ttv33286</epg_id>
+			<icon_url>http://ttvrun.one/uploads/n8aMkR7wHDEvsX9BG8mm09gEXxAMIv.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Дикая роза</caption>
+			<channel_id>4156</channel_id>
+			<epg_id>ttv33216</epg_id>
+			<icon_url>http://ttvrun.one/uploads/3DyAjYQVkTFNK7Cen5hZwHvTwfjMVw.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Звездочет</caption>
+			<channel_id>4180</channel_id>
+			<epg_id>ttv33260</epg_id>
+			<icon_url>http://ttvrun.one/uploads/WYsrp33hxskbKXAIH3WPKwfssgB3d1.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Иван Подушкин</caption>
+			<channel_id>4264</channel_id>
+			<epg_id>ttv33317</epg_id>
+			<icon_url>http://ttvrun.one/uploads/5KugS9FLRY55Exh2vqR9jQmPjpS43Q.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Капитан Пауэр</caption>
+			<channel_id>4202</channel_id>
+			<epg_id>ttv33277</epg_id>
+			<icon_url>http://ttvrun.one/uploads/AAzxgxV4rqb1rQ3M1Zi28ITzsFqnoF.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Катина любовь</caption>
+			<channel_id>4211</channel_id>
+			<epg_id>ttv33284</epg_id>
+			<icon_url>http://ttvrun.one/uploads/DGCvVbkAvJuWQrIjkXr0fZqCEWIqFP.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Клон</caption>
+			<channel_id>4175</channel_id>
+			<epg_id>ttv33259</epg_id>
+			<icon_url>http://ttvrun.one/uploads/cwUM0ZEMC0w51PBjqwh8dax7bJwDfm.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Кремлевские курсанты</caption>
+			<channel_id>4251</channel_id>
+			<epg_id>ttv33306</epg_id>
+			<icon_url>http://ttvrun.one/uploads/yWObxf3NbMdFxQYITjySkOn5xaBrWB.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Лапенко</caption>
+			<channel_id>4099</channel_id>
+			<epg_id>ttv33143</epg_id>
+			<icon_url>http://ttvrun.one/uploads/kwzGSWwWoY8ANvQoLJZnTu8buhak6e.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Мужчины не плачут</caption>
+			<channel_id>4181</channel_id>
+			<epg_id>ttv33261</epg_id>
+			<icon_url>http://ttvrun.one/uploads/LgilqxTIxcP3QSrw1MeooEG8a3LZYx.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Намедни</caption>
+			<channel_id>4108</channel_id>
+			<epg_id>ttv33147</epg_id>
+			<icon_url>http://ttvrun.one/uploads/srJ6h74QBuhPxgmohkqnhsKSULfKcV.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Новая семейка Аддамс</caption>
+			<channel_id>4225</channel_id>
+			<epg_id>ttv33294</epg_id>
+			<icon_url>http://ttvrun.one/uploads/GkUMxQpwVAXzrtdRRRwdXMjlxrgpNj.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Пороги времени</caption>
+			<channel_id>4266</channel_id>
+			<epg_id>ttv33381</epg_id>
+			<icon_url>http://ttvrun.one/uploads/FxmoqEnErEx4vHSEVu4jBarjnxEmqS.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Постучись в мою дверь в Москве</caption>
+			<channel_id>4209</channel_id>
+			<epg_id>ttv33282</epg_id>
+			<icon_url>http://ttvrun.one/uploads/047fgcPXeJHSGGeSWls5eiK9qxBwbt.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Прииск</caption>
+			<channel_id>4192</channel_id>
+			<epg_id>ttv33266</epg_id>
+			<icon_url>http://ttvrun.one/uploads/U1xymZJocgAyFYwNz1IbaVl98GvI00.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Просто Мария</caption>
+			<channel_id>4219</channel_id>
+			<epg_id>ttv33293</epg_id>
+			<icon_url>http://ttvrun.one/uploads/npG7I9zbQ2C6dbm3aJn26bs1TAbLgH.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Райский</caption>
+			<channel_id>4213</channel_id>
+			<epg_id>ttv33285</epg_id>
+			<icon_url>http://ttvrun.one/uploads/3P7WgACuLY4Ilye9OF7MKc5KzCOFBh.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Секунды до катастрофы</caption>
+			<channel_id>4207</channel_id>
+			<epg_id>ttv33280</epg_id>
+			<icon_url>http://ttvrun.one/uploads/OyY7d8WjwtnqIB8oOY8P9prsITplFa.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Скорая помощь</caption>
+			<channel_id>4147</channel_id>
+			<epg_id>ttv33207</epg_id>
+			<icon_url>http://ttvrun.one/uploads/HTYicWE4ZwJ6UJGUgXIrq05FUahbDT.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Спецы</caption>
+			<channel_id>4107</channel_id>
+			<epg_id>ttv33145</epg_id>
+			<icon_url>http://ttvrun.one/uploads/ai1JwYOCXGlSfyDYNwEmKOB2xH23Up.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Счастливы вместе</caption>
+			<channel_id>4146</channel_id>
+			<epg_id>ttv33198</epg_id>
+			<icon_url>http://ttvrun.one/uploads/y7w0K1HhXpuy431CEACOrwMLVTYIWX.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Татьянин день</caption>
+			<channel_id>4200</channel_id>
+			<epg_id>ttv33275</epg_id>
+			<icon_url>http://ttvrun.one/uploads/2gbhDD3lVOTx4193zT8EzcWVRV9ciH.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Тверская</caption>
+			<channel_id>4127</channel_id>
+			<epg_id>ttv33180</epg_id>
+			<icon_url>http://ttvrun.one/uploads/am48kNf1rALgKDt9qrvIUqV2zcVkAW.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Хозяин</caption>
+			<channel_id>4263</channel_id>
+			<epg_id>ttv33378</epg_id>
+			<icon_url>http://ttvrun.one/uploads/7T4c6mRf7RLt2RnLxj1IGTeAzEBJV4.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Чёрный пёс</caption>
+			<channel_id>4110</channel_id>
+			<epg_id>ttv33170</epg_id>
+			<icon_url>http://ttvrun.one/uploads/bdFF4snX9Tl1254KGovuTEGPfB5Mzx.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Шахматист</caption>
+			<channel_id>4182</channel_id>
+			<epg_id>ttv33262</epg_id>
+			<icon_url>http://ttvrun.one/uploads/HdNZGExd0AhH9nDVteFmrocWdGzmOm.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятак ТВ - Элементарно</caption>
+			<channel_id>4216</channel_id>
+			<epg_id>ttv33290</epg_id>
+			<icon_url>http://ttvrun.one/uploads/cRVNMkpuQH12zVoJ6Zz3r5QzYVijAN.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Рекс ТВ 24/7</caption>
+			<channel_id>4134</channel_id>
+			<epg_id>ttv33195</epg_id>
+			<icon_url>http://ttvrun.one/uploads/cGxLbVZNcCAX6uDGPlIOmS2wVGSDqx.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Санта Барбара</caption>
+			<channel_id>4223</channel_id>
+			<epg_id>ttv31799</epg_id>
+			<icon_url>http://ttvrun.one/uploads/kivQxiwZXdRh2YE1sHFPMcrjBvtmqJ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Сериалы России</caption>
+			<channel_id>4201</channel_id>
+			<epg_id>ttv33276</epg_id>
+			<icon_url>http://ttvrun.one/uploads/8qqEjg9L5wkqY5YmowYViVUn0ovTsw.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Скорая помощь</caption>
+			<channel_id>4158</channel_id>
+			<epg_id>ttv32719</epg_id>
+			<icon_url>http://ttvrun.one/uploads/HUXeI0d31IepAadnV7FAeinKDBTZ3R.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Скорая помощь НТВ</caption>
+			<channel_id>4151</channel_id>
+			<epg_id>ttv33208</epg_id>
+			<icon_url>http://ttvrun.one/uploads/X8VjuPAvdk9fR1vr2YJWeCuCvvcA3l.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Счастливы вместе</caption>
+			<channel_id>4141</channel_id>
+			<epg_id>ttv32753</epg_id>
+			<icon_url>http://ttvrun.one/uploads/WjOrdC0jeZqOAWEn01KZNYchiumtQJ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Счастливы вместе ТВ</caption>
+			<channel_id>4140</channel_id>
+			<epg_id>ttv32155</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Q9efZErHNYXE88GXB3RnTOaSiIxbGP.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Агенты Щ.И.Т.</caption>
+			<channel_id>4170</channel_id>
+			<epg_id>ttv33093</epg_id>
+			<icon_url>http://ttvrun.one/uploads/JthcNPHAtBm1xZBxKDs0NqrwaiBzIZ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Баффи - истребительница вампиров</caption>
+			<channel_id>4234</channel_id>
+			<epg_id>ttv33256</epg_id>
+			<icon_url>http://ttvrun.one/uploads/n82NbdAIRRzHECijF1DlkjJ0UtklwR.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТв - Большая маленькая ложь</caption>
+			<channel_id>4121</channel_id>
+			<epg_id>ttv33153</epg_id>
+			<icon_url>http://ttvrun.one/uploads/l6vmXp3axkKOs5LHwfbrbFRrVER1jO.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Ганнибал Лектер</caption>
+			<channel_id>4120</channel_id>
+			<epg_id>ttv33152</epg_id>
+			<icon_url>http://ttvrun.one/uploads/9cv1QVEILiMZSlIxBjAwY6tzisQYVa.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Герои (Heroes)</caption>
+			<channel_id>4246</channel_id>
+			<epg_id>ttv33298</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Uv3C5TVol7riyu4FCWzxBDuMVEGP7w.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Голодные игры</caption>
+			<channel_id>4123</channel_id>
+			<epg_id>ttv33155</epg_id>
+			<icon_url>http://ttvrun.one/uploads/5lu2wG5QciW8TQBkDrFudaHHmppvAn.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Граница. Таежный роман</caption>
+			<channel_id>4190</channel_id>
+			<epg_id>ttv33214</epg_id>
+			<icon_url>http://ttvrun.one/uploads/SvEzcWmvYqJe7zRR0A0NP6n1NpSONZ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Даша-путешественница</caption>
+			<channel_id>4210</channel_id>
+			<epg_id>ttv33215</epg_id>
+			<icon_url>http://ttvrun.one/uploads/CLAwW4WiCYNGiC3H16ovVcxybxzQkX.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Дюна</caption>
+			<channel_id>4119</channel_id>
+			<epg_id>ttv33151</epg_id>
+			<icon_url>http://ttvrun.one/uploads/UQSY5WELKuC9dvx96Iij2Wa3naDNDZ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Любимое Советское</caption>
+			<channel_id>4157</channel_id>
+			<epg_id>ttv33217</epg_id>
+			<icon_url>http://ttvrun.one/uploads/EozuFsJiG4cJmcV2KEIX6uAoZSPSvW.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Любимые фильмы</caption>
+			<channel_id>4114</channel_id>
+			<epg_id>ttv33169</epg_id>
+			<icon_url>http://ttvrun.one/uploads/sAXpYNXoKAfTeBthg849Iw7d8cCAqz.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Медленные лошади</caption>
+			<channel_id>4113</channel_id>
+			<epg_id>ttv33168</epg_id>
+			<icon_url>http://ttvrun.one/uploads/V3jtdetsJiMCPlTV8pslGEN8obMDPB.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Оно</caption>
+			<channel_id>4118</channel_id>
+			<epg_id>ttv33150</epg_id>
+			<icon_url>http://ttvrun.one/uploads/4bqqNZyNq1TQfJqtiJSF9BiaZ19R0T.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Сериалы Marvel</caption>
+			<channel_id>4172</channel_id>
+			<epg_id>ttv33257</epg_id>
+			<icon_url>http://ttvrun.one/uploads/r89doCOFg8HDH4k5D9DJU1oo3rrf9y.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Счастливы вместе</caption>
+			<channel_id>4144</channel_id>
+			<epg_id>ttv33149</epg_id>
+			<icon_url>http://ttvrun.one/uploads/oJKKP3v44vANRZWDTU6I3xViq3OPBE.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Фильмы по Ю Несбё</caption>
+			<channel_id>4122</channel_id>
+			<epg_id>ttv33154</epg_id>
+			<icon_url>http://ttvrun.one/uploads/GOBq4pcIeJoUQPBUMuaXVDHm8FDJel.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТаПаТВ - Экранизации видеоигр</caption>
+			<channel_id>4126</channel_id>
+			<epg_id>ttv33175</epg_id>
+			<icon_url>http://ttvrun.one/uploads/hTPxGDc3rtyrFfI3eJb97bSnCJNKfv.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Татьянин день</caption>
+			<channel_id>4196</channel_id>
+			<epg_id>ttv33242</epg_id>
+			<icon_url>http://ttvrun.one/uploads/O3m0Rc7Z1crJuYHn3AaJ9jjR8aVBWx.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Тётя Марта</caption>
+			<channel_id>4159</channel_id>
+			<epg_id>ttv32759</epg_id>
+			<icon_url>http://ttvrun.one/uploads/KSypoZjuZnuj6Vw7C2JxBqpCGstnAm.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Улицы разбитых фонарей</caption>
+			<channel_id>4155</channel_id>
+			<epg_id>ttv31801</epg_id>
+			<icon_url>http://ttvrun.one/uploads/rk0o6FMdirWypaTDHemuwzwYVv0uHp.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - RU Мультики</caption>
+			<channel_id>4268</channel_id>
+			<epg_id>ttv33385</epg_id>
+			<icon_url>http://ttvrun.one/uploads/1x86DUoFZukZf1Ahh64SpfM7dVFj9p.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Вавилон 5</caption>
+			<channel_id>4212</channel_id>
+			<epg_id>ttv32362</epg_id>
+			<icon_url>http://ttvrun.one/uploads/rESnVH9Ec6gaEf27VKmAT7H3zQQwty.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Воздушный Волк</caption>
+			<channel_id>4260</channel_id>
+			<epg_id>ttv32355</epg_id>
+			<icon_url>http://ttvrun.one/uploads/9ihe8XtCjeqlx85JBjLKRGMFs0cot4.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Воронины</caption>
+			<channel_id>4220</channel_id>
+			<epg_id>ttv32465</epg_id>
+			<icon_url>http://ttvrun.one/uploads/RpZpjiMHppvGOneqou7OdrAPNnKFm5.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Всегда говори всегда</caption>
+			<channel_id>4237</channel_id>
+			<epg_id>ttv32463</epg_id>
+			<icon_url>http://ttvrun.one/uploads/HDuwJoHwaec5zqrtEnZiwN2tIN80hu.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Дальнобойщики</caption>
+			<channel_id>4177</channel_id>
+			<epg_id>ttv32223</epg_id>
+			<icon_url>http://ttvrun.one/uploads/Yk0OkVUmh6sVvsHHBzjLRQtiwkNFol.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Две судьбы</caption>
+			<channel_id>4247</channel_id>
+			<epg_id>ttv32461</epg_id>
+			<icon_url>http://ttvrun.one/uploads/l5LSomyXdbNUgpi5r4LK6Gz2WDtBJe.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Дознаватель</caption>
+			<channel_id>4245</channel_id>
+			<epg_id>ttv32455</epg_id>
+			<icon_url>http://ttvrun.one/uploads/ySppzmG6gLfLZZkjN4nN4ZeCSpOOHj.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Зачарованные</caption>
+			<channel_id>4230</channel_id>
+			<epg_id>ttv32072</epg_id>
+			<icon_url>http://ttvrun.one/uploads/UwCFYq1lxFHkE7mJXqqbXmVwkJRwk3.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Мажор</caption>
+			<channel_id>4206</channel_id>
+			<epg_id>ttv32394</epg_id>
+			<icon_url>http://ttvrun.one/uploads/4KUQzI6lrnVhtlTfk6DqPBiZJ29HTo.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - На углу, у Патриарших</caption>
+			<channel_id>4250</channel_id>
+			<epg_id>ttv32462</epg_id>
+			<icon_url>http://ttvrun.one/uploads/yywTVBap93UxO8dcKdG3BoN2kLfeTO.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Новинки 3</caption>
+			<channel_id>4128</channel_id>
+			<epg_id>ttv33182</epg_id>
+			<icon_url>http://ttvrun.one/uploads/uKyIK4SRRufxfuy535xbXB9Huvl7aj.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Пороги времени</caption>
+			<channel_id>4267</channel_id>
+			<epg_id>ttv32357</epg_id>
+			<icon_url>http://ttvrun.one/uploads/YrvG1bk2tr5p7ai0TIPLROQfX4ncjC.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Счастливы вместе</caption>
+			<channel_id>4143</channel_id>
+			<epg_id>ttv32926</epg_id>
+			<icon_url>http://ttvrun.one/uploads/aqeBQCCi8gNRfrUKgqm2ZxAsOE2JWJ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чебур ТВ - Чудеса Науки</caption>
+			<channel_id>4244</channel_id>
+			<epg_id>ttv32358</epg_id>
+			<icon_url>http://ttvrun.one/uploads/wMaLNQxl8FdpuHsoNaOVhp0I3m37XW.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Чудеса науки</caption>
+			<channel_id>4238</channel_id>
+			<epg_id>ttv32618</epg_id>
+			<icon_url>http://ttvrun.one/uploads/96pPRmAZsarerrUpeR58GsuC5VrtKQ.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Шахматист</caption>
+			<channel_id>4176</channel_id>
+			<epg_id>ttv33252</epg_id>
+			<icon_url>http://ttvrun.one/uploads/sxLIkd06WaQPEeqPgvXNoqUxDe9aSw.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Широка река</caption>
+			<channel_id>4257</channel_id>
+			<epg_id>ttv33245</epg_id>
+			<icon_url>http://ttvrun.one/uploads/HzxVylcG3k5AjVbXpfDaOO7z4jGIde.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ШС.счастливы вместе</caption>
+			<channel_id>4142</channel_id>
+			<epg_id>ttv32796</epg_id>
+			<icon_url>http://ttvrun.one/uploads/yrntVlyJdz130A3nfmIUgRFUwNqxSf.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Эй, Арнольд!</caption>
+			<channel_id>4217</channel_id>
+			<epg_id>ttv32717</epg_id>
+			<icon_url>http://ttvrun.one/uploads/OgiBEkyZDf9KW5xTS4GMrL1YF8R4Et.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -9873,14 +11255,6 @@
 			<epg_id>ttv21314</epg_id>
 			<tvg_id>ttv21314</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/8skr8TPRGbpX3aut2YCqpf8AbwNMzi.png</icon_url>
-			<tv_category_id>9</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Stryk TV HD (US)</caption>
-			<channel_id>324</channel_id>
-			<epg_id>ttv31456</epg_id>
-			<tvg_id>ttv31456</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/WPNcaSybYch2PUhiZwizL9NQaebLA6.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -11236,14 +12610,6 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>ТВ 21</caption>
-			<channel_id>2418</channel_id>
-			<epg_id>ttv1434</epg_id>
-			<tvg_id>ttv1434</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/fmKPEV5uDjf5piiDsyTfwy4SDBdCxj.png</icon_url>
-			<tv_category_id>12</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>ТВ3</caption>
 			<channel_id>15</channel_id>
 			<epg_id>ttv411</epg_id>
@@ -11761,14 +13127,6 @@
 			<tv_category_id>15</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Легендарный 24 HD</caption>
-			<channel_id>2704</channel_id>
-			<epg_id>ttv30479</epg_id>
-			<tvg_id>ttv30479</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/Eg8KzMkjQ2EJ25SOe8ga6fcXObSmzm.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>Мамонт ТВ  HD</caption>
 			<channel_id>2747</channel_id>
 			<epg_id>ttv30553</epg_id>
@@ -11921,7 +13279,7 @@
 			<tv_category_id>15</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Экспресс HD Пенза</caption>
+			<caption>Экспресс HD</caption>
 			<channel_id>2715</channel_id>
 			<epg_id>ttv30498</epg_id>
 			<tvg_id>ttv30498</tvg_id>
@@ -12120,14 +13478,6 @@
 			<epg_id>ttv27318</epg_id>
 			<tvg_id>ttv27318</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/S1RXH57179neymOBxOkMz1WadxUhxB.png</icon_url>
-			<tv_category_id>18</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Red Bull TV HD</caption>
-			<channel_id>783</channel_id>
-			<epg_id>ttv30174</epg_id>
-			<tvg_id>ttv30174</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/JQNhSiubDVepZNbm2mrPsJlvlxGykN.png</icon_url>
 			<tv_category_id>18</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -12413,7 +13763,6 @@
 			<tvg_id>ttv31777</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/qT24ZIiNfxjF6JqhX7QsYFLDFd7LGf.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Barely Legal TV</caption>
@@ -12423,7 +13772,6 @@
 			<icon_url>http://ttvrun.one/uploads/DeFW6OHnS0Q2SkVgnQ7zp6P7NCYkq3.png</icon_url>
 			<tv_category_id>19</tv_category_id>
 			<archive>7</archive>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Blue Hustler Europe (ENG)</caption>
@@ -12433,7 +13781,6 @@
 			<icon_url>http://ttvrun.one/uploads/WBf1mrNViUVnxORmRtemBBj2pEjdLP.png</icon_url>
 			<tv_category_id>19</tv_category_id>
 			<archive>7</archive>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Brazzers TV Europe HD</caption>
@@ -12442,7 +13789,6 @@
 			<tvg_id>ttv29776</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/li7VFTl2iKkkLDakrWS3AuSb5VRJYi.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Desire TV HD</caption>
@@ -12451,7 +13797,6 @@
 			<tvg_id>ttv29686</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/BJk8KC2oe0A0qXjWYUhZoVX1AGesQ7.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Dorcel TV HD</caption>
@@ -12460,7 +13805,6 @@
 			<tvg_id>ttv21684</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/SCymyR5ZabTIYVnwFiYSAynvvLepx1.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Dorcel XXX HD</caption>
@@ -12469,7 +13813,6 @@
 			<tvg_id>ttv29682</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/VLRDaM6IyJHU9krXDCJGyFCk85wF7O.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Dusk TV HD</caption>
@@ -12478,7 +13821,6 @@
 			<tvg_id>ttv31778</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/RZdFvCozCI6mv2VxUTUv1Sm8Whj7Fg.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Eromania 4K</caption>
@@ -12488,7 +13830,6 @@
 			<icon_url>http://ttvrun.one/uploads/jOTPHs4UMUhCJCelyAhamYIay3t8za.png</icon_url>
 			<tv_category_id>19</tv_category_id>
 			<archive>7</archive>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>EroX HD</caption>
@@ -12497,7 +13838,6 @@
 			<tvg_id>ttv28094</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/pwAP3oKkY3RiQ4xjOJlX39bz7EeA8i.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>EroXXX HD</caption>
@@ -12507,7 +13847,6 @@
 			<icon_url>http://ttvrun.one/uploads/C6VMBHyDA4Ppq1zHq1NqCRGOXE1sTR.png</icon_url>
 			<tv_category_id>19</tv_category_id>
 			<archive>7</archive>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Evil Angel HD</caption>
@@ -12516,7 +13855,6 @@
 			<tvg_id>ttv27804</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/USTxIpS37P1TR8pjtCiMerI4sC7djn.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Extasy 4K</caption>
@@ -12525,7 +13863,6 @@
 			<tvg_id>ttv26713</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/Nfzj6oG6BSvt9oIltmzkEswmTpT249.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Extasy TV HD</caption>
@@ -12534,7 +13871,6 @@
 			<tvg_id>ttv29685</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/Voo84vcQ4YzOfuc26tXINIUp5dTQiQ.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Hustler HD</caption>
@@ -12543,7 +13879,6 @@
 			<tvg_id>ttv24348</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/IWwQNLMOR7dzYpI1KGn96cZirgQ2T2.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Leo TV Gold HD</caption>
@@ -12552,7 +13887,6 @@
 			<tvg_id>ttv29683</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/HPaOTHTmvi6UfP22wUvJ1fJXXfOlF6.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Leo TV HD</caption>
@@ -12561,7 +13895,6 @@
 			<tvg_id>ttv29684</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/ULCYbWvXhXfTRAPBTmAbU4GQzidtXk.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Penthouse Gold HD</caption>
@@ -12570,7 +13903,6 @@
 			<tvg_id>ttv26671</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/PlkDHXEy2KB2wqkV4ysviojFLhd1Zv.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Penthouse Reality TV HD</caption>
@@ -12579,7 +13911,6 @@
 			<tvg_id>ttv25533</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/TcpYk0WeqEkuV2Lb9AJcad14WrVjHV.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Playboy TV</caption>
@@ -12588,7 +13919,6 @@
 			<tvg_id>ttv416</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/lIWBxmt5GDl9tg4KsQNtA0CuZWdOHH.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Private TV HD</caption>
@@ -12597,7 +13927,6 @@
 			<tvg_id>ttv20828</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/KnbnOxwsXLLBRH3TtIecOb6b1R6ZeR.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Reality Kings TV HD</caption>
@@ -12606,7 +13935,6 @@
 			<tvg_id>ttv31779</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/W2jXLzrchqEgO0TSU6fU2oNoa6Dua6.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>RED LIPS</caption>
@@ -12616,7 +13944,6 @@
 			<icon_url>http://ttvrun.one/uploads/HVfcEWFJxDnmPQxL60SH5KK2jTSJmd.png</icon_url>
 			<tv_category_id>19</tv_category_id>
 			<archive>7</archive>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Redlight HD</caption>
@@ -12625,7 +13952,6 @@
 			<tvg_id>ttv3560</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/5tFZcJtKAZRbXtKGDuLe8FZ3lK9LI5.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Super One</caption>
@@ -12634,7 +13960,6 @@
 			<tvg_id>ttv30082</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/SNGgWvMKp1lzA7nwCFIojl1NEZHz0k.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Vivid Red HD</caption>
@@ -12643,16 +13968,6 @@
 			<tvg_id>ttv23515</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/PVhz58YaeHI4yRTxAsXIFeCMHMkjGl.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Vixen TV HD</caption>
-			<channel_id>2395</channel_id>
-			<epg_id>ttv31697</epg_id>
-			<tvg_id>ttv31697</tvg_id>
-			<icon_url>http://ttvrun.one/uploads/VsdFwasps1ov2kV2KWMDm5K52IwGEb.png</icon_url>
-			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>XXL</caption>
@@ -12661,7 +13976,6 @@
 			<tvg_id>ttv25651</tvg_id>
 			<icon_url>http://ttvrun.one/uploads/5AXGIXWP1iTZgMPHYGAIKG2iizjSHo.png</icon_url>
 			<tv_category_id>19</tv_category_id>
-			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
 			<caption>Русская ночь</caption>
@@ -12671,7 +13985,6 @@
 			<icon_url>http://ttvrun.one/uploads/qKT6xKcARIQd1knHLGzgbU1isIA8CJ.png</icon_url>
 			<tv_category_id>19</tv_category_id>
 			<archive>7</archive>
-			<protected>1</protected>
 		</tv_channel>
 	</tv_channels>
 </tv_info>

@@ -41,19 +41,19 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -2034,7 +2034,7 @@
 			<caption>Epic Drama HD</caption>
 			<channel_id>NcONaVAner</channel_id>
 			<epg_id>1344</epg_id>
-			<icon_url>http://tvfor.pro/images/channels/epic-drama-se.png</icon_url>
+			<icon_url>http://tvfor.pro/images/channels/epic_drama.png</icon_url>
 			<tv_category_id>2</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -3872,13 +3872,6 @@
 			<tv_category_id>6</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>beIN Sports Xtra USA</caption>
-			<channel_id>YUIde3r4iyfd3</channel_id>
-			<epg_id>3001</epg_id>
-			<icon_url>http://tvfor.pro/images/channels/bein_xtra.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>MAX Sport 1 HD</caption>
 			<channel_id>imVJ0eJefpbM</channel_id>
 			<epg_id>2543</epg_id>
@@ -4606,27 +4599,6 @@
 			<tv_category_id>6</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>Sport TV+ HD [PT]</caption>
-			<channel_id>m0M8ZJ8k3W</channel_id>
-			<epg_id>2954</epg_id>
-			<icon_url>http://tvfor.pro/images/channels/sporttv_plus_pt.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>S Sport [TR]</caption>
-			<channel_id>YUf43839Jd</channel_id>
-			<epg_id>2733</epg_id>
-			<icon_url>http://tvfor.pro/images/channels/ssport.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>S Sport 2 [TR]</caption>
-			<channel_id>gtrert4gdg</channel_id>
-			<epg_id>2734</epg_id>
-			<icon_url>http://tvfor.pro/images/channels/ssport_2.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>TRT SPOR HD [TR]</caption>
 			<channel_id>PNEDCtfLNg</channel_id>
 			<epg_id>2991</epg_id>
@@ -4638,13 +4610,6 @@
 			<channel_id>zTvMMoVYAA</channel_id>
 			<epg_id>2992</epg_id>
 			<icon_url>http://tvfor.pro/images/channels/trt_spor_x.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>beIN Sport 1 [TR]</caption>
-			<channel_id>JKLf3jd4fjJdj</channel_id>
-			<epg_id>2994</epg_id>
-			<icon_url>http://tvfor.pro/images/channels/bein-sports-1-qa-fr.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -4822,13 +4787,6 @@
 			<channel_id>OClAyughth</channel_id>
 			<epg_id>1509</epg_id>
 			<icon_url>http://tvfor.pro/images/channels/hokey.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>V Sport ULTRAHD</caption>
-			<channel_id>ViasatGolf</channel_id>
-			<epg_id>351</epg_id>
-			<icon_url>http://tvfor.pro/images/channels/v_sport__uhd.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -5108,6 +5066,48 @@
 			<channel_id>yubtnuiWfgj</channel_id>
 			<epg_id>2854</epg_id>
 			<icon_url>http://tvfor.pro/images/channels/go3_extra_14_.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>QArena HD</caption>
+			<channel_id>iTHigNANDi</channel_id>
+			<epg_id>1588</epg_id>
+			<icon_url>http://tvfor.pro/images/channels/q-arena.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>QFootball HD</caption>
+			<channel_id>vbxFc3bANM</channel_id>
+			<epg_id>3018</epg_id>
+			<icon_url>http://tvfor.pro/images/channels/q-football.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 1 HD [NL]</caption>
+			<channel_id>P475oJFLxd</channel_id>
+			<epg_id>3005</epg_id>
+			<icon_url>http://tvfor.pro/images/channels/zoggo_1.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 2 HD [NL]</caption>
+			<channel_id>b0YOLs0dGR</channel_id>
+			<epg_id>3006</epg_id>
+			<icon_url>http://tvfor.pro/images/channels/zoggo_2.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 6 HD [NL]</caption>
+			<channel_id>fLjrsampok</channel_id>
+			<epg_id>3010</epg_id>
+			<icon_url>http://tvfor.pro/images/channels/zoggo_6.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky Sports F1 UHD [UK]</caption>
+			<channel_id>VUVPtxIXRg</channel_id>
+			<epg_id>2833</epg_id>
+			<icon_url>http://tvfor.pro/images/channels/skysport_f1_uk.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 		</tv_channel>
 		<tv_channel>

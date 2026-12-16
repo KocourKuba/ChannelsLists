@@ -51,25 +51,25 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32806</id>
-			<caption>Video On Demand</caption>
+			<caption>Медиатека</caption>
 			<icon_url>plugin_file://icons/categories/vod.png</icon_url>
 			<special_group>##mediateka##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -587,6 +587,30 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>Звезда HD</caption>
+			<channel_id>zvezda-hd-orig</channel_id>
+			<epg_id>zvezda-hd-orig</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/b43d992b77264ae97752702b7592f0b6.png</icon_url>
+			<tv_category_id>1</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>5 Канал HD</caption>
+			<channel_id>5kanal-hd</channel_id>
+			<epg_id>5kanal-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/6bbf1a9a7e1199a55fc072ed9998e610.png</icon_url>
+			<tv_category_id>1</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия Культура HD</caption>
+			<channel_id>rossija-k-hd-orig</channel_id>
+			<epg_id>rossija-k-hd-orig</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/6088f90b087a554e0ae9b4578903ebcd.png</icon_url>
+			<tv_category_id>1</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Известия HD</caption>
 			<channel_id>izvestija-hd</channel_id>
 			<epg_id>izvestija-hd</epg_id>
@@ -803,6 +827,21 @@
 			<channel_id>polsat-news-pl-hd</channel_id>
 			<epg_id>polsat-news-pl-hd</epg_id>
 			<icon_url>https://af-play.com/storage/images/channel_logos/cf49361000865282043d5853d1ada7c8.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 24 HD</caption>
+			<channel_id>rossija24-hd</channel_id>
+			<epg_id>rossija24-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/b75cfde28c8b2f0cf2ac2d98d98ff2ef.png</icon_url>
+			<tv_category_id>2</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Москва 24 HD</caption>
+			<channel_id>moskva-24-hd</channel_id>
+			<epg_id>moskva-24-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/74a840e706e28ce18091bb4bbf03fdca.png</icon_url>
 			<tv_category_id>2</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -1526,15 +1565,6 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Ужасы HD</caption>
-			<channel_id>uzhasy-hd</channel_id>
-			<epg_id>uzhasy-hd</epg_id>
-			<tvg_id>uzhasy-hd</tvg_id>
-			<icon_url>https://af-play.com/storage/images/channel_logos/9609ac6219d45da43e2035aff24327ab.png</icon_url>
-			<tv_category_id>4</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Scream HD</caption>
 			<channel_id>scream-hd</channel_id>
 			<epg_id>scream-hd</epg_id>
@@ -2216,6 +2246,70 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>Kinojam 3 HD</caption>
+			<channel_id>kinojam3-hd</channel_id>
+			<epg_id>kinojam3-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/633b82a0d6e14462f1e3bd2b0193f62f.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>K1 HD</caption>
+			<channel_id>k1-hd-orig</channel_id>
+			<epg_id>k1-hd-orig</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/716e4cbe98e54cc6b4bfd808c802285f.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>9-1-1 HD</caption>
+			<channel_id>911-hd</channel_id>
+			<epg_id>911-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/5e9280a43725e0b7d80032f79606623e.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Классика Кино HD</caption>
+			<channel_id>classica-kino-hd</channel_id>
+			<epg_id>classica-kino-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/ac9c167bad131fddd48b2c7221da71ff.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Отчизна HD</caption>
+			<channel_id>otchysna-hd-orig</channel_id>
+			<epg_id>otchysna-hd-orig</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/c16b9d99c4aee58ac11f70f8deb92a2a.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Смотрим 100% Любовь HD</caption>
+			<channel_id>smotrym-100-lybov-hd-orig</channel_id>
+			<epg_id>smotrym-100-lybov-hd-orig</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/2c19d14210b9280d130cd8d834def322.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Смотрим 100% Классика HD</caption>
+			<channel_id>smotrym-100-classica-hd-orig</channel_id>
+			<epg_id>smotrym-100-classica-hd-orig</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/c2149b08e4b365d4031fcacd854b80da.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Смотрим 100% Мужское HD</caption>
+			<channel_id>smotrym-100-muzhskoe-hd-orig</channel_id>
+			<epg_id>smotrym-100-muzhskoe-hd-orig</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/0feef7a3167ffa8c0ad0c887a57655a1.png</icon_url>
+			<tv_category_id>4</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Детский Мир HD</caption>
 			<channel_id>detskij-mir-hd</channel_id>
 			<epg_id>detskij-mir-hd</epg_id>
@@ -2525,6 +2619,22 @@
 			<channel_id>nickjr-hd</channel_id>
 			<epg_id>nickjr-hd</epg_id>
 			<icon_url>https://af-play.com/storage/images/channel_logos/aff188092095d83727110642d415abf0.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>U Kids HD</caption>
+			<channel_id>u-kids-hd</channel_id>
+			<epg_id>u-kids-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/7c2823ccaab7986349a7566222cc2b00.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>2x2 HD</caption>
+			<channel_id>2x2-hd</channel_id>
+			<epg_id>2x2-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/0c4ddb61b0c839670ddc5046870470bd.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -3298,6 +3408,70 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>Океан HD</caption>
+			<channel_id>ocean-tv-hd</channel_id>
+			<epg_id>ocean-tv-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/fa109fb23217ff8998f14e86112997f5.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ключ HD</caption>
+			<channel_id>kljutch-hd</channel_id>
+			<epg_id>kljutch-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/196cf3ef0406e0a03acfc10efad41bf4.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Точка Отрыва HD</caption>
+			<channel_id>tochka-otryva-hd</channel_id>
+			<epg_id>tochka-otryva-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/29aa1691a749b4038d3c33c18244a80d.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Мужской HD</caption>
+			<channel_id>muzhskoj-hd</channel_id>
+			<epg_id>muzhskoj-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/a4105fe6e2c381391172d13a0ec27b8d.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Бери и Делай HD</caption>
+			<channel_id>beri-i-delay-hd-orig</channel_id>
+			<epg_id>beri-i-delay-hd-orig</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/71f2c89c95936e13d52207f060a846af.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Русская История HD</caption>
+			<channel_id>russkaja-istorija-hd</channel_id>
+			<epg_id>russkaja-istorija-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/2841a935777fa5f832183b3f360da5f8.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>365 Дней HD</caption>
+			<channel_id>365-dnej-hd</channel_id>
+			<epg_id>365-dnej-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/7a61d67553ec655c8f66b00bdb753305.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Кухня ТВ HD</caption>
+			<channel_id>kuxnya-tv-hd</channel_id>
+			<epg_id>kuxnya-tv-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/e44d980a72b3055a249702c0ba19cb53.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>1HD</caption>
 			<channel_id>1hd</channel_id>
 			<epg_id>1hd</epg_id>
@@ -3501,7 +3675,7 @@
 			<tv_category_id>7</tv_category_id>
 		</tv_channel>
 		<tv_channel>
-			<caption>MTV Hits</caption>
+			<caption>MTV Hits HD</caption>
 			<channel_id>mtv-hits</channel_id>
 			<epg_id>mtv-hits</epg_id>
 			<tvg_id>mtv-hits</tvg_id>
@@ -3554,14 +3728,6 @@
 			<epg_id>muzyka-pervogo-hd</epg_id>
 			<tvg_id>muzyka-pervogo-hd</tvg_id>
 			<icon_url>https://af-play.com/storage/images/channel_logos/af6161922e8c4240dc2666f83dc1af7a.png</icon_url>
-			<tv_category_id>7</tv_category_id>
-		</tv_channel>
-		<tv_channel>
-			<caption>Music Box Dance HD</caption>
-			<channel_id>music-box-dance-hd</channel_id>
-			<epg_id>music-box-dance-hd</epg_id>
-			<tvg_id>music-box-dance-hd</tvg_id>
-			<icon_url>https://af-play.com/storage/images/channel_logos/714686e5180cdf554102f588829e447c.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -3639,6 +3805,20 @@
 			<channel_id>atv-lv-hd</channel_id>
 			<epg_id>atv-lv-hd</epg_id>
 			<icon_url>https://af-play.com/storage/images/channel_logos/b27bf2f5ad834b350745eb6d823591aa.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Music Box Muzon HD</caption>
+			<channel_id>music-box-muzon-hd</channel_id>
+			<epg_id>music-box-muzon-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/80c4d0f7e0e989359dc6dfa39cd96cf4.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+		</tv_channel>
+		<tv_channel>
+			<caption>Music Box Classic HD</caption>
+			<channel_id>music-box-classic-hd</channel_id>
+			<epg_id>music-box-classic-hd</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/49f4c9d150e6dfb4feee866dabd76198.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 		</tv_channel>
 		<tv_channel>
@@ -4207,6 +4387,14 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>KHL HD</caption>
+			<channel_id>khl-tv-hd-orig</channel_id>
+			<epg_id>khl-tv-hd-orig</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/e0d26a7e1caedf2fe558b584e76d82ae.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Кино UHD</caption>
 			<channel_id>kino-uhd-4k</channel_id>
 			<epg_id>kino-uhd-4k</epg_id>
@@ -4405,11 +4593,11 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Blue Hustler HD</caption>
+			<caption>Соблазн HD</caption>
 			<channel_id>blue-hustler-hd</channel_id>
 			<epg_id>blue-hustler-hd</epg_id>
 			<tvg_id>blue-hustler-hd</tvg_id>
-			<icon_url>https://af-play.com/storage/images/channel_logos/da1626f6681d90db167ab368fe5efbf9.png</icon_url>
+			<icon_url>https://af-play.com/storage/images/channel_logos/4aad011cf99d5976fc15753e2a0a4918.png</icon_url>
 			<tv_category_id>10</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -4582,6 +4770,14 @@
 			<channel_id>erotic4</channel_id>
 			<epg_id>erotic4</epg_id>
 			<icon_url>https://af-play.com/storage/images/channel_logos/6e5a62dd3a1603747ac763a99f4652f1.png</icon_url>
+			<tv_category_id>10</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>FrenchLover</caption>
+			<channel_id>french-lover</channel_id>
+			<epg_id>french-lover</epg_id>
+			<icon_url>https://af-play.com/storage/images/channel_logos/272e0641dfd31dfdcaa59c10b36f6752.png</icon_url>
 			<tv_category_id>10</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>

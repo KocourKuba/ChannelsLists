@@ -70,26 +70,31 @@
 			<icon_url>plugin_file://icons/categories/33.png</icon_url>
 		</tv_category>
 		<tv_category>
+			<id>15</id>
+			<caption>Плюсовые (RU)</caption>
+			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+		</tv_category>
+		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32806</id>
-			<caption>Video On Demand</caption>
+			<caption>Медиатека</caption>
 			<icon_url>plugin_file://icons/categories/vod.png</icon_url>
 			<special_group>##mediateka##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -2091,6 +2096,14 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>РТР-Планета СНГ</caption>
+			<channel_id>bigteisti3/aa_2_5022</channel_id>
+			<epg_id>elb4189</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/region/rtr-planeta.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Время</caption>
 			<channel_id>bigteisti6/vremya</channel_id>
 			<epg_id>elb3389</epg_id>
@@ -2354,7 +2367,7 @@
 		<tv_channel>
 			<caption>Комедийное HD</caption>
 			<channel_id>bigteisti8/komediinoe</channel_id>
-			<epg_id>elb143</epg_id>
+			<epg_id>elb1781</epg_id>
 			<tvg_id>elb143</tvg_id>
 			<icon_url>https://p.rapidnas.org/img/logos/films/komedijnoe-hd.png</icon_url>
 			<tv_category_id>7</tv_category_id>
@@ -6922,15 +6935,6 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Мир баскетбола</caption>
-			<channel_id>bigteisti3/psi_mir_basketbola</channel_id>
-			<epg_id>elb284</epg_id>
-			<tvg_id>elb284</tvg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/sport/mir-basketbola.png</icon_url>
-			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Футбол HD</caption>
 			<channel_id>bigteisti8/FOOTBALL_HD</channel_id>
 			<epg_id>elb433</epg_id>
@@ -7404,15 +7408,6 @@
 			<epg_id>elb3781</epg_id>
 			<tvg_id>elb3781</tvg_id>
 			<icon_url>https://p.rapidnas.org/img/logos/DE/sky-sport-aus.png</icon_url>
-			<tv_category_id>12</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Мир баскетбола HD</caption>
-			<channel_id>bigteisti8/mir_basketbola_hd</channel_id>
-			<epg_id>elb284</epg_id>
-			<tvg_id>elb284</tvg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/sport/mir-basketbola.png</icon_url>
 			<tv_category_id>12</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8567,6 +8562,22 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>ViP Sport Betking Live 4</caption>
+			<channel_id>bigteisti6/aa_3_529</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/sport/vipsport.jpg</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ViP Sport Betking Live 5</caption>
+			<channel_id>bigteisti10/aa_3_648</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/sport/vipsport.jpg</icon_url>
+			<tv_category_id>12</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>MyZen 4K</caption>
 			<channel_id>bigteisti9/myzen_4k</channel_id>
 			<epg_id>elb2171</epg_id>
@@ -8626,24 +8637,6 @@
 			<epg_id>elb309</epg_id>
 			<tvg_id>elb309</tvg_id>
 			<icon_url>https://p.rapidnas.org/img/logos/uhd/nasha-sibir-4k.png</icon_url>
-			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Astro Sports UHD MY</caption>
-			<channel_id>bigteisti6/seriAl_UHD</channel_id>
-			<epg_id>elb857</epg_id>
-			<tvg_id>elb857</tvg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/4k/astro-supersport-uhd.png</icon_url>
-			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Кино UHD</caption>
-			<channel_id>bigteisti6/kino_UHD</channel_id>
-			<epg_id>elb1733</epg_id>
-			<tvg_id>elb1733</tvg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/uhd/kinouhd.png</icon_url>
 			<tv_category_id>13</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8747,24 +8740,6 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Sky Sports Main Event UHD UK</caption>
-			<channel_id>bigteisti20/08946944</channel_id>
-			<epg_id>elb2743</epg_id>
-			<tvg_id>elb2743</tvg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/sport/sky-sports-maine.png</icon_url>
-			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>HUB Premiere 2 UHD SG</caption>
-			<channel_id>bigteisti1/18946901</channel_id>
-			<epg_id>elb2237</epg_id>
-			<tvg_id>elb2237</tvg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/4k/hub-premier2-uhd.png</icon_url>
-			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>Diema Sport 3 UHD BG</caption>
 			<channel_id>bigteisti1/18946904</channel_id>
 			<epg_id>elb1300</epg_id>
@@ -8779,15 +8754,6 @@
 			<epg_id>elb1299</epg_id>
 			<tvg_id>elb1299</tvg_id>
 			<icon_url>https://p.rapidnas.org/img/logos/sport/diema-sport-2.png</icon_url>
-			<tv_category_id>13</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Sky Sport F1 UHD UK</caption>
-			<channel_id>bigteisti20/09946920</channel_id>
-			<epg_id>elb4568</epg_id>
-			<tvg_id>elb4568</tvg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/sport/sky-sports-f1-uhd-uk.png</icon_url>
 			<tv_category_id>13</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -9009,69 +8975,6 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>PORNBOX BRAZZERS (18+)</caption>
-			<channel_id>bigteisti10/aa_3_760</channel_id>
-			<epg_id>elb2244</epg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/XXX/18.png</icon_url>
-			<tv_category_id>14</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>PORNBOX CUM (18+)</caption>
-			<channel_id>bigteisti2/aa_2_684</channel_id>
-			<epg_id>elb2244</epg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/XXX/18.png</icon_url>
-			<tv_category_id>14</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>PORNBOX MASSAGE ROOMS (18+)</caption>
-			<channel_id>bigteisti3/aa_3_975</channel_id>
-			<epg_id>elb2244</epg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/XXX/18.png</icon_url>
-			<tv_category_id>14</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>PORNBOX MOM TEACH SEX (18+)</caption>
-			<channel_id>bigteisti8/aa_4_975</channel_id>
-			<epg_id>elb2244</epg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/XXX/18.png</icon_url>
-			<tv_category_id>14</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>PORNBOX LUBED (18+)</caption>
-			<channel_id>bigteisti9/aa_2_685</channel_id>
-			<epg_id>elb2244</epg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/XXX/18.png</icon_url>
-			<tv_category_id>14</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>PORNBOX HOT MIX (18+)</caption>
-			<channel_id>bigteisti10/aa_3_976</channel_id>
-			<epg_id>elb2244</epg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/XXX/18.png</icon_url>
-			<tv_category_id>14</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>PORNBOX FAMILY SWAP (18+)</caption>
-			<channel_id>bigteisti1/aa_4_976</channel_id>
-			<epg_id>elb2244</epg_id>
-			<icon_url>https://p.rapidnas.org/img/logos/XXX/18.png</icon_url>
-			<tv_category_id>14</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
 			<caption>AdultIPTV Big Ass (18+)</caption>
 			<channel_id>bigteisti2/aa_2_686</channel_id>
 			<epg_id>elb2244</epg_id>
@@ -9124,6 +9027,630 @@
 			<tv_category_id>14</tv_category_id>
 			<archive>3</archive>
 			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>НТВ +2</caption>
+			<channel_id>bigteisti2/NTVPLUS2</channel_id>
+			<epg_id>elb2287</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/ntv-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>НТВ +2 HD</caption>
+			<channel_id>bigteisti8/08946915</channel_id>
+			<epg_id>elb2287</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/ntv-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>НТВ +4</caption>
+			<channel_id>bigteisti2/NTVPLUS4</channel_id>
+			<epg_id>elb2289</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/ntv-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>НТВ +4 HD</caption>
+			<channel_id>bigteisti8/08946916</channel_id>
+			<epg_id>elb2289</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/ntv-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>НТВ +7</caption>
+			<channel_id>bigteisti2/NTVPLUS7</channel_id>
+			<epg_id>elb2290</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/ntv-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Первый канал +1</caption>
+			<channel_id>bigteisti2/PERVIYPLUS1</channel_id>
+			<epg_id>elb2381</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/pervy-pl1.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Первый канал +2</caption>
+			<channel_id>bigteisti2/PERVIYPLUS2</channel_id>
+			<epg_id>elb2382</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/pervy-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Первый канал +3</caption>
+			<channel_id>bigteisti2/PERVIYPLUS3</channel_id>
+			<epg_id>elb2383</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/pervy-pl3.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Первый канал +4</caption>
+			<channel_id>bigteisti2/PERVIYPLUS4</channel_id>
+			<epg_id>elb2384</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/pervy-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Первый канал +4 HD</caption>
+			<channel_id>bigteisti19/08946901</channel_id>
+			<epg_id>elb2384</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/pervy-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Первый канал +5</caption>
+			<channel_id>bigteisti2/PERVIYPLUS5</channel_id>
+			<epg_id>elb2385</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/pervy-pl5.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Первый канал +7</caption>
+			<channel_id>bigteisti2/PERVIYPLUS7</channel_id>
+			<epg_id>elb2387</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/pervy-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Первый канал +8</caption>
+			<channel_id>bigteisti2/PERVIYPLUS8</channel_id>
+			<epg_id>elb2388</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/pervy-pl8.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТВЦ +2</caption>
+			<channel_id>bigteisti1/08946905</channel_id>
+			<epg_id>elb3114</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/tvcentr-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТВЦ +4</caption>
+			<channel_id>bigteisti1/tvcenter_plus4</channel_id>
+			<epg_id>elb3115</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/tvcentr-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТВЦ +7</caption>
+			<channel_id>bigteisti6/08936902</channel_id>
+			<epg_id>elb3116</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/tvcentr-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Домашний +2</caption>
+			<channel_id>bigteisti1/domplus2</channel_id>
+			<epg_id>elb1330</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/domashny-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Домашний +4</caption>
+			<channel_id>bigteisti1/domplus4</channel_id>
+			<epg_id>elb1331</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/domashny-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Домашний +7</caption>
+			<channel_id>bigteisti6/domashniy_plus7</channel_id>
+			<epg_id>elb1332</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/domashny-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ю +2</caption>
+			<channel_id>bigteisti3/yu_plus_2</channel_id>
+			<epg_id>elb3466</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/yu-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ю +4</caption>
+			<channel_id>bigteisti3/yu_plus_4</channel_id>
+			<epg_id>elb3467</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/yu-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ю +7</caption>
+			<channel_id>bigteisti3/yu_plus_7</channel_id>
+			<epg_id>elb3468</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/yu-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятый канал +2</caption>
+			<channel_id>bigteisti2/FIVEPLUS2</channel_id>
+			<epg_id>elb730</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/5kanal-ru-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятый канал +7</caption>
+			<channel_id>bigteisti2/08936904</channel_id>
+			<epg_id>elb732</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/5kanal-ru-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Звезда +2</caption>
+			<channel_id>bigteisti2/ZVEZDAPLUS2</channel_id>
+			<epg_id>elb3515</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/zvezda-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Звезда +4</caption>
+			<channel_id>bigteisti2/zvezdaplus4</channel_id>
+			<epg_id>elb3516</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/zvezda-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Звезда +7</caption>
+			<channel_id>bigteisti6/08936901</channel_id>
+			<epg_id>elb3517</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/zvezda-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Мир +2</caption>
+			<channel_id>bigteisti2/08946901</channel_id>
+			<epg_id>elb2058</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/mir-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Мир +4</caption>
+			<channel_id>bigteisti2/08946902</channel_id>
+			<epg_id>elb2059</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/mir-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Мир +7</caption>
+			<channel_id>bigteisti2/08946903</channel_id>
+			<epg_id>elb2060</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/mir-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТВ3 +2</caption>
+			<channel_id>bigteisti1/08946904</channel_id>
+			<epg_id>elb3092</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/tv3-ru-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТВ3 +4</caption>
+			<channel_id>bigteisti1/tv3_plus4</channel_id>
+			<epg_id>elb3094</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/tv3-ru-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТВ3 +7</caption>
+			<channel_id>bigteisti6/tv3_plus7</channel_id>
+			<epg_id>elb3095</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/tv3-ru-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Рен ТВ +2</caption>
+			<channel_id>bigteisti6/ren_tv__plus2_</channel_id>
+			<epg_id>elb2543</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rentv-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Рен ТВ +4</caption>
+			<channel_id>bigteisti1/REN_TV_PLUS_4</channel_id>
+			<epg_id>elb2544</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rentv-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Рен ТВ +7</caption>
+			<channel_id>bigteisti1/REN_TV_PLUS_7</channel_id>
+			<epg_id>elb2545</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rentv-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +1</caption>
+			<channel_id>bigteisti6/rossiya_1__plus1_</channel_id>
+			<epg_id>elb2568</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl1.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +1 HD</caption>
+			<channel_id>bigteisti8/russia1_hd_pl1</channel_id>
+			<epg_id>elb2568</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl1.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +2</caption>
+			<channel_id>bigteisti6/rossiya_1__plus2_</channel_id>
+			<epg_id>elb2569</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +2 HD</caption>
+			<channel_id>bigteisti8/russia1_hd_pl2</channel_id>
+			<epg_id>elb2569</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +3</caption>
+			<channel_id>bigteisti6/rossiya_1__plus3_</channel_id>
+			<epg_id>elb2570</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl3.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +3 HD</caption>
+			<channel_id>bigteisti8/russia1_hd_pl3</channel_id>
+			<epg_id>elb2570</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl3.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +4</caption>
+			<channel_id>bigteisti6/rossiya_1__plus4_</channel_id>
+			<epg_id>elb2571</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +4 HD</caption>
+			<channel_id>bigteisti8/russia1_hd_pl4</channel_id>
+			<epg_id>elb2571</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +5</caption>
+			<channel_id>bigteisti6/rossiya_1__plus5_</channel_id>
+			<epg_id>elb2572</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl5.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +5 HD</caption>
+			<channel_id>bigteisti8/russia1_hd_pl5</channel_id>
+			<epg_id>elb2572</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl5.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +6</caption>
+			<channel_id>bigteisti6/rossiya_1__plus6_</channel_id>
+			<epg_id>elb2573</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl6.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +6 HD</caption>
+			<channel_id>bigteisti8/russia1_hd_pl6</channel_id>
+			<epg_id>elb2573</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl6.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +7</caption>
+			<channel_id>bigteisti6/rossiya_1__plus7_</channel_id>
+			<epg_id>elb2574</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +7 HD</caption>
+			<channel_id>bigteisti8/russia1_hd_pl7</channel_id>
+			<epg_id>elb2574</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +8</caption>
+			<channel_id>bigteisti6/rossiya_1__plus8_</channel_id>
+			<epg_id>elb2575</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl8.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +8 HD</caption>
+			<channel_id>bigteisti8/russia1_hd_pl8</channel_id>
+			<epg_id>elb2575</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl8.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Россия 1 +9</caption>
+			<channel_id>bigteisti6/rossiya_1__plus9_</channel_id>
+			<epg_id>elb2576</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/rossia1-pl9.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятница! +4</caption>
+			<channel_id>bigteisti2/PYATNIZZAPLUS4</channel_id>
+			<epg_id>elb2403</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/piatnica-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятница! +6</caption>
+			<channel_id>bigteisti2/PYATNIZZAPLUS6</channel_id>
+			<epg_id>elb2404</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/piatnica.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятница! +7</caption>
+			<channel_id>bigteisti6/friday_plus7</channel_id>
+			<epg_id>elb2404</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/piatnica-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>СТС +2</caption>
+			<channel_id>bigteisti2/08936905</channel_id>
+			<epg_id>elb2911</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/sts-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>СТС +4</caption>
+			<channel_id>bigteisti2/CTCPLUS4</channel_id>
+			<epg_id>elb2912</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/sts-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>СТС +7</caption>
+			<channel_id>bigteisti2/CTCPLUS7</channel_id>
+			<epg_id>elb2913</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/sts-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТНТ +2</caption>
+			<channel_id>bigteisti2/TNTPLUS2</channel_id>
+			<epg_id>elb3001</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/tnt-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТНТ +2 HD</caption>
+			<channel_id>bigteisti8/08946917</channel_id>
+			<epg_id>elb3001</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/tnt-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТНТ +4</caption>
+			<channel_id>bigteisti2/TNTPLUS4</channel_id>
+			<epg_id>elb3003</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/tnt-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТНТ +4 HD</caption>
+			<channel_id>bigteisti8/08946918</channel_id>
+			<epg_id>elb3003</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/tnt-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТНТ +7</caption>
+			<channel_id>bigteisti2/TNTPLUS7</channel_id>
+			<epg_id>elb3004</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/tnt-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТНТ +7 HD</caption>
+			<channel_id>bigteisti8/08946919</channel_id>
+			<epg_id>elb3004</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/show/tnt-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Че +2</caption>
+			<channel_id>bigteisti1/08946908</channel_id>
+			<epg_id>elb1156</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/che-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Че +4</caption>
+			<channel_id>bigteisti1/08946909</channel_id>
+			<epg_id>elb1157</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/che-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Че +7</caption>
+			<channel_id>bigteisti6/che_plus7</channel_id>
+			<epg_id>elb1158</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/che-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Суббота! +2</caption>
+			<channel_id>bigteisti1/08946902</channel_id>
+			<epg_id>elb2922</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/subbota-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Суббота! +4</caption>
+			<channel_id>bigteisti1/08946903</channel_id>
+			<epg_id>elb2923</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/subbota-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Суббота! +7</caption>
+			<channel_id>bigteisti6/super_plus7</channel_id>
+			<epg_id>elb2924</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/subbota-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТНТ4 +2</caption>
+			<channel_id>bigteisti1/08946906</channel_id>
+			<epg_id>elb3008</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/tnt4-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТНТ4 +4</caption>
+			<channel_id>bigteisti1/08946907</channel_id>
+			<epg_id>elb3009</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/tnt4-pl4.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ТНТ4 +7</caption>
+			<channel_id>bigteisti6/tnt4_plus7</channel_id>
+			<epg_id>elb3011</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/tnt4-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Карусель +7</caption>
+			<channel_id>bigteisti6/karusel_plus7</channel_id>
+			<epg_id>elb1683</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/karusel-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Солнце +7</caption>
+			<channel_id>bigteisti6/disney_plus7</channel_id>
+			<epg_id>elb2819</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/detskie/solnce.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Муз ТВ +7</caption>
+			<channel_id>bigteisti6/muztv_plus7</channel_id>
+			<epg_id>elb2161</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/efir/muztv-pl7.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Пятница! +2</caption>
+			<channel_id>bigteisti8/aa_2_5036</channel_id>
+			<epg_id>elb2401</epg_id>
+			<icon_url>https://p.rapidnas.org/img/logos/region/piatnica-pl2.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 	</tv_channels>
 </tv_info>

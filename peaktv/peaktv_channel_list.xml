@@ -56,19 +56,19 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -436,6 +436,14 @@
 			<channel_id>bigteisti2/PIATIY</channel_id>
 			<epg_id>elb346</epg_id>
 			<icon_url>http://peaktv.su/img/logos/efir/5kanal-ru.png</icon_url>
+			<tv_category_id>1</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>РТР-Планета СНГ</caption>
+			<channel_id>bigteisti3/aa_2_5022</channel_id>
+			<epg_id>elb4189</epg_id>
+			<icon_url>http://peaktv.su/img/logos/federal/PLANETARTR200.png</icon_url>
 			<tv_category_id>1</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -953,13 +961,6 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Ералаш</caption>
-			<channel_id>bigteisti10/08946985</channel_id>
-			<epg_id>Ералаш</epg_id>
-			<icon_url>http://peaktv.su/img/logos/detskie/eralash200.png</icon_url>
-			<tv_category_id>3</tv_category_id>
-		</tv_channel>
-		<tv_channel>
 			<caption>Cartoons Short</caption>
 			<channel_id>bigteisti20/8946908</channel_id>
 			<epg_id>elb596</epg_id>
@@ -1140,6 +1141,22 @@
 			<icon_url>http://peaktv.su/img/logos/detskie/TOOKU200.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>VHS-ка Детский HD</caption>
+			<channel_id>bigteisti3/aa_4_5016</channel_id>
+			<epg_id>elb4988</epg_id>
+			<icon_url>http://peaktv.su/img/logos/detskie/VHSKADETSKIY200.png</icon_url>
+			<tv_category_id>3</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TopoToon</caption>
+			<channel_id>bigteisti6/aa_4_5017</channel_id>
+			<epg_id>elb4989</epg_id>
+			<icon_url>http://peaktv.su/img/logos/detskie/TOPOTOON200.png</icon_url>
+			<tv_category_id>3</tv_category_id>
+			<archive>5</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Доверие</caption>
@@ -2461,6 +2478,22 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>НТВ Своя игра</caption>
+			<channel_id>bigteisti9/aa_4_5019</channel_id>
+			<epg_id>elb4991</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Celebrate/NTVSVOYAIGRA200.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>НТВ Следствие вели</caption>
+			<channel_id>bigteisti8/aa_4_5018</channel_id>
+			<epg_id>elb4990</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Celebrate/NTVSLEDVELI200.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Europa Plus HD</caption>
 			<channel_id>bigteisti9/EUROPAPLUS</channel_id>
 			<epg_id>elb57</epg_id>
@@ -3177,6 +3210,14 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>Impact TV Dance HD</caption>
+			<channel_id>bigteisti9/18946930</channel_id>
+			<epg_id>Impact TV Dance HD</epg_id>
+			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<tv_category_id>6</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Матч! ТВ</caption>
 			<channel_id>bigteisti6/mAtch_tv</channel_id>
 			<epg_id>elb267</epg_id>
@@ -3831,7 +3872,7 @@
 			<caption>Sport 5 HD IL</caption>
 			<channel_id>bigteisti3/SPORT_5_IL</channel_id>
 			<epg_id>elb4145</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/5sport.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/5SPORTIL200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3839,7 +3880,7 @@
 			<caption>Sport 5 Gold IL</caption>
 			<channel_id>bigteisti3/SPORT_5_GOLD_IL</channel_id>
 			<epg_id>elb4144</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/5gold.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/5SPORTGOLDIL200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3847,7 +3888,7 @@
 			<caption>Sport 5 Live IL</caption>
 			<channel_id>bigteisti3/SPORT_5_LIVE_IL</channel_id>
 			<epg_id>elb4146</epg_id>
-			<icon_url>http://peaktv.su/img/logos/baltic/filmzone-plus.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/5SPORTLIVEIL200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3908,7 +3949,7 @@
 			<caption>Setanta Sports 3 HD Georgia</caption>
 			<channel_id>bigteisti2/SETANTA_SPORTS_3_HD_GEORGIA</channel_id>
 			<epg_id>elb2665</epg_id>
-			<icon_url>https://epg.iptvx.one/picons/setanta3-ge.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/SETANTASPORTS3200.jpg</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3979,7 +4020,7 @@
 			<caption>TNT Sports 1 HD</caption>
 			<channel_id>bigteisti20/08946942</channel_id>
 			<epg_id>elb1085</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/bt-sport1.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/TNTSPORTS1200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -3987,7 +4028,7 @@
 			<caption>TNT Sports 2 HD</caption>
 			<channel_id>bigteisti20/08946943</channel_id>
 			<epg_id>elb1087</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/bt-sport2.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/TNTSPORTS2200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>5</archive>
 		</tv_channel>
@@ -3995,7 +4036,7 @@
 			<caption>TNT Sports 3 HD</caption>
 			<channel_id>bigteisti20/08946945</channel_id>
 			<epg_id>elb1088</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/bt-sport3.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/TNTSPORTS3200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4003,7 +4044,7 @@
 			<caption>TNT Sports 4 HD</caption>
 			<channel_id>bigteisti20/08946946</channel_id>
 			<epg_id>elb1089</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/bt-sport-espn.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/TNTSPORTS4200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4499,7 +4540,7 @@
 			<caption>Sport 5 Plus HD IL</caption>
 			<channel_id>bigteisti19/09946939</channel_id>
 			<epg_id>elb736</epg_id>
-			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/5SPORTPLUSIL200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4507,7 +4548,7 @@
 			<caption>Sport 5 Stars IL</caption>
 			<channel_id>bigteisti20/08946998</channel_id>
 			<epg_id>elb737</epg_id>
-			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/5SPORTSTARSIL200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4650,7 +4691,7 @@
 			<caption>Nova Sports 1 GR</caption>
 			<channel_id>bigteisti3/tau_303</channel_id>
 			<epg_id>Nova Sports 1 GR</epg_id>
-			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/NOVASPORT1HD200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4658,7 +4699,7 @@
 			<caption>Nova Sports 2 GR</caption>
 			<channel_id>bigteisti20/08946906</channel_id>
 			<epg_id>Nova Sports 2 GR</epg_id>
-			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/NOVASPORT2HD200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4778,7 +4819,7 @@
 			<caption>Go3 Sport 1 HD</caption>
 			<channel_id>bigteisti9/TV3_Sport_LT</channel_id>
 			<epg_id>elb3155</epg_id>
-			<icon_url>http://peaktv.su/img/logos/baltic/tvplay-sports.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/GO3SPORT1200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4786,7 +4827,7 @@
 			<caption>Go3 Sport 2 HD</caption>
 			<channel_id>bigteisti9/TV3_Sport_2_LT</channel_id>
 			<epg_id>elb3156</epg_id>
-			<icon_url>http://peaktv.su/img/logos/baltic/tvplay-sports-plus.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/GO3SPORT2200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4794,7 +4835,7 @@
 			<caption>Go3 Sport 3 HD</caption>
 			<channel_id>bigteisti9/08936901</channel_id>
 			<epg_id>elb3096</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/tv3-sport-3.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/GO3SPORT3200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>5</archive>
 		</tv_channel>
@@ -4802,7 +4843,7 @@
 			<caption>Go3 Sport 4 HD</caption>
 			<channel_id>bigteisti9/08936902</channel_id>
 			<epg_id>elb4715</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/tv3-sport-4.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/GO3SPORT4200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4810,7 +4851,7 @@
 			<caption>Go3 Sport Open HD</caption>
 			<channel_id>bigteisti9/tv3_sport_open_LT</channel_id>
 			<epg_id>elb3097</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/tv3-sport-open.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/GO3SPORTOPEN200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>5</archive>
 		</tv_channel>
@@ -4842,7 +4883,7 @@
 			<caption>SPORT TV 1 PT</caption>
 			<channel_id>bigteisti20/08946968</channel_id>
 			<epg_id>elb2876</epg_id>
-			<icon_url>https://epg.iptvx.one/picons/sporttv1-pt.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/SPORTTV1PT200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4850,7 +4891,7 @@
 			<caption>SPORT TV 2 PT</caption>
 			<channel_id>bigteisti20/08946969</channel_id>
 			<epg_id>elb2877</epg_id>
-			<icon_url>https://epg.iptvx.one/picons/sporttv2-pt.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/SPORTTV2PT200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4858,7 +4899,7 @@
 			<caption>SPORT TV 3 PT</caption>
 			<channel_id>bigteisti20/08946970</channel_id>
 			<epg_id>elb2878</epg_id>
-			<icon_url>https://epg.iptvx.one/picons/sporttv3-pt.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/SPORTTV3PT200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4866,7 +4907,7 @@
 			<caption>SPORT TV 4 PT</caption>
 			<channel_id>bigteisti20/08946971</channel_id>
 			<epg_id>elb2879</epg_id>
-			<icon_url>https://epg.iptvx.one/picons/sporttv4-pt.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/SPORTTV4PT200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4874,7 +4915,7 @@
 			<caption>SPORT TV 5 PT</caption>
 			<channel_id>bigteisti20/08946972</channel_id>
 			<epg_id>elb2880</epg_id>
-			<icon_url>https://epg.iptvx.one/picons/sporttv5-pt.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/SPORTTV5PT200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4884,6 +4925,7 @@
 			<epg_id>elb2736</epg_id>
 			<icon_url>http://peaktv.su/img/logos/sport/sky-sports-apl.png</icon_url>
 			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sky Sports Main Event</caption>
@@ -4923,6 +4965,7 @@
 			<epg_id>elb1145</epg_id>
 			<icon_url>http://peaktv.su/img/logos/sport/cbs-sports-network-us.png</icon_url>
 			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Sportsnet One US</caption>
@@ -4984,8 +5027,9 @@
 			<caption>Viaplay Vinter HD</caption>
 			<channel_id>bigteisti19/09946962</channel_id>
 			<epg_id>Viaplay Vinter HD</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/viasatsportvinter.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/viapleyvinter.png</icon_url>
 			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>Viasat Sport Premium HD</caption>
@@ -4999,7 +5043,7 @@
 			<caption>Viasat Sport Vinter HD</caption>
 			<channel_id>bigteisti20/09946925</channel_id>
 			<epg_id>Viasat Sport Vinter HD</epg_id>
-			<icon_url>http://peaktv.su/img/logos/sport/viapleyvinter.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/viasatsportvinter.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -5081,6 +5125,7 @@
 			<epg_id>elb2747</epg_id>
 			<icon_url>http://peaktv.su/img/logos/sport/sky-sports-tennis.png</icon_url>
 			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>LFC TV HD</caption>
@@ -5101,7 +5146,7 @@
 			<caption>TNT SPORTS ULTIMATE</caption>
 			<channel_id>bigteisti20/09946917</channel_id>
 			<epg_id>TNT SPORTS ULTIMATE</epg_id>
-			<icon_url>https://pixvid.org/images/2025/01/31/TNTSprtsU.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/sport/tntsportsultimate200.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>5</archive>
 		</tv_channel>
@@ -5290,6 +5335,366 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>BOX SR Sport HDR</caption>
+			<channel_id>bigteisti13/alpha_01</channel_id>
+			<epg_id>elb4971</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDR200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 1 Live HDR</caption>
+			<channel_id>bigteisti13/beta_2024</channel_id>
+			<epg_id>elb4972</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE1200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 2 Live HDR</caption>
+			<channel_id>bigteisti13/gamma_X</channel_id>
+			<epg_id>elb4973</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE2200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 3 Live HDR</caption>
+			<channel_id>bigteisti13/pq_Azure</channel_id>
+			<epg_id>elb4974</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE3200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 4 Live HDR</caption>
+			<channel_id>bigteisti13/omega_007</channel_id>
+			<epg_id>elb4975</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE4200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 5 Live HDR</caption>
+			<channel_id>bigteisti8/29946901</channel_id>
+			<epg_id>elb4976</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE5200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 6 Live HDR</caption>
+			<channel_id>bigteisti8/29946902</channel_id>
+			<epg_id>elb4977</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE6200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 7 Live HDR</caption>
+			<channel_id>bigteisti20/29946904</channel_id>
+			<epg_id>elb4978</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE7200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 8 Live HDR</caption>
+			<channel_id>bigteisti20/29946905</channel_id>
+			<epg_id>elb4979</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE8200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 9 Live HDR</caption>
+			<channel_id>bigteisti6/aa_2_5003</channel_id>
+			<epg_id>elb4982</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE9200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BOX SR Sport 10 Live HDR</caption>
+			<channel_id>bigteisti3/aa_2_5021</channel_id>
+			<epg_id>elb4983</epg_id>
+			<icon_url>http://peaktv.su/img/logos/box/BOXSRSPORT4KHDRLIVE10200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>KHL HD</caption>
+			<channel_id>bigteisti2/KHL</channel_id>
+			<epg_id>elb77</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/kxl.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Сила HD</caption>
+			<channel_id>bigteisti6/aa_2_5033</channel_id>
+			<epg_id>elb2686</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/SILARU200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>UFC FIGHT PASS HD</caption>
+			<channel_id>bigteisti9/aa_4_5013</channel_id>
+			<epg_id>UFC FIGHT PASS HD</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ufc_tv.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Старт Баскет HD</caption>
+			<channel_id>bigteisti9/18946917</channel_id>
+			<epg_id>elb4803</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/start-basket.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 1 HD Serbia</caption>
+			<channel_id>bigteisti3/aa_4_535</channel_id>
+			<epg_id>Arena Premium 1 HD Serbia</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ARENASPORTPR12200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 2 HD Serbia</caption>
+			<channel_id>bigteisti1/aa_4_704</channel_id>
+			<epg_id>Arena Premium 2 HD Serbia</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ARENASPORTPR22200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 3 HD Serbia</caption>
+			<channel_id>bigteisti1/aa_4_710</channel_id>
+			<epg_id>Arena Premium 3 HD Serbia</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ARENASPORTPR32200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 4 HD Serbia</caption>
+			<channel_id>bigteisti3/aa_4_849</channel_id>
+			<epg_id>Arena Premium 4 HD Serbia</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ARENASPORTPR42200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Arena Premium 5 HD Serbia</caption>
+			<channel_id>bigteisti19/08946949</channel_id>
+			<epg_id>Arena Premium 5 HD Serbia</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ARENASPORTPR52200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ViP Sport Betking Live 1 HD</caption>
+			<channel_id>bigteisti1/aa_2_617</channel_id>
+			<epg_id>ViP Sport Betking Live 1 HD</epg_id>
+			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ViP Sport Betking Live 2 HD</caption>
+			<channel_id>bigteisti2/aa_3_908</channel_id>
+			<epg_id>ViP Sport Betking Live 2 HD</epg_id>
+			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ViP Sport Betking Live 3 HD</caption>
+			<channel_id>bigteisti3/aa_1_5004</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ViP Sport Betking Live 4 HD</caption>
+			<channel_id>bigteisti6/aa_3_529</channel_id>
+			<epg_id>ViP Sport Betking Live 4 HD</epg_id>
+			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>ViP Sport Betking Live 5 HD</caption>
+			<channel_id>bigteisti10/aa_3_648</channel_id>
+			<epg_id>ViP Sport Betking Live 5 HD</epg_id>
+			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV World Cup 1982</caption>
+			<channel_id>bigteisti3/aa_1_5009</channel_id>
+			<epg_id>elb4896</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/worldcup1982.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV World Cup 1986</caption>
+			<channel_id>bigteisti3/aa_1_5010</channel_id>
+			<epg_id>elb4897</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/worldcup1986.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV World Cup 2026 HD</caption>
+			<channel_id>bigteisti3/aa_1_5013</channel_id>
+			<epg_id>elb4900</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/worldcup2026.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (England)</caption>
+			<channel_id>bigteisti3/aa_1_5015</channel_id>
+			<epg_id>elb4902</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/fifa+.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (French)</caption>
+			<channel_id>bigteisti3/aa_1_5018</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/fifa+.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (German)</caption>
+			<channel_id>bigteisti3/aa_1_5019</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/fifa+.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (Italy)</caption>
+			<channel_id>bigteisti13/aa_1_5020</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/fifa+.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (Hispan America)</caption>
+			<channel_id>bigteisti3/aa_1_5022</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/fifa+.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (Portugal)</caption>
+			<channel_id>bigteisti3/aa_1_5021</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/fifa+.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (Spain)</caption>
+			<channel_id>bigteisti3/aa_1_5016</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/fifa+.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ HD (USA)</caption>
+			<channel_id>bigteisti3/aa_1_5017</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/fifa+.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>FIFA+ Women HD</caption>
+			<channel_id>bigteisti3/aa_1_5023</channel_id>
+			<epg_id>elb2243</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/fifa+.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Top Barça HD</caption>
+			<channel_id>bigteisti3/aa_1_5024</channel_id>
+			<epg_id>elb4903</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/gol_classic.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>World Poker Tour US</caption>
+			<channel_id>bigteisti6/aa_2_5035</channel_id>
+			<epg_id>elb2237</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/WPT200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 1 NL</caption>
+			<channel_id>bigteisti3/aa_4_5020</channel_id>
+			<epg_id>Ziggo Sport 1 NL</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ZIGGOSPORT1200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 2 NL</caption>
+			<channel_id>bigteisti3/aa_4_5021</channel_id>
+			<epg_id>Ziggo Sport 2 NL</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ZIGGOSPORT2200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 3 NL</caption>
+			<channel_id>bigteisti3/aa_4_5022</channel_id>
+			<epg_id>Ziggo Sport 3 NL</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ZIGGOSPORT3200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 4 NL</caption>
+			<channel_id>bigteisti3/aa_4_5023</channel_id>
+			<epg_id>Ziggo Sport 4 NL</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ZIGGOSPORT4200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 5 NL</caption>
+			<channel_id>bigteisti3/aa_4_5024</channel_id>
+			<epg_id>Ziggo Sport 5 NL</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ZIGGOSPORT5200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Ziggo Sport 6 NL</caption>
+			<channel_id>bigteisti3/aa_4_5025</channel_id>
+			<epg_id>Ziggo Sport 6 NL</epg_id>
+			<icon_url>http://peaktv.su/img/logos/sport/ZIGGOSPORT6200.png</icon_url>
+			<tv_category_id>7</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Время</caption>
 			<channel_id>bigteisti6/vremya</channel_id>
 			<epg_id>elb3389</epg_id>
@@ -5469,7 +5874,7 @@
 			<caption>Киноджем 1 HD</caption>
 			<channel_id>bigteisti2/KINOJAM1</channel_id>
 			<epg_id>elb4883</epg_id>
-			<icon_url>http://peaktv.su/img/logos/films/kinojam1.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/kino/KINOJAM12200.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -5477,7 +5882,7 @@
 			<caption>Киноджем 2 HD</caption>
 			<channel_id>bigteisti9/KINOJAM2</channel_id>
 			<epg_id>elb4884</epg_id>
-			<icon_url>http://peaktv.su/img/logos/films/kinojam2.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/kino/KINOJAM22200.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>5</archive>
 		</tv_channel>
@@ -6421,6 +6826,22 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>Киноджем 3 HD</caption>
+			<channel_id>bigteisti2/aa_4_5015</channel_id>
+			<epg_id>elb4987</epg_id>
+			<icon_url>http://peaktv.su/img/logos/kino/KINOJAM3200.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Кинокнига HD</caption>
+			<channel_id>bigteisti1/aa_4_5014</channel_id>
+			<epg_id>elb4986</epg_id>
+			<icon_url>http://peaktv.su/img/logos/kino/KINOKNIGA2200.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>5</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>MM Walt Disney HD</caption>
 			<channel_id>bigteisti13/minimax_walt_disney</channel_id>
 			<epg_id>elb506</epg_id>
@@ -7104,7 +7525,7 @@
 			<caption>MM Live Planet HD</caption>
 			<channel_id>bigteisti13/minimax_live_planet</channel_id>
 			<epg_id>elb488</epg_id>
-			<icon_url>http://peaktv.su/img/logos/minimax/1008.png</icon_url>
+			<icon_url>http://peaktv.su/img/logos/minimax/MINIMAXLIVEPLANET200.png</icon_url>
 			<tv_category_id>9</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -8767,6 +9188,22 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>Velilla TV Балабол HD</caption>
+			<channel_id>bigteisti6/aa_2_5001</channel_id>
+			<epg_id>elb4980</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/balabol.png</icon_url>
+			<tv_category_id>9</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV Friends/Друзья HD</caption>
+			<channel_id>bigteisti1/aa_1_5006</channel_id>
+			<epg_id>Velilla TV Friends/Друзья HD</epg_id>
+			<icon_url>http://peaktv.su/img/logos/Velilla/velillatvfriends.png</icon_url>
+			<tv_category_id>9</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>Dorcel TV</caption>
 			<channel_id>bigteisti1/Dorcelggfgd5tyk</channel_id>
 			<epg_id>elb1339</epg_id>
@@ -9079,6 +9516,33 @@
 			<channel_id>bigteisti3/aa_1_5008</channel_id>
 			<epg_id>elb4573</epg_id>
 			<icon_url>http://peaktv.su/img/logos/VelillaAdult/adultsexartuhd.png</icon_url>
+			<tv_category_id>11</tv_category_id>
+			<archive>3</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV Milfy HD</caption>
+			<channel_id>bigteisti10/aa_3_5021</channel_id>
+			<epg_id>elb2237</epg_id>
+			<icon_url>http://peaktv.su/img/logos/VelillaAdult/adultmilf.png</icon_url>
+			<tv_category_id>11</tv_category_id>
+			<archive>3</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV Deeper HD</caption>
+			<channel_id>bigteisti1/aa_1_5007</channel_id>
+			<epg_id>Velilla TV Deeper HD</epg_id>
+			<icon_url>http://peaktv.su/img/logos/VelillaAdult/adultdeeper.png</icon_url>
+			<tv_category_id>11</tv_category_id>
+			<archive>3</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Velilla TV Vixen HD</caption>
+			<channel_id>bigteisti1/aa_3_5022</channel_id>
+			<epg_id>elb2237</epg_id>
+			<icon_url>http://peaktv.su/img/logos/VelillaAdult/adultvixen.png</icon_url>
 			<tv_category_id>11</tv_category_id>
 			<archive>3</archive>
 			<protected>1</protected>

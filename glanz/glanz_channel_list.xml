@@ -51,25 +51,25 @@
 		</tv_category>
 		<tv_category>
 			<id>32798</id>
-			<caption>Favorites</caption>
+			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32806</id>
-			<caption>Video On Demand</caption>
+			<caption>Медиатека</caption>
 			<icon_url>plugin_file://icons/categories/vod.png</icon_url>
 			<special_group>##mediateka##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32807</id>
-			<caption>All Channels</caption>
+			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
 			<special_group>##all_channels##</special_group>
 		</tv_category>
 		<tv_category>
 			<id>32808</id>
-			<caption>History</caption>
+			<caption>История</caption>
 			<icon_url>plugin_file://icons/categories/history.png</icon_url>
 			<special_group>##playback_history_tv_group##</special_group>
 		</tv_category>
@@ -1172,7 +1172,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Catastrophe HD</caption>
+			<caption>BCU Catastrophe HDR</caption>
 			<channel_id>5577</channel_id>
 			<int_id>882</int_id>
 			<epg_id>bcu-catastrophe</epg_id>
@@ -1192,7 +1192,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Cinema+ HD</caption>
+			<caption>BCU Cinema+ HDR</caption>
 			<channel_id>6536</channel_id>
 			<int_id>884</int_id>
 			<epg_id>bcu-cinemaplus</epg_id>
@@ -1212,7 +1212,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Criminal HD</caption>
+			<caption>BCU Criminal HDR</caption>
 			<channel_id>3871</channel_id>
 			<int_id>942</int_id>
 			<epg_id>bcu-criminal</epg_id>
@@ -1242,7 +1242,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU History HD</caption>
+			<caption>BCU History HDR</caption>
 			<channel_id>8129</channel_id>
 			<int_id>888</int_id>
 			<epg_id>bcu-history</epg_id>
@@ -1262,7 +1262,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Kids+ HD</caption>
+			<caption>BCU Kids+ HDR</caption>
 			<channel_id>6398</channel_id>
 			<int_id>890</int_id>
 			<epg_id>bcu-kids-plus</epg_id>
@@ -1272,7 +1272,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Kinorating HD</caption>
+			<caption>BCU Kinorating HDR</caption>
 			<channel_id>2071</channel_id>
 			<int_id>891</int_id>
 			<epg_id>bcu-kinorating</epg_id>
@@ -1372,7 +1372,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Romantic HD</caption>
+			<caption>BCU Romantic HDR</caption>
 			<channel_id>8010</channel_id>
 			<int_id>894</int_id>
 			<epg_id>bcu-romantic</epg_id>
@@ -1392,7 +1392,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Russian HD</caption>
+			<caption>BCU Russian HDR</caption>
 			<channel_id>4165</channel_id>
 			<int_id>895</int_id>
 			<epg_id>bcu-russian</epg_id>
@@ -1422,7 +1422,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU VHS HD</caption>
+			<caption>BCU VHS HDR</caption>
 			<channel_id>3239</channel_id>
 			<int_id>896</int_id>
 			<epg_id>bcu-vhs</epg_id>
@@ -1442,17 +1442,17 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU СССР HD</caption>
+			<caption>BCU Fantasy HDR</caption>
 			<channel_id>9118</channel_id>
 			<int_id>880</int_id>
-			<epg_id>bcu-sssr</epg_id>
-			<tvg_id>bcu-sssr</tvg_id>
+			<epg_id>bcu-fantasy-hdr</epg_id>
+			<tvg_id>bcu-fantasy-hdr</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/9118.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Сваты HD</caption>
+			<caption>BCU Сваты HDR</caption>
 			<channel_id>2307</channel_id>
 			<int_id>931</int_id>
 			<epg_id>bcu-svaty</epg_id>
@@ -1663,11 +1663,11 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Cosmo HD</caption>
+			<caption>BCU Family HDR</caption>
 			<channel_id>3559</channel_id>
 			<int_id>1036</int_id>
-			<epg_id>bcu-cosmo</epg_id>
-			<tvg_id>bcu-cosmo</tvg_id>
+			<epg_id>bcu-family-hdr</epg_id>
+			<tvg_id>bcu-family-hdr</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/3559.png</icon_url>
 			<tv_category_id>3</tv_category_id>
 			<archive>14</archive>
@@ -5680,7 +5680,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Plan_B HD</caption>
+			<caption>Plan B HD</caption>
 			<channel_id>2429</channel_id>
 			<int_id>1030</int_id>
 			<epg_id>plan-b</epg_id>
@@ -6189,7 +6189,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Уникум HD</caption>
+			<caption>Детский HD</caption>
 			<channel_id>5438</channel_id>
 			<int_id>303</int_id>
 			<epg_id>detsky</epg_id>
@@ -6379,11 +6379,11 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Baby TV</caption>
+			<caption>Baby Time</caption>
 			<channel_id>7114</channel_id>
 			<int_id>326</int_id>
-			<epg_id>baby-tv</epg_id>
-			<tvg_id>baby-tv</tvg_id>
+			<epg_id>baby-time</epg_id>
+			<tvg_id>baby-time</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/7114.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>14</archive>
@@ -8464,11 +8464,11 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Конный мир HD</caption>
+			<caption>Легенда</caption>
 			<channel_id>8609</channel_id>
 			<int_id>478</int_id>
-			<epg_id>konny-mir</epg_id>
-			<tvg_id>konny-mir</tvg_id>
+			<epg_id>legenda</epg_id>
+			<tvg_id>legenda</tvg_id>
 			<icon_url>http://pl.ottg.app/icon/8609.png</icon_url>
 			<tv_category_id>7</tv_category_id>
 			<archive>14</archive>
@@ -9490,7 +9490,7 @@
 			<archive>14</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Megogo Live HD UA</caption>
+			<caption>Megogo Music HD UA</caption>
 			<channel_id>5642</channel_id>
 			<int_id>1048</int_id>
 			<epg_id>megogo-live</epg_id>
