@@ -81,6 +81,12 @@
 			<special_group>##favorites##</special_group>
 		</tv_category>
 		<tv_category>
+			<id>32806</id>
+			<caption>Медиатека</caption>
+			<icon_url>plugin_file://icons/categories/vod.png</icon_url>
+			<special_group>##mediateka##</special_group>
+		</tv_category>
+		<tv_category>
 			<id>32807</id>
 			<caption>Все каналы</caption>
 			<icon_url>plugin_file://icons/categories/all.png</icon_url>
@@ -1135,7 +1141,7 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TV 21</caption>
+			<caption>TV21</caption>
 			<channel_id>ch469</channel_id>
 			<epg_id>ch469</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/469.png</icon_url>
@@ -1511,14 +1517,6 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>BCU Family HDR</caption>
-			<channel_id>ch1026</channel_id>
-			<epg_id>ch1026</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/1026.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>BCU Criminal HDR</caption>
 			<channel_id>ch827</channel_id>
 			<epg_id>ch827</epg_id>
@@ -1527,10 +1525,26 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>BCU Family HDR</caption>
+			<channel_id>ch1026</channel_id>
+			<epg_id>ch1026</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/1026.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>BCU Fantastic HD</caption>
 			<channel_id>ch773</channel_id>
 			<epg_id>ch773</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/773.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>BCU Fantasy HDR</caption>
+			<channel_id>ch789</channel_id>
+			<epg_id>ch789</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/789.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -1707,14 +1721,6 @@
 			<channel_id>ch781</channel_id>
 			<epg_id>ch781</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/781.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>BCU Fantasy HDR</caption>
-			<channel_id>ch789</channel_id>
-			<epg_id>ch789</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/789.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -2300,74 +2306,11 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>КВС СуперВселенная HD</caption>
-			<channel_id>ch2837</channel_id>
-			<epg_id>ch2837</epg_id>
-			<tvg_id>ch2837</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2837.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС Comedy World HD</caption>
-			<channel_id>ch2831</channel_id>
-			<epg_id>ch2831</epg_id>
-			<tvg_id>ch2831</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2831.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС МультиЛенд HD</caption>
-			<channel_id>ch2832</channel_id>
-			<epg_id>ch2832</epg_id>
-			<tvg_id>ch2832</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2832.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>KBC-Fantastic HD</caption>
-			<channel_id>ch2840</channel_id>
-			<epg_id>ch2840</epg_id>
-			<tvg_id>ch2840</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2840.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС История HD</caption>
-			<channel_id>ch2839</channel_id>
-			<epg_id>ch2839</epg_id>
-			<tvg_id>ch2839</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2839.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>KBC MusKino HD</caption>
 			<channel_id>ch2846</channel_id>
 			<epg_id>ch2846</epg_id>
 			<tvg_id>ch2846</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2846.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС NewFilm HD</caption>
-			<channel_id>ch2842</channel_id>
-			<epg_id>ch2842</epg_id>
-			<tvg_id>ch2842</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2842.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС Комедия РУ HD</caption>
-			<channel_id>ch2833</channel_id>
-			<epg_id>ch2833</epg_id>
-			<tvg_id>ch2833</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2833.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -2381,29 +2324,11 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>KBC-Аниме HD</caption>
-			<channel_id>ch2838</channel_id>
-			<epg_id>ch2838</epg_id>
-			<tvg_id>ch2838</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2838.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>KBC В.О.В HD</caption>
 			<channel_id>ch2834</channel_id>
 			<epg_id>ch2834</epg_id>
 			<tvg_id>ch2834</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2834.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС Вестерн HD</caption>
-			<channel_id>ch2844</channel_id>
-			<epg_id>ch2844</epg_id>
-			<tvg_id>ch2844</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2844.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -2417,6 +2342,24 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>KBC-Fantastic HD</caption>
+			<channel_id>ch2840</channel_id>
+			<epg_id>ch2840</epg_id>
+			<tvg_id>ch2840</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2840.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>KBC-Аниме HD</caption>
+			<channel_id>ch2838</channel_id>
+			<epg_id>ch2838</epg_id>
+			<tvg_id>ch2838</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2838.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>KBC-ГАЙ Ritchie and Tarantino HD</caption>
 			<channel_id>ch2841</channel_id>
 			<epg_id>ch2841</epg_id>
@@ -2426,65 +2369,11 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>КВС Гоблин HD</caption>
-			<channel_id>ch2843</channel_id>
-			<epg_id>ch2843</epg_id>
-			<tvg_id>ch2843</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2843.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС Драма HD</caption>
-			<channel_id>ch2828</channel_id>
-			<epg_id>ch2828</epg_id>
-			<tvg_id>ch2828</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2828.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС Ужасы HD</caption>
-			<channel_id>ch2826</channel_id>
-			<epg_id>ch2826</epg_id>
-			<tvg_id>ch2826</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2826.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
 			<caption>KBC-Легендарное HD</caption>
 			<channel_id>ch2825</channel_id>
 			<epg_id>ch2825</epg_id>
 			<tvg_id>ch2825</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/2825.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС Спорт Микс HD</caption>
-			<channel_id>ch2848</channel_id>
-			<epg_id>ch2848</epg_id>
-			<tvg_id>ch2848</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2848.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС СССР HD</caption>
-			<channel_id>ch2835</channel_id>
-			<epg_id>ch2835</epg_id>
-			<tvg_id>ch2835</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2835.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>КВС Под Прикрытием HD</caption>
-			<channel_id>ch2836</channel_id>
-			<epg_id>ch2836</epg_id>
-			<tvg_id>ch2836</tvg_id>
-			<icon_url>http://hls.gd/images/chIcons/2836.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -2927,6 +2816,13 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>MM Holidays HD</caption>
+			<channel_id>ch1825</channel_id>
+			<epg_id>ch1825</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/1825.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+		</tv_channel>
+		<tv_channel>
 			<caption>MM Love HD</caption>
 			<channel_id>ch1215</channel_id>
 			<epg_id>ch1215</epg_id>
@@ -2999,6 +2895,14 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>MM USSR Драма HD</caption>
+			<channel_id>ch1227</channel_id>
+			<epg_id>ch1227</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/1227.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>3</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>MM USSR Комедия HD</caption>
 			<channel_id>ch1224</channel_id>
 			<epg_id>ch1224</epg_id>
@@ -3011,14 +2915,6 @@
 			<channel_id>ch1269</channel_id>
 			<epg_id>ch1269</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/1269.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>3</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>MM USSR Драма HD</caption>
-			<channel_id>ch1227</channel_id>
-			<epg_id>ch1227</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/1227.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>3</archive>
 		</tv_channel>
@@ -4226,6 +4122,14 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM Advent HD</caption>
+			<channel_id>ch4043</channel_id>
+			<epg_id>ch4043</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4043.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM Agatha HD</caption>
 			<channel_id>ch3701</channel_id>
 			<epg_id>ch3701</epg_id>
@@ -4253,6 +4157,14 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM Big Money HD</caption>
+			<channel_id>ch4172</channel_id>
+			<epg_id>ch4172</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4172.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM Bigbang HD</caption>
 			<channel_id>ch3900</channel_id>
 			<epg_id>ch3900</epg_id>
@@ -4276,6 +4188,14 @@
 			<epg_id>ch4028</epg_id>
 			<tvg_id>ch4028</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4028.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM ChinaDrama HD</caption>
+			<channel_id>ch4281</channel_id>
+			<epg_id>ch4281</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4281.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -4316,11 +4236,27 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM CrimMind HD</caption>
+			<channel_id>ch4303</channel_id>
+			<epg_id>ch4303</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4303.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM Crime24 HD</caption>
 			<channel_id>ch3852</channel_id>
 			<epg_id>ch3852</epg_id>
 			<tvg_id>ch3852</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3852.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM CrimeEmpire HD</caption>
+			<channel_id>ch4279</channel_id>
+			<epg_id>ch4279</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4279.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -4357,6 +4293,14 @@
 			<epg_id>ch3926</epg_id>
 			<tvg_id>ch3926</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3926.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM HP HD</caption>
+			<channel_id>ch4298</channel_id>
+			<epg_id>ch4298</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4298.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -4415,6 +4359,14 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM New Year HD</caption>
+			<channel_id>ch3840</channel_id>
+			<epg_id>ch3840</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/3840.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM NewMovie HD</caption>
 			<channel_id>ch3433</channel_id>
 			<epg_id>ch3433</epg_id>
@@ -4442,6 +4394,22 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM RuAdvent HD</caption>
+			<channel_id>ch4042</channel_id>
+			<epg_id>ch4042</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4042.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RuBio HD</caption>
+			<channel_id>ch4291</channel_id>
+			<epg_id>ch4291</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4291.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM RuComedy HD</caption>
 			<channel_id>ch4037</channel_id>
 			<epg_id>ch4037</epg_id>
@@ -4456,6 +4424,14 @@
 			<epg_id>ch4049</epg_id>
 			<tvg_id>ch4049</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4049.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM RuFamily HD</caption>
+			<channel_id>ch4040</channel_id>
+			<epg_id>ch4040</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4040.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -4532,6 +4508,38 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM WorldBio HD</caption>
+			<channel_id>ch4284</channel_id>
+			<epg_id>ch4284</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4284.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Альбукерке HD</caption>
+			<channel_id>ch4052</channel_id>
+			<epg_id>ch4052</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4052.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Бенефис HD</caption>
+			<channel_id>ch4198</channel_id>
+			<epg_id>ch4198</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4198.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM БинТВ HD</caption>
+			<channel_id>ch4184</channel_id>
+			<epg_id>ch4184</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4184.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM Братва HD</caption>
 			<channel_id>ch4160</channel_id>
 			<epg_id>ch4160</epg_id>
@@ -4566,11 +4574,27 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM ДизельШоу HD</caption>
+			<channel_id>ch4297</channel_id>
+			<epg_id>ch4297</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4297.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM Доктор Кто HD</caption>
 			<channel_id>ch4029</channel_id>
 			<epg_id>ch4029</epg_id>
 			<tvg_id>ch4029</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/4029.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Дочки HD</caption>
+			<channel_id>ch4094</channel_id>
+			<epg_id>ch4094</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4094.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -4584,6 +4608,14 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM Интрига HD</caption>
+			<channel_id>ch4176</channel_id>
+			<epg_id>ch4176</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4176.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM Кино СССР HD</caption>
 			<channel_id>ch4156</channel_id>
 			<epg_id>ch4156</epg_id>
@@ -4593,10 +4625,50 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM Кухня HD</caption>
+			<channel_id>ch4102</channel_id>
+			<epg_id>ch4102</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4102.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Маньяк HD</caption>
+			<channel_id>ch4255</channel_id>
+			<epg_id>ch4255</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4255.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мурка-ТВ HD</caption>
+			<channel_id>ch4162</channel_id>
+			<epg_id>ch4162</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4162.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мусагалиев HD</caption>
+			<channel_id>ch4104</channel_id>
+			<epg_id>ch4104</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4104.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM НЛС-ТВ HD</caption>
 			<channel_id>ch4167</channel_id>
 			<epg_id>ch4167</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/4167.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Опера HD</caption>
+			<channel_id>ch4177</channel_id>
+			<epg_id>ch4177</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4177.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -4619,6 +4691,14 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM СМЕРШ-ТВ HD</caption>
+			<channel_id>ch4164</channel_id>
+			<epg_id>ch4164</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4164.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM Симпсоны HD</caption>
 			<channel_id>ch4105</channel_id>
 			<epg_id>ch4105</epg_id>
@@ -4628,11 +4708,43 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
+			<caption>TEAM Ситком ТВ HD</caption>
+			<channel_id>ch4197</channel_id>
+			<epg_id>ch4197</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4197.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
 			<caption>TEAM След</caption>
 			<channel_id>ch3392</channel_id>
 			<epg_id>ch3392</epg_id>
 			<tvg_id>ch3392</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3392.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Универ HD</caption>
+			<channel_id>ch4153</channel_id>
+			<epg_id>ch4153</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4153.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Фонари HD</caption>
+			<channel_id>ch4178</channel_id>
+			<epg_id>ch4178</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4178.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Хитком HD</caption>
+			<channel_id>ch4261</channel_id>
+			<epg_id>ch4261</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4261.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -4668,6 +4780,14 @@
 			<epg_id>ch3903</epg_id>
 			<tvg_id>ch3903</tvg_id>
 			<icon_url>http://hls.gd/images/chIcons/3903.png</icon_url>
+			<tv_category_id>5</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM в России HD</caption>
+			<channel_id>ch4280</channel_id>
+			<epg_id>ch4280</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4280.png</icon_url>
 			<tv_category_id>5</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -5464,204 +5584,121 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Мусагалиев HD</caption>
-			<channel_id>ch4104</channel_id>
-			<epg_id>ch4104</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4104.png</icon_url>
+			<caption>КВС Comedy World HD</caption>
+			<channel_id>ch2831</channel_id>
+			<epg_id>ch2831</epg_id>
+			<tvg_id>ch2831</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2831.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Кухня HD</caption>
-			<channel_id>ch4102</channel_id>
-			<epg_id>ch4102</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4102.png</icon_url>
+			<caption>КВС NewFilm HD</caption>
+			<channel_id>ch2842</channel_id>
+			<epg_id>ch2842</epg_id>
+			<tvg_id>ch2842</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2842.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Дочки HD</caption>
-			<channel_id>ch4094</channel_id>
-			<epg_id>ch4094</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4094.png</icon_url>
+			<caption>КВС Вестерн HD</caption>
+			<channel_id>ch2844</channel_id>
+			<epg_id>ch2844</epg_id>
+			<tvg_id>ch2844</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2844.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Альбукерке HD</caption>
-			<channel_id>ch4052</channel_id>
-			<epg_id>ch4052</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4052.png</icon_url>
+			<caption>КВС Гоблин HD</caption>
+			<channel_id>ch2843</channel_id>
+			<epg_id>ch2843</epg_id>
+			<tvg_id>ch2843</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2843.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Мурка-ТВ HD</caption>
-			<channel_id>ch4162</channel_id>
-			<epg_id>ch4162</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4162.png</icon_url>
+			<caption>КВС Драма HD</caption>
+			<channel_id>ch2828</channel_id>
+			<epg_id>ch2828</epg_id>
+			<tvg_id>ch2828</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2828.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM СМЕРШ-ТВ HD</caption>
-			<channel_id>ch4164</channel_id>
-			<epg_id>ch4164</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4164.png</icon_url>
+			<caption>КВС История HD</caption>
+			<channel_id>ch2839</channel_id>
+			<epg_id>ch2839</epg_id>
+			<tvg_id>ch2839</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2839.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Универ HD</caption>
-			<channel_id>ch4153</channel_id>
-			<epg_id>ch4153</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4153.png</icon_url>
+			<caption>КВС Комедия РУ HD</caption>
+			<channel_id>ch2833</channel_id>
+			<epg_id>ch2833</epg_id>
+			<tvg_id>ch2833</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2833.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Big Money HD</caption>
-			<channel_id>ch4172</channel_id>
-			<epg_id>ch4172</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4172.png</icon_url>
+			<caption>КВС МультиЛенд HD</caption>
+			<channel_id>ch2832</channel_id>
+			<epg_id>ch2832</epg_id>
+			<tvg_id>ch2832</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2832.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Интрига HD</caption>
-			<channel_id>ch4176</channel_id>
-			<epg_id>ch4176</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4176.png</icon_url>
+			<caption>КВС Под Прикрытием HD</caption>
+			<channel_id>ch2836</channel_id>
+			<epg_id>ch2836</epg_id>
+			<tvg_id>ch2836</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2836.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Опера HD</caption>
-			<channel_id>ch4177</channel_id>
-			<epg_id>ch4177</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4177.png</icon_url>
+			<caption>КВС СССР HD</caption>
+			<channel_id>ch2835</channel_id>
+			<epg_id>ch2835</epg_id>
+			<tvg_id>ch2835</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2835.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM Фонари HD</caption>
-			<channel_id>ch4178</channel_id>
-			<epg_id>ch4178</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4178.png</icon_url>
+			<caption>КВС Спорт Микс HD</caption>
+			<channel_id>ch2848</channel_id>
+			<epg_id>ch2848</epg_id>
+			<tvg_id>ch2848</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2848.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM БинТВ HD</caption>
-			<channel_id>ch4184</channel_id>
-			<epg_id>ch4184</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4184.png</icon_url>
+			<caption>КВС СуперВселенная HD</caption>
+			<channel_id>ch2837</channel_id>
+			<epg_id>ch2837</epg_id>
+			<tvg_id>ch2837</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2837.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>TEAM New Year HD</caption>
-			<channel_id>ch3840</channel_id>
-			<epg_id>ch3840</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/3840.png</icon_url>
+			<caption>КВС Ужасы HD</caption>
+			<channel_id>ch2826</channel_id>
+			<epg_id>ch2826</epg_id>
+			<tvg_id>ch2826</tvg_id>
+			<icon_url>http://hls.gd/images/chIcons/2826.png</icon_url>
 			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM в России HD</caption>
-			<channel_id>ch4280</channel_id>
-			<epg_id>ch4280</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4280.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM ДизельШоу HD</caption>
-			<channel_id>ch4297</channel_id>
-			<epg_id>ch4297</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4297.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM Бенефис HD</caption>
-			<channel_id>ch4198</channel_id>
-			<epg_id>ch4198</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4198.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM RuFamily HD</caption>
-			<channel_id>ch4040</channel_id>
-			<epg_id>ch4040</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4040.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM RuAdvent HD</caption>
-			<channel_id>ch4042</channel_id>
-			<epg_id>ch4042</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4042.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM Advent HD</caption>
-			<channel_id>ch4043</channel_id>
-			<epg_id>ch4043</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4043.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM Ситком ТВ HD</caption>
-			<channel_id>ch4197</channel_id>
-			<epg_id>ch4197</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4197.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM Маньяк HD</caption>
-			<channel_id>ch4255</channel_id>
-			<epg_id>ch4255</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4255.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM Хитком HD</caption>
-			<channel_id>ch4261</channel_id>
-			<epg_id>ch4261</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4261.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM CrimeEmpire HD</caption>
-			<channel_id>ch4279</channel_id>
-			<epg_id>ch4279</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4279.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM ChinaDrama HD</caption>
-			<channel_id>ch4281</channel_id>
-			<epg_id>ch4281</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4281.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>TEAM HP HD</caption>
-			<channel_id>ch4298</channel_id>
-			<epg_id>ch4298</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/4298.png</icon_url>
-			<tv_category_id>5</tv_category_id>
-			<archive>7</archive>
+			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
 			<caption>BCU Kids 4K</caption>
@@ -6011,7 +6048,7 @@
 			<archive>3</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Liberty Туркфильм 4K</caption>
+			<caption>Liberty КиноТурк 4K</caption>
 			<channel_id>ch1776</channel_id>
 			<epg_id>ch1776</epg_id>
 			<tvg_id>ch1776</tvg_id>
@@ -7780,6 +7817,14 @@
 			<channel_id>ch4246</channel_id>
 			<epg_id>ch4246</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/4246.png</icon_url>
+			<tv_category_id>8</tv_category_id>
+			<archive>7</archive>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM Мультик HD</caption>
+			<channel_id>ch4302</channel_id>
+			<epg_id>ch4302</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4302.png</icon_url>
 			<tv_category_id>8</tv_category_id>
 			<archive>7</archive>
 		</tv_channel>
@@ -12630,534 +12675,6 @@
 			<archive>7</archive>
 		</tv_channel>
 		<tv_channel>
-			<caption>Русская ночь</caption>
-			<channel_id>ch049</channel_id>
-			<epg_id>ch049</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/49.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Playboy</caption>
-			<channel_id>ch050</channel_id>
-			<epg_id>ch050</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/50.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Private TV HD</caption>
-			<channel_id>ch094</channel_id>
-			<epg_id>ch094</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/94.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Brazzers TV HD</caption>
-			<channel_id>ch093</channel_id>
-			<epg_id>ch093</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/93.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Hustler HD</caption>
-			<channel_id>ch096</channel_id>
-			<epg_id>ch096</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/96.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Dorcel HD</caption>
-			<channel_id>ch097</channel_id>
-			<epg_id>ch097</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/97.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Penthouse Gold HD</caption>
-			<channel_id>ch381</channel_id>
-			<epg_id>ch381</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/381.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Penthouse Passion HD</caption>
-			<channel_id>ch819</channel_id>
-			<epg_id>ch819</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/819.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Penthouse Quickies HD</caption>
-			<channel_id>ch791</channel_id>
-			<epg_id>ch791</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/791.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Vivid Red HD</caption>
-			<channel_id>ch826</channel_id>
-			<epg_id>ch826</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/826.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Vivid Touch</caption>
-			<channel_id>ch805</channel_id>
-			<epg_id>ch805</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/805.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Dusk HD</caption>
-			<channel_id>ch842</channel_id>
-			<epg_id>ch842</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/842.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox A Girls Knows</caption>
-			<channel_id>ch380</channel_id>
-			<epg_id>ch380</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/380.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Adult Time</caption>
-			<channel_id>ch248</channel_id>
-			<epg_id>ch248</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/248.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox All Group Sex</caption>
-			<channel_id>ch810</channel_id>
-			<epg_id>ch810</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/810.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Bums Bus</caption>
-			<channel_id>ch793</channel_id>
-			<epg_id>ch793</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/793.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Babes</caption>
-			<channel_id>ch051</channel_id>
-			<epg_id>ch051</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/51.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Bratty Sis</caption>
-			<channel_id>ch792</channel_id>
-			<epg_id>ch792</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/792.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Blacked</caption>
-			<channel_id>ch246</channel_id>
-			<epg_id>ch246</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/246.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Casting Couch</caption>
-			<channel_id>ch795</channel_id>
-			<epg_id>ch795</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/795.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Dogfart Network</caption>
-			<channel_id>ch377</channel_id>
-			<epg_id>ch377</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/377.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox DDF Busty</caption>
-			<channel_id>ch376</channel_id>
-			<epg_id>ch376</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/376.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Diabolic</caption>
-			<channel_id>ch291</channel_id>
-			<epg_id>ch291</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/291.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Alex Legend</caption>
-			<channel_id>ch052</channel_id>
-			<epg_id>ch052</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/52.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Family Strokes</caption>
-			<channel_id>ch801</channel_id>
-			<epg_id>ch801</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/801.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Fake Taxi</caption>
-			<channel_id>ch803</channel_id>
-			<epg_id>ch803</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/803.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Fake Hostel</caption>
-			<channel_id>ch794</channel_id>
-			<epg_id>ch794</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/794.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox First Anal Quest</caption>
-			<channel_id>ch799</channel_id>
-			<epg_id>ch799</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/799.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Fit 18</caption>
-			<channel_id>ch798</channel_id>
-			<epg_id>ch798</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/798.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Fapadoo</caption>
-			<channel_id>ch800</channel_id>
-			<epg_id>ch800</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/800.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Holed</caption>
-			<channel_id>ch824</channel_id>
-			<epg_id>ch824</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/824.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Hentained</caption>
-			<channel_id>ch250</channel_id>
-			<epg_id>ch250</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/250.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Jules Jordan</caption>
-			<channel_id>ch249</channel_id>
-			<epg_id>ch249</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/249.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Jays Pov</caption>
-			<channel_id>ch290</channel_id>
-			<epg_id>ch290</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/290.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Jesh By Jesh</caption>
-			<channel_id>ch375</channel_id>
-			<epg_id>ch375</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/375.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Interracial Pass</caption>
-			<channel_id>ch823</channel_id>
-			<epg_id>ch823</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/823.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Kinky Family</caption>
-			<channel_id>ch289</channel_id>
-			<epg_id>ch289</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/289.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Lets Do It</caption>
-			<channel_id>ch809</channel_id>
-			<epg_id>ch809</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/809.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Love Her Feet</caption>
-			<channel_id>ch813</channel_id>
-			<epg_id>ch813</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/813.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Love Home Porn</caption>
-			<channel_id>ch807</channel_id>
-			<epg_id>ch807</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/807.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Massage Rooms</caption>
-			<channel_id>ch850</channel_id>
-			<epg_id>ch850</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/850.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox My Tiny Wish</caption>
-			<channel_id>ch815</channel_id>
-			<epg_id>ch815</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/815.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox My Family Pies</caption>
-			<channel_id>ch817</channel_id>
-			<epg_id>ch817</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/817.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Must Not Fap</caption>
-			<channel_id>ch806</channel_id>
-			<epg_id>ch806</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/806.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Model Media Asia</caption>
-			<channel_id>ch292</channel_id>
-			<epg_id>ch292</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/292.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Mom Teach Sex</caption>
-			<channel_id>ch816</channel_id>
-			<epg_id>ch816</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/816.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Mamacitaz</caption>
-			<channel_id>ch802</channel_id>
-			<epg_id>ch802</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/802.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox My Dirty Hobby</caption>
-			<channel_id>ch814</channel_id>
-			<epg_id>ch814</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/814.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Pornochic</caption>
-			<channel_id>ch247</channel_id>
-			<epg_id>ch247</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/247.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Public Agent</caption>
-			<channel_id>ch797</channel_id>
-			<epg_id>ch797</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/797.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Passion</caption>
-			<channel_id>ch820</channel_id>
-			<epg_id>ch820</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/820.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Pure Mature</caption>
-			<channel_id>ch804</channel_id>
-			<epg_id>ch804</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/804.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Princess Cum</caption>
-			<channel_id>ch812</channel_id>
-			<epg_id>ch812</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/812.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Real Dirty Videos</caption>
-			<channel_id>ch811</channel_id>
-			<epg_id>ch811</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/811.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Reality Junkies</caption>
-			<channel_id>ch821</channel_id>
-			<epg_id>ch821</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/821.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Reality Kings</caption>
-			<channel_id>ch822</channel_id>
-			<epg_id>ch822</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/822.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Strokies</caption>
-			<channel_id>ch818</channel_id>
-			<epg_id>ch818</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/818.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox True Amatuers</caption>
-			<channel_id>ch825</channel_id>
-			<epg_id>ch825</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/825.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Elsa Jean Pornstar</caption>
-			<channel_id>ch851</channel_id>
-			<epg_id>ch851</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/851.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Riley Reid Pornstar</caption>
-			<channel_id>ch808</channel_id>
-			<epg_id>ch808</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/808.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Adriana Chechik Pornstar</caption>
-			<channel_id>ch836</channel_id>
-			<epg_id>ch836</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/836.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Dani Jensen Pornstar</caption>
-			<channel_id>ch837</channel_id>
-			<epg_id>ch837</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/837.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Gina Gerson Pornstar</caption>
-			<channel_id>ch838</channel_id>
-			<epg_id>ch838</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/838.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Luxurygirl Pornstar</caption>
-			<channel_id>ch839</channel_id>
-			<epg_id>ch839</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/839.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Mia Malkova Pornstar</caption>
-			<channel_id>ch840</channel_id>
-			<epg_id>ch840</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/840.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Pornbox Lisa Ann Pornstar</caption>
-			<channel_id>ch841</channel_id>
-			<epg_id>ch841</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/841.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
 			<caption>BCU Charm HD</caption>
 			<channel_id>ch1546</channel_id>
 			<epg_id>ch1546</epg_id>
@@ -13167,28 +12684,10 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Liberty Эротика FHD</caption>
-			<channel_id>ch1756</channel_id>
-			<epg_id>ch1756</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/1756.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Yosso TV Sexy</caption>
-			<channel_id>ch1302</channel_id>
-			<epg_id>ch1302</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/1302.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<archive>3</archive>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>Sky High Sex HD</caption>
-			<channel_id>ch3179</channel_id>
-			<epg_id>ch3179</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/3179.png</icon_url>
+			<caption>Brazzers TV HD</caption>
+			<channel_id>ch093</channel_id>
+			<epg_id>ch093</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/93.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -13209,26 +12708,26 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Tushy HD</caption>
-			<channel_id>ch3181</channel_id>
-			<epg_id>ch3181</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/3181.png</icon_url>
+			<caption>Dorcel HD</caption>
+			<channel_id>ch097</channel_id>
+			<epg_id>ch097</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/97.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>Pink X</caption>
-			<channel_id>ch1987</channel_id>
-			<epg_id>ch1987</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/1987.png</icon_url>
+			<caption>Dusk HD</caption>
+			<channel_id>ch842</channel_id>
+			<epg_id>ch842</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/842.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>EroLuxe Blondes</caption>
-			<channel_id>ch2896</channel_id>
-			<epg_id>ch2896</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2896.png</icon_url>
+			<caption>EroLuxe 60FPS</caption>
+			<channel_id>ch2912</channel_id>
+			<epg_id>ch2912</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2912.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -13241,10 +12740,74 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
+			<caption>EroLuxe Asian</caption>
+			<channel_id>ch2955</channel_id>
+			<epg_id>ch2955</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2955.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe B.B.W.</caption>
+			<channel_id>ch2938</channel_id>
+			<epg_id>ch2938</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2938.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe B.D.S.M.</caption>
+			<channel_id>ch2940</channel_id>
+			<epg_id>ch2940</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2940.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe BabySitter</caption>
+			<channel_id>ch2939</channel_id>
+			<epg_id>ch2939</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2939.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe Big Cock</caption>
+			<channel_id>ch2941</channel_id>
+			<epg_id>ch2941</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2941.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe Blondes</caption>
+			<channel_id>ch2896</channel_id>
+			<epg_id>ch2896</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2896.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
 			<caption>EroLuxe Blowjob</caption>
 			<channel_id>ch2898</channel_id>
 			<epg_id>ch2898</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2898.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe Brunette</caption>
+			<channel_id>ch2942</channel_id>
+			<epg_id>ch2942</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2942.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe CheerLeader</caption>
+			<channel_id>ch2943</channel_id>
+			<epg_id>ch2943</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2943.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -13265,10 +12828,58 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
+			<caption>EroLuxe Creampie</caption>
+			<channel_id>ch2945</channel_id>
+			<epg_id>ch2945</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2945.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe Cuckold</caption>
+			<channel_id>ch2944</channel_id>
+			<epg_id>ch2944</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2944.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
 			<caption>EroLuxe Ebony</caption>
 			<channel_id>ch2901</channel_id>
 			<epg_id>ch2901</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/2901.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe Fake Taxi</caption>
+			<channel_id>ch2946</channel_id>
+			<epg_id>ch2946</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2946.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe Fisting</caption>
+			<channel_id>ch2948</channel_id>
+			<epg_id>ch2948</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2948.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe Foot Fetish</caption>
+			<channel_id>ch2947</channel_id>
+			<epg_id>ch2947</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2947.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe GangBang</caption>
+			<channel_id>ch2949</channel_id>
+			<epg_id>ch2949</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2949.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -13297,14 +12908,6 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>EroLuxe Orgy</caption>
-			<channel_id>ch2906</channel_id>
-			<epg_id>ch2906</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2906.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
 			<caption>EroLuxe Massage</caption>
 			<channel_id>ch2907</channel_id>
 			<epg_id>ch2907</epg_id>
@@ -13321,138 +12924,18 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>EroLuxe Step Family</caption>
-			<channel_id>ch2910</channel_id>
-			<epg_id>ch2910</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2910.png</icon_url>
+			<caption>EroLuxe Orgy</caption>
+			<channel_id>ch2906</channel_id>
+			<epg_id>ch2906</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2906.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>EroLuxe Solo</caption>
-			<channel_id>ch2911</channel_id>
-			<epg_id>ch2911</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2911.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe 60FPS</caption>
-			<channel_id>ch2912</channel_id>
-			<epg_id>ch2912</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2912.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Russian Teens</caption>
-			<channel_id>ch2914</channel_id>
-			<epg_id>ch2914</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2914.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Pregnant</caption>
-			<channel_id>ch2915</channel_id>
-			<epg_id>ch2915</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2915.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe B.B.W.</caption>
-			<channel_id>ch2938</channel_id>
-			<epg_id>ch2938</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2938.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe BabySitter</caption>
-			<channel_id>ch2939</channel_id>
-			<epg_id>ch2939</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2939.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe B.D.S.M.</caption>
-			<channel_id>ch2940</channel_id>
-			<epg_id>ch2940</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2940.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Big Cock</caption>
-			<channel_id>ch2941</channel_id>
-			<epg_id>ch2941</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2941.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Brunette</caption>
-			<channel_id>ch2942</channel_id>
-			<epg_id>ch2942</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2942.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe CheerLeader</caption>
-			<channel_id>ch2943</channel_id>
-			<epg_id>ch2943</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2943.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Cuckold</caption>
-			<channel_id>ch2944</channel_id>
-			<epg_id>ch2944</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2944.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Creampie</caption>
-			<channel_id>ch2945</channel_id>
-			<epg_id>ch2945</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2945.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Fake Taxi</caption>
-			<channel_id>ch2946</channel_id>
-			<epg_id>ch2946</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2946.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Foot Fetish</caption>
-			<channel_id>ch2947</channel_id>
-			<epg_id>ch2947</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2947.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe Fisting</caption>
-			<channel_id>ch2948</channel_id>
-			<epg_id>ch2948</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2948.png</icon_url>
-			<tv_category_id>15</tv_category_id>
-			<protected>1</protected>
-		</tv_channel>
-		<tv_channel>
-			<caption>EroLuxe GangBang</caption>
-			<channel_id>ch2949</channel_id>
-			<epg_id>ch2949</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2949.png</icon_url>
+			<caption>EroLuxe P.O.V.</caption>
+			<channel_id>ch2951</channel_id>
+			<epg_id>ch2951</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2951.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -13465,10 +12948,10 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>EroLuxe P.O.V.</caption>
-			<channel_id>ch2951</channel_id>
-			<epg_id>ch2951</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2951.png</icon_url>
+			<caption>EroLuxe Pregnant</caption>
+			<channel_id>ch2915</channel_id>
+			<epg_id>ch2915</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2915.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -13489,6 +12972,14 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
+			<caption>EroLuxe Russian Teens</caption>
+			<channel_id>ch2914</channel_id>
+			<epg_id>ch2914</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2914.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
 			<caption>EroLuxe Schoolgirl</caption>
 			<channel_id>ch2954</channel_id>
 			<epg_id>ch2954</epg_id>
@@ -13497,11 +12988,875 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>EroLuxe Asian</caption>
-			<channel_id>ch2955</channel_id>
-			<epg_id>ch2955</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/2955.png</icon_url>
+			<caption>EroLuxe Solo</caption>
+			<channel_id>ch2911</channel_id>
+			<epg_id>ch2911</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2911.png</icon_url>
 			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>EroLuxe Step Family</caption>
+			<channel_id>ch2910</channel_id>
+			<epg_id>ch2910</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/2910.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Hustler HD</caption>
+			<channel_id>ch096</channel_id>
+			<epg_id>ch096</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/96.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Liberty Эротика FHD</caption>
+			<channel_id>ch1756</channel_id>
+			<epg_id>ch1756</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/1756.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Penthouse Gold HD</caption>
+			<channel_id>ch381</channel_id>
+			<epg_id>ch381</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/381.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Penthouse Passion HD</caption>
+			<channel_id>ch819</channel_id>
+			<epg_id>ch819</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/819.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Penthouse Quickies HD</caption>
+			<channel_id>ch791</channel_id>
+			<epg_id>ch791</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/791.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pink X</caption>
+			<channel_id>ch1987</channel_id>
+			<epg_id>ch1987</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/1987.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Playboy</caption>
+			<channel_id>ch050</channel_id>
+			<epg_id>ch050</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/50.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox A Girls Knows</caption>
+			<channel_id>ch380</channel_id>
+			<epg_id>ch380</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/380.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Adriana Chechik Pornstar</caption>
+			<channel_id>ch836</channel_id>
+			<epg_id>ch836</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/836.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Adult Time</caption>
+			<channel_id>ch248</channel_id>
+			<epg_id>ch248</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/248.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Alex Legend</caption>
+			<channel_id>ch052</channel_id>
+			<epg_id>ch052</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/52.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox All Group Sex</caption>
+			<channel_id>ch810</channel_id>
+			<epg_id>ch810</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/810.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Babes</caption>
+			<channel_id>ch051</channel_id>
+			<epg_id>ch051</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/51.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Blacked</caption>
+			<channel_id>ch246</channel_id>
+			<epg_id>ch246</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/246.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Bratty Sis</caption>
+			<channel_id>ch792</channel_id>
+			<epg_id>ch792</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/792.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Bums Bus</caption>
+			<channel_id>ch793</channel_id>
+			<epg_id>ch793</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/793.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Casting Couch</caption>
+			<channel_id>ch795</channel_id>
+			<epg_id>ch795</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/795.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox DDF Busty</caption>
+			<channel_id>ch376</channel_id>
+			<epg_id>ch376</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/376.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Dani Jensen Pornstar</caption>
+			<channel_id>ch837</channel_id>
+			<epg_id>ch837</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/837.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Diabolic</caption>
+			<channel_id>ch291</channel_id>
+			<epg_id>ch291</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/291.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Dogfart Network</caption>
+			<channel_id>ch377</channel_id>
+			<epg_id>ch377</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/377.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Elsa Jean Pornstar</caption>
+			<channel_id>ch851</channel_id>
+			<epg_id>ch851</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/851.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Fake Hostel</caption>
+			<channel_id>ch794</channel_id>
+			<epg_id>ch794</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/794.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Fake Taxi</caption>
+			<channel_id>ch803</channel_id>
+			<epg_id>ch803</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/803.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Family Strokes</caption>
+			<channel_id>ch801</channel_id>
+			<epg_id>ch801</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/801.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Fapadoo</caption>
+			<channel_id>ch800</channel_id>
+			<epg_id>ch800</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/800.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox First Anal Quest</caption>
+			<channel_id>ch799</channel_id>
+			<epg_id>ch799</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/799.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Fit 18</caption>
+			<channel_id>ch798</channel_id>
+			<epg_id>ch798</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/798.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Gina Gerson Pornstar</caption>
+			<channel_id>ch838</channel_id>
+			<epg_id>ch838</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/838.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Hentained</caption>
+			<channel_id>ch250</channel_id>
+			<epg_id>ch250</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/250.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Holed</caption>
+			<channel_id>ch824</channel_id>
+			<epg_id>ch824</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/824.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Hot Wife</caption>
+			<channel_id>ch375</channel_id>
+			<epg_id>ch375</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/375.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Interracial Pass</caption>
+			<channel_id>ch823</channel_id>
+			<epg_id>ch823</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/823.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Jays Pov</caption>
+			<channel_id>ch290</channel_id>
+			<epg_id>ch290</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/290.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Jules Jordan</caption>
+			<channel_id>ch249</channel_id>
+			<epg_id>ch249</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/249.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Kinky Family</caption>
+			<channel_id>ch289</channel_id>
+			<epg_id>ch289</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/289.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Lets Do It</caption>
+			<channel_id>ch809</channel_id>
+			<epg_id>ch809</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/809.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Lisa Ann Pornstar</caption>
+			<channel_id>ch841</channel_id>
+			<epg_id>ch841</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/841.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Love Her Feet</caption>
+			<channel_id>ch813</channel_id>
+			<epg_id>ch813</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/813.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Love Home Porn</caption>
+			<channel_id>ch807</channel_id>
+			<epg_id>ch807</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/807.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Luxurygirl Pornstar</caption>
+			<channel_id>ch839</channel_id>
+			<epg_id>ch839</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/839.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Mamacitaz</caption>
+			<channel_id>ch802</channel_id>
+			<epg_id>ch802</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/802.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Massage Rooms</caption>
+			<channel_id>ch850</channel_id>
+			<epg_id>ch850</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/850.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Mia Malkova Pornstar</caption>
+			<channel_id>ch840</channel_id>
+			<epg_id>ch840</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/840.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Model Media Asia</caption>
+			<channel_id>ch292</channel_id>
+			<epg_id>ch292</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/292.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Mom Teach Sex</caption>
+			<channel_id>ch816</channel_id>
+			<epg_id>ch816</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/816.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Must Not Fap</caption>
+			<channel_id>ch806</channel_id>
+			<epg_id>ch806</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/806.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox My Dirty Hobby</caption>
+			<channel_id>ch814</channel_id>
+			<epg_id>ch814</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/814.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox My Family Pies</caption>
+			<channel_id>ch817</channel_id>
+			<epg_id>ch817</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/817.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox My Tiny Wish</caption>
+			<channel_id>ch815</channel_id>
+			<epg_id>ch815</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/815.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Passion</caption>
+			<channel_id>ch820</channel_id>
+			<epg_id>ch820</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/820.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Pornochic</caption>
+			<channel_id>ch247</channel_id>
+			<epg_id>ch247</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/247.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Princess Cum</caption>
+			<channel_id>ch812</channel_id>
+			<epg_id>ch812</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/812.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Public Agent</caption>
+			<channel_id>ch797</channel_id>
+			<epg_id>ch797</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/797.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Pure Mature</caption>
+			<channel_id>ch804</channel_id>
+			<epg_id>ch804</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/804.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Real Dirty Videos</caption>
+			<channel_id>ch811</channel_id>
+			<epg_id>ch811</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/811.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Reality Junkies</caption>
+			<channel_id>ch821</channel_id>
+			<epg_id>ch821</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/821.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Reality Kings</caption>
+			<channel_id>ch822</channel_id>
+			<epg_id>ch822</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/822.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Riley Reid Pornstar</caption>
+			<channel_id>ch808</channel_id>
+			<epg_id>ch808</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/808.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox Strokies</caption>
+			<channel_id>ch818</channel_id>
+			<epg_id>ch818</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/818.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Pornbox True Amatuers</caption>
+			<channel_id>ch825</channel_id>
+			<epg_id>ch825</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/825.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Private TV HD</caption>
+			<channel_id>ch094</channel_id>
+			<epg_id>ch094</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/94.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Sky High Sex HD</caption>
+			<channel_id>ch3179</channel_id>
+			<epg_id>ch3179</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/3179.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXAmateurRu HD</caption>
+			<channel_id>ch4257</channel_id>
+			<epg_id>ch4257</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4257.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXAnal HD</caption>
+			<channel_id>ch4258</channel_id>
+			<epg_id>ch4258</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4258.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXBBW HD</caption>
+			<channel_id>ch4259</channel_id>
+			<epg_id>ch4259</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4259.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXBDSM HD</caption>
+			<channel_id>ch4260</channel_id>
+			<epg_id>ch4260</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4260.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXBigass HD</caption>
+			<channel_id>ch4265</channel_id>
+			<epg_id>ch4265</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4265.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXBigtits HD</caption>
+			<channel_id>ch4266</channel_id>
+			<epg_id>ch4266</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4266.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXBlacked HD</caption>
+			<channel_id>ch4252</channel_id>
+			<epg_id>ch4252</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4252.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXBlowjob HD</caption>
+			<channel_id>ch4267</channel_id>
+			<epg_id>ch4267</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4267.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXCasting HD</caption>
+			<channel_id>ch4277</channel_id>
+			<epg_id>ch4277</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4277.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXClassic HD</caption>
+			<channel_id>ch4247</channel_id>
+			<epg_id>ch4247</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4247.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXCollege HD</caption>
+			<channel_id>ch4276</channel_id>
+			<epg_id>ch4276</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4276.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXCompilation HD</caption>
+			<channel_id>ch4268</channel_id>
+			<epg_id>ch4268</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4268.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXCosplay HD</caption>
+			<channel_id>ch4278</channel_id>
+			<epg_id>ch4278</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4278.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXCreampie HD</caption>
+			<channel_id>ch4269</channel_id>
+			<epg_id>ch4269</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4269.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXCuccold HD</caption>
+			<channel_id>ch4270</channel_id>
+			<epg_id>ch4270</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4270.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXDisgrace HD</caption>
+			<channel_id>ch4248</channel_id>
+			<epg_id>ch4248</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4248.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXDorcel HD</caption>
+			<channel_id>ch4253</channel_id>
+			<epg_id>ch4253</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4253.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXEbony HD</caption>
+			<channel_id>ch4271</channel_id>
+			<epg_id>ch4271</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4271.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXEuro HD</caption>
+			<channel_id>ch4272</channel_id>
+			<epg_id>ch4272</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4272.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXFisting HD</caption>
+			<channel_id>ch4292</channel_id>
+			<epg_id>ch4292</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4292.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXGanbang HD</caption>
+			<channel_id>ch4273</channel_id>
+			<epg_id>ch4273</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4273.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXHentai HD</caption>
+			<channel_id>ch4274</channel_id>
+			<epg_id>ch4274</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4274.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXHookup HD</caption>
+			<channel_id>ch4262</channel_id>
+			<epg_id>ch4262</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4262.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXIndian HD</caption>
+			<channel_id>ch4275</channel_id>
+			<epg_id>ch4275</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4275.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXInterract HD</caption>
+			<channel_id>ch4282</channel_id>
+			<epg_id>ch4282</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4282.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXLatina HD</caption>
+			<channel_id>ch4283</channel_id>
+			<epg_id>ch4283</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4283.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXMassage HD</caption>
+			<channel_id>ch4285</channel_id>
+			<epg_id>ch4285</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4285.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXMilf HD</caption>
+			<channel_id>ch4286</channel_id>
+			<epg_id>ch4286</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4286.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXOldYoung HD</caption>
+			<channel_id>ch4293</channel_id>
+			<epg_id>ch4293</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4293.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXPOV HD</caption>
+			<channel_id>ch4288</channel_id>
+			<epg_id>ch4288</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4288.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXParody HD</caption>
+			<channel_id>ch4287</channel_id>
+			<epg_id>ch4287</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4287.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXPrivate HD</caption>
+			<channel_id>ch4249</channel_id>
+			<epg_id>ch4249</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4249.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXPublic HD</caption>
+			<channel_id>ch4294</channel_id>
+			<epg_id>ch4294</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4294.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXSquirt HD</caption>
+			<channel_id>ch4295</channel_id>
+			<epg_id>ch4295</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4295.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXStepfamily HD</caption>
+			<channel_id>ch4296</channel_id>
+			<epg_id>ch4296</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4296.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXTeen HD</caption>
+			<channel_id>ch4289</channel_id>
+			<epg_id>ch4289</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4289.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXThreesome HD</caption>
+			<channel_id>ch4290</channel_id>
+			<epg_id>ch4290</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4290.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXTushy HD</caption>
+			<channel_id>ch4250</channel_id>
+			<epg_id>ch4250</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4250.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TEAM XXVixen HD</caption>
+			<channel_id>ch4251</channel_id>
+			<epg_id>ch4251</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/4251.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>7</archive>
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
@@ -13509,6 +13864,14 @@
 			<channel_id>ch3787</channel_id>
 			<epg_id>ch3787</epg_id>
 			<icon_url>http://hls.gd/images/chIcons/3787.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>TVPlay МультыXXX</caption>
+			<channel_id>ch3789</channel_id>
+			<epg_id>ch3789</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/3789.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
@@ -13521,10 +13884,43 @@
 			<protected>1</protected>
 		</tv_channel>
 		<tv_channel>
-			<caption>TVPlay МультыXXX</caption>
-			<channel_id>ch3789</channel_id>
-			<epg_id>ch3789</epg_id>
-			<icon_url>http://hls.gd/images/chIcons/3789.png</icon_url>
+			<caption>Tushy HD</caption>
+			<channel_id>ch3181</channel_id>
+			<epg_id>ch3181</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/3181.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Vivid Red HD</caption>
+			<channel_id>ch826</channel_id>
+			<epg_id>ch826</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/826.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Vivid Touch</caption>
+			<channel_id>ch805</channel_id>
+			<epg_id>ch805</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/805.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Yosso TV Sexy</caption>
+			<channel_id>ch1302</channel_id>
+			<epg_id>ch1302</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/1302.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>3</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Русская ночь</caption>
+			<channel_id>ch049</channel_id>
+			<epg_id>ch049</epg_id>
+			<icon_url>http://hls.gd/images/chIcons/49.png</icon_url>
 			<tv_category_id>15</tv_category_id>
 			<protected>1</protected>
 		</tv_channel>
