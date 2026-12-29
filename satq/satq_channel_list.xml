@@ -65,6 +65,11 @@
 			<icon_url>plugin_file://icons/categories/33.png</icon_url>
 		</tv_category>
 		<tv_category>
+			<id>15</id>
+			<caption>4К</caption>
+			<icon_url>plugin_file://icons/channels/channel_unset.png</icon_url>
+		</tv_category>
+		<tv_category>
 			<id>32798</id>
 			<caption>Избранное</caption>
 			<icon_url>plugin_file://icons/categories/fav.png</icon_url>
@@ -5520,30 +5525,6 @@
 			<channel_id>374</channel_id>
 			<epg_id>eleven-sport4-pt</epg_id>
 			<icon_url>https://epg.iptv11.com/pic/eleven-sport4-pt.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Eleven Sports 1</caption>
-			<channel_id>1855</channel_id>
-			<epg_id>eleven-sport1-pt</epg_id>
-			<icon_url>https://epg.iptv11.com/pic/eleven-sport1-pt.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Eleven Sports 2</caption>
-			<channel_id>1858</channel_id>
-			<epg_id>eleven-sport2-pt</epg_id>
-			<icon_url>https://epg.iptv11.com/pic/eleven-sport2-pt.png</icon_url>
-			<tv_category_id>6</tv_category_id>
-			<archive>14</archive>
-		</tv_channel>
-		<tv_channel>
-			<caption>Eleven Sports 3</caption>
-			<channel_id>1861</channel_id>
-			<epg_id>eleven-sport3-pt</epg_id>
-			<icon_url>https://epg.iptv11.com/pic/eleven-sport3-pt.png</icon_url>
 			<tv_category_id>6</tv_category_id>
 			<archive>14</archive>
 		</tv_channel>
@@ -18679,6 +18660,41 @@
 			<tv_category_id>14</tv_category_id>
 			<archive>14</archive>
 			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Кино 18+ International</caption>
+			<channel_id>3137</channel_id>
+			<epg_id>kino18plusint-tviksel</epg_id>
+			<icon_url>https://epg.iptv11.com/pic/kino18plusint-tviksel.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>14</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Кино 18+</caption>
+			<channel_id>3138</channel_id>
+			<epg_id>kino18plus-tviksel</epg_id>
+			<icon_url>https://epg.iptv11.com/pic/kino18plus-tviksel.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>14</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Vixen</caption>
+			<channel_id>4546</channel_id>
+			<epg_id>Vixen</epg_id>
+			<icon_url>https://epg.iptv11.com/pic/vixen.png</icon_url>
+			<tv_category_id>14</tv_category_id>
+			<archive>14</archive>
+			<protected>1</protected>
+		</tv_channel>
+		<tv_channel>
+			<caption>Russian Extreme Ultra HD</caption>
+			<channel_id>269</channel_id>
+			<epg_id>russian-extreme-uhd</epg_id>
+			<icon_url>https://epg.iptv11.com/pic/russian-extreme-uhd.png</icon_url>
+			<tv_category_id>15</tv_category_id>
+			<archive>14</archive>
 		</tv_channel>
 	</tv_channels>
 </tv_info>
